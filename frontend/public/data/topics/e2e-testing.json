@@ -1,6 +1,6 @@
 {
   "topic": "e2e-testing",
-  "fetchedAt": "2026-11-27T17:55:04.413Z",
+  "fetchedAt": "2026-11-28T16:41:37.515Z",
   "count": 50,
   "newCount": 45,
   "existingCount": 5,
@@ -13,9 +13,9 @@
       "description": "Playwright is a framework for Web Testing and Automation. It allows testing Chromium, Firefox and WebKit with a single API. ",
       "url": "https://github.com/microsoft/playwright",
       "homepage": "https://playwright.dev",
-      "stars": 101190,
-      "forks": 6995,
-      "watchers": 101190,
+      "stars": 101240,
+      "forks": 7000,
+      "watchers": 101240,
       "language": "TypeScript",
       "topics": [
         "automation",
@@ -40,8 +40,8 @@
         "url": "https://github.com/microsoft"
       },
       "createdAt": "2019-11-15T18:32:42Z",
-      "updatedAt": "2026-11-27T17:37:51Z",
-      "firstSeenAt": "2026-11-27T17:55:04.413Z",
+      "updatedAt": "2026-11-28T16:36:15Z",
+      "firstSeenAt": "2026-11-28T16:41:37.515Z",
       "isNew": true,
       "existing": false
     },
@@ -53,9 +53,9 @@
       "description": "See interfaces like a human. E2E testing in natural language.",
       "url": "https://github.com/web-infra-dev/midscene",
       "homepage": "https://midscenejs.com",
-      "stars": 15798,
+      "stars": 15799,
       "forks": 1237,
-      "watchers": 15798,
+      "watchers": 15799,
       "language": "TypeScript",
       "topics": [
         "browser-use",
@@ -73,8 +73,8 @@
         "url": "https://github.com/web-infra-dev"
       },
       "createdAt": "2024-07-23T04:03:50Z",
-      "updatedAt": "2026-11-27T15:55:38Z",
-      "firstSeenAt": "2026-11-27T17:55:04.413Z",
+      "updatedAt": "2026-11-28T14:14:11Z",
+      "firstSeenAt": "2026-11-28T16:41:37.515Z",
       "isNew": true,
       "existing": true
     },
@@ -86,9 +86,9 @@
       "description": "Next generation e2e testing framework for web and mobile apps.",
       "url": "https://github.com/e2e-inc/e2e",
       "homepage": "https://e2e.com",
-      "stars": 14459,
-      "forks": 808,
-      "watchers": 14459,
+      "stars": 14481,
+      "forks": 809,
+      "watchers": 14481,
       "language": "TypeScript",
       "topics": [
         "agentic-testing",
@@ -114,8 +114,8 @@
         "url": "https://github.com/e2e-inc"
       },
       "createdAt": "2026-07-22T09:29:04Z",
-      "updatedAt": "2026-11-27T17:46:31Z",
-      "firstSeenAt": "2026-11-27T17:55:04.413Z",
+      "updatedAt": "2026-11-28T14:51:31Z",
+      "firstSeenAt": "2026-11-28T16:41:37.515Z",
       "isNew": true,
       "existing": false
     },
@@ -127,9 +127,9 @@
       "description": "Drive Chrome from Go over the Chrome DevTools Protocol: browser automation, web scraping, testing, screenshots and PDFs. No Node, Selenium or WebDriver.",
       "url": "https://github.com/chromedp/chromedp",
       "homepage": null,
-      "stars": 13385,
+      "stars": 13386,
       "forks": 895,
-      "watchers": 13385,
+      "watchers": 13386,
       "language": "Go",
       "topics": [
         "automation",
@@ -157,8 +157,8 @@
         "url": "https://github.com/chromedp"
       },
       "createdAt": "2017-01-24T14:54:30Z",
-      "updatedAt": "2026-11-27T11:40:10Z",
-      "firstSeenAt": "2026-11-27T17:55:04.413Z",
+      "updatedAt": "2026-11-28T04:55:28Z",
+      "firstSeenAt": "2026-11-28T16:41:37.515Z",
       "isNew": true,
       "existing": false
     },
@@ -167,12 +167,12 @@
       "repoId": 17420614,
       "fullName": "seleniumbase/SeleniumBase",
       "name": "SeleniumBase",
-      "description": "A modern framework for E2E testing, web scraping, and CAPTCHA-bypass.",
+      "description": "Browser automation framework for E2E testing and web scraping. CDP Mode adds stealth against anti-bot systems such as Akamai, Cloudflare, DataDome, Kasada, and PerimeterX.",
       "url": "https://github.com/seleniumbase/SeleniumBase",
       "homepage": "https://seleniumbase.io",
-      "stars": 13289,
+      "stars": 13288,
       "forks": 1610,
-      "watchers": 13289,
+      "watchers": 13288,
       "language": "Python",
       "topics": [
         "bot-detection",
@@ -198,8 +198,8 @@
         "url": "https://github.com/seleniumbase"
       },
       "createdAt": "2014-03-04T23:07:33Z",
-      "updatedAt": "2026-11-27T17:15:11Z",
-      "firstSeenAt": "2026-11-27T17:55:04.413Z",
+      "updatedAt": "2026-11-28T16:15:23Z",
+      "firstSeenAt": "2026-11-28T16:41:37.515Z",
       "isNew": true,
       "existing": false
     },
@@ -211,9 +211,9 @@
       "description": "Go microservice template for Kubernetes",
       "url": "https://github.com/stefanprodan/podinfo",
       "homepage": null,
-      "stars": 6053,
+      "stars": 6054,
       "forks": 1910,
-      "watchers": 6053,
+      "watchers": 6054,
       "language": "Go",
       "topics": [
         "cuelang",
@@ -231,8 +231,8 @@
         "url": "https://github.com/stefanprodan"
       },
       "createdAt": "2018-01-05T14:19:59Z",
-      "updatedAt": "2026-11-27T13:42:34Z",
-      "firstSeenAt": "2026-11-27T17:55:04.413Z",
+      "updatedAt": "2026-11-28T15:38:27Z",
+      "firstSeenAt": "2026-11-28T16:41:37.515Z",
       "isNew": true,
       "existing": false
     },
@@ -270,7 +270,7 @@
       },
       "createdAt": "2024-09-18T20:44:05Z",
       "updatedAt": "2026-11-26T03:20:56Z",
-      "firstSeenAt": "2026-11-27T17:55:04.413Z",
+      "firstSeenAt": "2026-11-28T16:41:37.515Z",
       "isNew": true,
       "existing": true
     },
@@ -282,9 +282,9 @@
       "description": "Open source device layer for AI coding agents: a CLI, MCP server, and typed Node.js API to control mobile, web, TV, and desktop apps on devices and simulators, locally or in the cloud.",
       "url": "https://github.com/callstack/agent-device",
       "homepage": "https://agent-device.dev",
-      "stars": 5528,
-      "forks": 432,
-      "watchers": 5528,
+      "stars": 5541,
+      "forks": 433,
+      "watchers": 5541,
       "language": "TypeScript",
       "topics": [
         "adb",
@@ -311,8 +311,8 @@
         "url": "https://github.com/callstack"
       },
       "createdAt": "2026-01-30T18:41:54Z",
-      "updatedAt": "2026-11-27T09:33:14Z",
-      "firstSeenAt": "2026-11-27T17:55:04.413Z",
+      "updatedAt": "2026-11-28T16:36:12Z",
+      "firstSeenAt": "2026-11-28T16:41:37.515Z",
       "isNew": true,
       "existing": false
     },
@@ -324,9 +324,9 @@
       "description": "Official TestSprite CLI — AI-powered automated testing from your terminal",
       "url": "https://github.com/TestSprite/testsprite-cli",
       "homepage": "https://www.testsprite.com",
-      "stars": 5233,
+      "stars": 5235,
       "forks": 308,
-      "watchers": 5233,
+      "watchers": 5235,
       "language": "TypeScript",
       "topics": [
         "ai",
@@ -343,8 +343,8 @@
         "url": "https://github.com/TestSprite"
       },
       "createdAt": "2026-06-11T10:44:15Z",
-      "updatedAt": "2026-11-27T09:34:52Z",
-      "firstSeenAt": "2026-11-27T17:55:04.413Z",
+      "updatedAt": "2026-11-28T15:19:49Z",
+      "firstSeenAt": "2026-11-28T16:41:37.515Z",
       "isNew": true,
       "existing": true
     },
@@ -379,7 +379,7 @@
       },
       "createdAt": "2017-09-30T20:32:25Z",
       "updatedAt": "2026-11-27T04:09:05Z",
-      "firstSeenAt": "2026-11-27T17:55:04.413Z",
+      "firstSeenAt": "2026-11-28T16:41:37.515Z",
       "isNew": true,
       "existing": false
     },
@@ -413,7 +413,7 @@
       },
       "createdAt": "2018-03-16T20:54:41Z",
       "updatedAt": "2026-11-25T11:06:50Z",
-      "firstSeenAt": "2026-11-27T17:55:04.413Z",
+      "firstSeenAt": "2026-11-28T16:41:37.515Z",
       "isNew": true,
       "existing": false
     },
@@ -425,9 +425,9 @@
       "description": "20 AI testers on 20 different phones, in parallel, on GitHub's free runners: Claude Code agents on iOS Simulators and Android emulators that find broken flows, translation, layout and accessibility bugs",
       "url": "https://github.com/pierridotite/mobile-agent-testers",
       "homepage": null,
-      "stars": 2589,
-      "forks": 266,
-      "watchers": 2589,
+      "stars": 2683,
+      "forks": 282,
+      "watchers": 2683,
       "language": "Python",
       "topics": [
         "accessibility-testing",
@@ -457,8 +457,8 @@
         "url": "https://github.com/pierridotite"
       },
       "createdAt": "2026-11-16T19:11:44Z",
-      "updatedAt": "2026-11-27T17:47:58Z",
-      "firstSeenAt": "2026-11-27T17:55:04.413Z",
+      "updatedAt": "2026-11-28T16:39:43Z",
+      "firstSeenAt": "2026-11-28T16:41:37.515Z",
       "isNew": true,
       "existing": false
     },
@@ -470,9 +470,9 @@
       "description": ":books: The starting point of your career as a Software Quality Assurance Engineer | Quality Automation Engineer :books:",
       "url": "https://github.com/fityanos/awesome-quality-assurance-roadmap",
       "homepage": null,
-      "stars": 2214,
+      "stars": 2213,
       "forks": 363,
-      "watchers": 2214,
+      "watchers": 2213,
       "language": null,
       "topics": [
         "api-testing",
@@ -493,8 +493,8 @@
         "url": "https://github.com/fityanos"
       },
       "createdAt": "2018-02-11T14:53:01Z",
-      "updatedAt": "2026-11-26T13:56:39Z",
-      "firstSeenAt": "2026-11-27T17:55:04.413Z",
+      "updatedAt": "2026-11-28T14:30:36Z",
+      "firstSeenAt": "2026-11-28T16:41:37.515Z",
       "isNew": true,
       "existing": false
     },
@@ -524,7 +524,7 @@
       },
       "createdAt": "2019-03-15T18:05:12Z",
       "updatedAt": "2026-11-22T16:34:39Z",
-      "firstSeenAt": "2026-11-27T17:55:04.413Z",
+      "firstSeenAt": "2026-11-28T16:41:37.515Z",
       "isNew": true,
       "existing": false
     },
@@ -536,9 +536,9 @@
       "description": "It is my attempt to create Clean Architecture based application in TypeScript.",
       "url": "https://github.com/pvarentsov/typescript-clean-architecture",
       "homepage": null,
-      "stars": 1505,
+      "stars": 1504,
       "forks": 178,
-      "watchers": 1505,
+      "watchers": 1504,
       "language": "TypeScript",
       "topics": [
         "back-end",
@@ -557,8 +557,8 @@
         "url": "https://github.com/pvarentsov"
       },
       "createdAt": "2020-07-07T17:19:36Z",
-      "updatedAt": "2026-11-25T16:40:13Z",
-      "firstSeenAt": "2026-11-27T17:55:04.413Z",
+      "updatedAt": "2026-11-28T15:21:02Z",
+      "firstSeenAt": "2026-11-28T16:41:37.515Z",
       "isNew": true,
       "existing": false
     },
@@ -594,7 +594,7 @@
       },
       "createdAt": "2017-01-30T15:45:30Z",
       "updatedAt": "2026-11-19T20:19:18Z",
-      "firstSeenAt": "2026-11-27T17:55:04.413Z",
+      "firstSeenAt": "2026-11-28T16:41:37.515Z",
       "isNew": true,
       "existing": false
     },
@@ -606,9 +606,9 @@
       "description": "The open-source Playwright library for AI browser regression testing with intelligent caching, auto-healing, and multi-model verification.",
       "url": "https://github.com/bug0inc/qa-agent",
       "homepage": "https://ai.bug0.com",
-      "stars": 1337,
-      "forks": 190,
-      "watchers": 1337,
+      "stars": 1338,
+      "forks": 191,
+      "watchers": 1338,
       "language": "TypeScript",
       "topics": [
         "ai",
@@ -633,8 +633,8 @@
         "url": "https://github.com/bug0inc"
       },
       "createdAt": "2026-03-29T18:22:06Z",
-      "updatedAt": "2026-11-27T09:43:36Z",
-      "firstSeenAt": "2026-11-27T17:55:04.413Z",
+      "updatedAt": "2026-11-28T03:48:22Z",
+      "firstSeenAt": "2026-11-28T16:41:37.515Z",
       "isNew": true,
       "existing": false
     },
@@ -646,9 +646,9 @@
       "description": "Testsigma is a quality intelligence platform for AI-first engineering teams.  AI made developers faster. More code ships, more surface area needs testing, and coverage gaps open faster than teams can close them.",
       "url": "https://github.com/testsigmahq/testsigma",
       "homepage": "https://testsigma.com",
-      "stars": 1236,
+      "stars": 1235,
       "forks": 261,
-      "watchers": 1236,
+      "watchers": 1235,
       "language": "Java",
       "topics": [
         "automated-testing",
@@ -678,8 +678,8 @@
         "url": "https://github.com/testsigmahq"
       },
       "createdAt": "2021-12-27T08:20:06Z",
-      "updatedAt": "2026-11-26T19:52:36Z",
-      "firstSeenAt": "2026-11-27T17:55:04.413Z",
+      "updatedAt": "2026-11-28T15:42:30Z",
+      "firstSeenAt": "2026-11-28T16:41:37.515Z",
       "isNew": true,
       "existing": false
     },
@@ -724,7 +724,7 @@
       },
       "createdAt": "2024-02-13T06:36:15Z",
       "updatedAt": "2026-11-20T19:21:10Z",
-      "firstSeenAt": "2026-11-27T17:55:04.413Z",
+      "firstSeenAt": "2026-11-28T16:41:37.515Z",
       "isNew": true,
       "existing": false
     },
@@ -765,7 +765,7 @@
       },
       "createdAt": "2010-08-03T03:58:46Z",
       "updatedAt": "2026-11-19T18:34:10Z",
-      "firstSeenAt": "2026-11-27T17:55:04.413Z",
+      "firstSeenAt": "2026-11-28T16:41:37.515Z",
       "isNew": true,
       "existing": false
     },
@@ -797,7 +797,7 @@
       },
       "createdAt": "2025-06-05T21:16:31Z",
       "updatedAt": "2026-11-25T20:51:19Z",
-      "firstSeenAt": "2026-11-27T17:55:04.413Z",
+      "firstSeenAt": "2026-11-28T16:41:37.515Z",
       "isNew": true,
       "existing": false
     },
@@ -809,9 +809,9 @@
       "description": "Intelligent cloud testing made easy.",
       "url": "https://github.com/microsoft/XStudio",
       "homepage": null,
-      "stars": 1032,
+      "stars": 1031,
       "forks": 109,
-      "watchers": 1032,
+      "watchers": 1031,
       "language": "Java",
       "topics": [
         "azure",
@@ -837,8 +837,8 @@
         "url": "https://github.com/microsoft"
       },
       "createdAt": "2022-04-28T09:18:16Z",
-      "updatedAt": "2026-11-26T05:54:00Z",
-      "firstSeenAt": "2026-11-27T17:55:04.413Z",
+      "updatedAt": "2026-11-28T15:02:22Z",
+      "firstSeenAt": "2026-11-28T16:41:37.515Z",
       "isNew": true,
       "existing": false
     },
@@ -876,7 +876,7 @@
       },
       "createdAt": "2018-11-01T15:11:47Z",
       "updatedAt": "2026-11-22T15:29:48Z",
-      "firstSeenAt": "2026-11-27T17:55:04.413Z",
+      "firstSeenAt": "2026-11-28T16:41:37.515Z",
       "isNew": true,
       "existing": false
     },
@@ -888,9 +888,9 @@
       "description": "Testplane (ex-hermione) browser test runner based on mocha and wdio",
       "url": "https://github.com/gemini-testing/testplane",
       "homepage": "https://testplane.io",
-      "stars": 834,
+      "stars": 833,
       "forks": 80,
-      "watchers": 834,
+      "watchers": 833,
       "language": "TypeScript",
       "topics": [
         "automation",
@@ -917,8 +917,8 @@
         "url": "https://github.com/gemini-testing"
       },
       "createdAt": "2016-02-17T11:26:05Z",
-      "updatedAt": "2026-11-19T19:53:37Z",
-      "firstSeenAt": "2026-11-27T17:55:04.413Z",
+      "updatedAt": "2026-11-28T14:33:24Z",
+      "firstSeenAt": "2026-11-28T16:41:37.515Z",
       "isNew": true,
       "existing": false
     },
@@ -952,7 +952,7 @@
       },
       "createdAt": "2015-04-17T08:52:14Z",
       "updatedAt": "2026-11-27T11:39:29Z",
-      "firstSeenAt": "2026-11-27T17:55:04.413Z",
+      "firstSeenAt": "2026-11-28T16:41:37.515Z",
       "isNew": true,
       "existing": false
     },
@@ -964,9 +964,9 @@
       "description": "⚡ An Electron & Nuxt.js / Vue.js quick start boilerplate with vue-cli scaffolding, electron-builder, unit/e2e testing, vue-devtools",
       "url": "https://github.com/michalzaq12/electron-nuxt",
       "homepage": "https://michalzaq12.github.io/electron-nuxt",
-      "stars": 719,
+      "stars": 718,
       "forks": 76,
-      "watchers": 719,
+      "watchers": 718,
       "language": "JavaScript",
       "topics": [
         "boilerplate",
@@ -988,8 +988,8 @@
         "url": "https://github.com/michalzaq12"
       },
       "createdAt": "2019-06-03T08:54:58Z",
-      "updatedAt": "2026-11-19T21:25:12Z",
-      "firstSeenAt": "2026-11-27T17:55:04.413Z",
+      "updatedAt": "2026-11-28T15:01:48Z",
+      "firstSeenAt": "2026-11-28T16:41:37.515Z",
       "isNew": true,
       "existing": false
     },
@@ -1032,7 +1032,7 @@
       },
       "createdAt": "2016-06-16T16:20:06Z",
       "updatedAt": "2026-11-23T18:48:07Z",
-      "firstSeenAt": "2026-11-27T17:55:04.413Z",
+      "firstSeenAt": "2026-11-28T16:41:37.515Z",
       "isNew": true,
       "existing": false
     },
@@ -1044,9 +1044,9 @@
       "description": "REST API Testing Tool for all levels in a Test Pyramid",
       "url": "https://github.com/pactumjs/pactum",
       "homepage": "https://pactumjs.github.io",
-      "stars": 622,
+      "stars": 621,
       "forks": 62,
-      "watchers": 622,
+      "watchers": 621,
       "language": "JavaScript",
       "topics": [
         "api-testing",
@@ -1070,8 +1070,8 @@
         "url": "https://github.com/pactumjs"
       },
       "createdAt": "2019-12-25T11:53:42Z",
-      "updatedAt": "2026-11-19T21:38:50Z",
-      "firstSeenAt": "2026-11-27T17:55:04.413Z",
+      "updatedAt": "2026-11-28T15:15:15Z",
+      "firstSeenAt": "2026-11-28T16:41:37.515Z",
       "isNew": true,
       "existing": false
     },
@@ -1106,7 +1106,7 @@
       },
       "createdAt": "2020-07-26T13:46:10Z",
       "updatedAt": "2026-11-24T08:22:35Z",
-      "firstSeenAt": "2026-11-27T17:55:04.413Z",
+      "firstSeenAt": "2026-11-28T16:41:37.515Z",
       "isNew": true,
       "existing": false
     },
@@ -1118,9 +1118,9 @@
       "description": "Mobilewright is a dev framework for Mobile App Testing and Automation. It allows testing iOS/Android app on real devices, emulators and simulators with a single API. ",
       "url": "https://github.com/mobile-next/mobilewright",
       "homepage": "https://mobilewright.dev",
-      "stars": 495,
+      "stars": 497,
       "forks": 74,
-      "watchers": 495,
+      "watchers": 497,
       "language": "TypeScript",
       "topics": [
         "ai",
@@ -1141,8 +1141,8 @@
         "url": "https://github.com/mobile-next"
       },
       "createdAt": "2026-03-24T10:22:09Z",
-      "updatedAt": "2026-11-25T14:02:38Z",
-      "firstSeenAt": "2026-11-27T17:55:04.413Z",
+      "updatedAt": "2026-11-28T15:52:52Z",
+      "firstSeenAt": "2026-11-28T16:41:37.515Z",
       "isNew": true,
       "existing": false
     },
@@ -1154,9 +1154,9 @@
       "description": "Java test automation framework for web, mobile, API, CLI, database, and desktop E2E testing with a fluent API and built-in reporting.",
       "url": "https://github.com/ShaftHQ/SHAFT_ENGINE",
       "homepage": "https://shafthq.github.io/",
-      "stars": 423,
+      "stars": 424,
       "forks": 157,
-      "watchers": 423,
+      "watchers": 424,
       "language": "Java",
       "topics": [
         "automation",
@@ -1176,8 +1176,8 @@
         "url": "https://github.com/ShaftHQ"
       },
       "createdAt": "2018-07-15T07:02:02Z",
-      "updatedAt": "2026-11-27T17:32:54Z",
-      "firstSeenAt": "2026-11-27T17:55:04.413Z",
+      "updatedAt": "2026-11-28T06:34:50Z",
+      "firstSeenAt": "2026-11-28T16:41:37.515Z",
       "isNew": true,
       "existing": false
     },
@@ -1222,7 +1222,7 @@
       },
       "createdAt": "2026-01-29T20:55:29Z",
       "updatedAt": "2026-11-27T07:54:12Z",
-      "firstSeenAt": "2026-11-27T17:55:04.413Z",
+      "firstSeenAt": "2026-11-28T16:41:37.515Z",
       "isNew": true,
       "existing": false
     },
@@ -1234,9 +1234,9 @@
       "description": "The fastest e2e testing framework: a drop-in replacement for Playwright. 2-4x faster than Playwright and insanely faster than Cypress, WebdriverIO, Selenium and Puppeteer. The best Playwright alternative.",
       "url": "https://github.com/xcodebeast/flashwright",
       "homepage": "https://flashwright.dev",
-      "stars": 388,
+      "stars": 391,
       "forks": 9,
-      "watchers": 388,
+      "watchers": 391,
       "language": "TypeScript",
       "topics": [
         "ai-agents",
@@ -1263,8 +1263,8 @@
         "url": "https://github.com/xcodebeast"
       },
       "createdAt": "2026-10-08T07:05:39Z",
-      "updatedAt": "2026-11-27T17:22:59Z",
-      "firstSeenAt": "2026-11-27T17:55:04.413Z",
+      "updatedAt": "2026-11-28T09:20:17Z",
+      "firstSeenAt": "2026-11-28T16:41:37.515Z",
       "isNew": true,
       "existing": false
     },
@@ -1298,7 +1298,7 @@
       },
       "createdAt": "2017-05-03T03:45:27Z",
       "updatedAt": "2026-11-19T20:27:02Z",
-      "firstSeenAt": "2026-11-27T17:55:04.413Z",
+      "firstSeenAt": "2026-11-28T16:41:37.515Z",
       "isNew": true,
       "existing": false
     },
@@ -1333,7 +1333,7 @@
       },
       "createdAt": "2023-07-23T20:55:17Z",
       "updatedAt": "2026-10-09T15:23:11Z",
-      "firstSeenAt": "2026-11-27T17:55:04.413Z",
+      "firstSeenAt": "2026-11-28T16:41:37.515Z",
       "isNew": true,
       "existing": false
     },
@@ -1366,7 +1366,7 @@
       },
       "createdAt": "2019-03-09T00:23:37Z",
       "updatedAt": "2026-11-27T07:43:12Z",
-      "firstSeenAt": "2026-11-27T17:55:04.413Z",
+      "firstSeenAt": "2026-11-28T16:41:37.515Z",
       "isNew": true,
       "existing": false
     },
@@ -1378,9 +1378,9 @@
       "description": "💻 control, record, & test any tui app / cli with popular terminals - makes the terminal fully accessible to AI",
       "url": "https://github.com/microsoft/tui-test",
       "homepage": "https://tui-test.dev",
-      "stars": 323,
+      "stars": 324,
       "forks": 33,
-      "watchers": 323,
+      "watchers": 324,
       "language": "Rust",
       "topics": [
         "ai-tools",
@@ -1404,8 +1404,8 @@
         "url": "https://github.com/microsoft"
       },
       "createdAt": "2024-01-25T20:11:22Z",
-      "updatedAt": "2026-11-24T17:15:27Z",
-      "firstSeenAt": "2026-11-27T17:55:04.413Z",
+      "updatedAt": "2026-11-27T20:19:00Z",
+      "firstSeenAt": "2026-11-28T16:41:37.515Z",
       "isNew": true,
       "existing": false
     },
@@ -1446,7 +1446,7 @@
       },
       "createdAt": "2026-03-12T01:47:17Z",
       "updatedAt": "2026-11-23T17:07:33Z",
-      "firstSeenAt": "2026-11-27T17:55:04.413Z",
+      "firstSeenAt": "2026-11-28T16:41:37.515Z",
       "isNew": true,
       "existing": false
     },
@@ -1458,9 +1458,9 @@
       "description": "50 QA and test-automation skills for Claude Code, Codex, Cursor, and any Agent Skills Standard runtime.",
       "url": "https://github.com/petrkindlmann/qa-skills",
       "homepage": "https://qa-skills.com",
-      "stars": 309,
+      "stars": 310,
       "forks": 50,
-      "watchers": 309,
+      "watchers": 310,
       "language": "JavaScript",
       "topics": [
         "agent-skills",
@@ -1490,8 +1490,8 @@
         "url": "https://github.com/petrkindlmann"
       },
       "createdAt": "2026-03-23T16:11:04Z",
-      "updatedAt": "2026-11-27T14:25:15Z",
-      "firstSeenAt": "2026-11-27T17:55:04.413Z",
+      "updatedAt": "2026-11-28T07:25:49Z",
+      "firstSeenAt": "2026-11-28T16:41:37.515Z",
       "isNew": true,
       "existing": true
     },
@@ -1529,7 +1529,7 @@
       },
       "createdAt": "2023-01-18T13:03:34Z",
       "updatedAt": "2026-11-26T19:24:37Z",
-      "firstSeenAt": "2026-11-27T17:55:04.413Z",
+      "firstSeenAt": "2026-11-28T16:41:37.515Z",
       "isNew": true,
       "existing": false
     },
@@ -1574,7 +1574,7 @@
       },
       "createdAt": "2017-12-29T15:58:24Z",
       "updatedAt": "2026-11-22T20:38:15Z",
-      "firstSeenAt": "2026-11-27T17:55:04.413Z",
+      "firstSeenAt": "2026-11-28T16:41:37.515Z",
       "isNew": true,
       "existing": false
     },
@@ -1605,7 +1605,7 @@
       },
       "createdAt": "2021-11-19T16:14:05Z",
       "updatedAt": "2026-11-21T23:32:25Z",
-      "firstSeenAt": "2026-11-27T17:55:04.413Z",
+      "firstSeenAt": "2026-11-28T16:41:37.515Z",
       "isNew": true,
       "existing": false
     },
@@ -1645,7 +1645,7 @@
       },
       "createdAt": "2026-04-14T11:10:09Z",
       "updatedAt": "2026-11-27T16:59:58Z",
-      "firstSeenAt": "2026-11-27T17:55:04.413Z",
+      "firstSeenAt": "2026-11-28T16:41:37.515Z",
       "isNew": true,
       "existing": false
     },
@@ -1682,7 +1682,7 @@
       },
       "createdAt": "2023-02-16T20:59:01Z",
       "updatedAt": "2026-10-13T15:32:17Z",
-      "firstSeenAt": "2026-11-27T17:55:04.413Z",
+      "firstSeenAt": "2026-11-28T16:41:37.515Z",
       "isNew": true,
       "existing": false
     },
@@ -1727,7 +1727,7 @@
       },
       "createdAt": "2026-01-12T09:20:28Z",
       "updatedAt": "2026-11-25T19:42:37Z",
-      "firstSeenAt": "2026-11-27T17:55:04.413Z",
+      "firstSeenAt": "2026-11-28T16:41:37.515Z",
       "isNew": true,
       "existing": false
     },
@@ -1770,7 +1770,7 @@
       },
       "createdAt": "2020-05-01T11:05:44Z",
       "updatedAt": "2026-11-03T10:00:15Z",
-      "firstSeenAt": "2026-11-27T17:55:04.413Z",
+      "firstSeenAt": "2026-11-28T16:41:37.515Z",
       "isNew": true,
       "existing": true
     },
@@ -1815,7 +1815,7 @@
       },
       "createdAt": "2025-08-21T19:11:09Z",
       "updatedAt": "2026-11-18T09:38:12Z",
-      "firstSeenAt": "2026-11-27T17:55:04.413Z",
+      "firstSeenAt": "2026-11-28T16:41:37.515Z",
       "isNew": true,
       "existing": false
     },
@@ -1844,7 +1844,7 @@
       },
       "createdAt": "2020-02-26T19:01:26Z",
       "updatedAt": "2026-09-28T03:34:01Z",
-      "firstSeenAt": "2026-11-27T17:55:04.413Z",
+      "firstSeenAt": "2026-11-28T16:41:37.515Z",
       "isNew": true,
       "existing": false
     },
@@ -1884,7 +1884,7 @@
       },
       "createdAt": "2025-11-11T09:34:40Z",
       "updatedAt": "2026-11-18T14:35:16Z",
-      "firstSeenAt": "2026-11-27T17:55:04.413Z",
+      "firstSeenAt": "2026-11-28T16:41:37.515Z",
       "isNew": true,
       "existing": false
     },
@@ -1918,7 +1918,7 @@
       },
       "createdAt": "2020-10-22T18:33:52Z",
       "updatedAt": "2026-11-27T16:31:31Z",
-      "firstSeenAt": "2026-11-27T17:55:04.413Z",
+      "firstSeenAt": "2026-11-28T16:41:37.515Z",
       "isNew": true,
       "existing": false
     }
