@@ -1,6 +1,6 @@
 {
   "topic": "flashcard",
-  "fetchedAt": "2026-12-04T16:40:53.968Z",
+  "fetchedAt": "2026-12-05T16:50:24.846Z",
   "count": 50,
   "newCount": 50,
   "existingCount": 0,
@@ -42,7 +42,7 @@
       },
       "createdAt": "2024-03-03T10:58:05Z",
       "updatedAt": "2026-12-03T06:06:33Z",
-      "firstSeenAt": "2026-12-04T16:40:53.968Z",
+      "firstSeenAt": "2026-12-05T16:50:24.846Z",
       "isNew": true,
       "existing": false
     },
@@ -70,7 +70,7 @@
       },
       "createdAt": "2022-11-28T10:41:11Z",
       "updatedAt": "2026-12-04T08:20:44Z",
-      "firstSeenAt": "2026-12-04T16:40:53.968Z",
+      "firstSeenAt": "2026-12-05T16:50:24.846Z",
       "isNew": true,
       "existing": false
     },
@@ -97,7 +97,7 @@
       },
       "createdAt": "2021-05-22T13:26:01Z",
       "updatedAt": "2026-12-01T03:55:20Z",
-      "firstSeenAt": "2026-12-04T16:40:53.968Z",
+      "firstSeenAt": "2026-12-05T16:50:24.846Z",
       "isNew": true,
       "existing": false
     },
@@ -128,7 +128,7 @@
       },
       "createdAt": "2018-06-02T00:40:00Z",
       "updatedAt": "2026-11-02T01:18:39Z",
-      "firstSeenAt": "2026-12-04T16:40:53.968Z",
+      "firstSeenAt": "2026-12-05T16:50:24.846Z",
       "isNew": true,
       "existing": false
     },
@@ -158,7 +158,7 @@
       },
       "createdAt": "2022-02-26T04:33:00Z",
       "updatedAt": "2026-10-02T12:35:58Z",
-      "firstSeenAt": "2026-12-04T16:40:53.968Z",
+      "firstSeenAt": "2026-12-05T16:50:24.846Z",
       "isNew": true,
       "existing": false
     },
@@ -191,7 +191,45 @@
       },
       "createdAt": "2022-09-04T12:34:02Z",
       "updatedAt": "2026-11-29T11:29:38Z",
-      "firstSeenAt": "2026-12-04T16:40:53.968Z",
+      "firstSeenAt": "2026-12-05T16:50:24.846Z",
+      "isNew": true,
+      "existing": false
+    },
+    {
+      "id": "gh-topic-1481044652",
+      "repoId": 1481044652,
+      "fullName": "b8mi/RecallDeck",
+      "name": "RecallDeck",
+      "description": "Local-first spaced repetition flashcard app built with Python, Tkinter, and SQLite. Features SM-2 scheduling, study analytics, progress charts, and JSON/CSV import/export.",
+      "url": "https://github.com/b8mi/RecallDeck",
+      "homepage": null,
+      "stars": 92,
+      "forks": 0,
+      "watchers": 92,
+      "language": "Python",
+      "topics": [
+        "flashcard",
+        "flashcard-app",
+        "flashcard-application",
+        "flashcards",
+        "flashcards-app",
+        "flashcards-generator",
+        "open-source",
+        "opensource",
+        "python",
+        "tool",
+        "tool-use",
+        "toolkit",
+        "tools"
+      ],
+      "owner": {
+        "login": "b8mi",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/228583818?v=4",
+        "url": "https://github.com/b8mi"
+      },
+      "createdAt": "2026-12-02T17:06:26Z",
+      "updatedAt": "2026-12-04T20:59:52Z",
+      "firstSeenAt": "2026-12-05T16:50:24.846Z",
       "isNew": true,
       "existing": false
     },
@@ -222,45 +260,7 @@
       },
       "createdAt": "2021-09-16T06:12:21Z",
       "updatedAt": "2026-11-16T03:25:12Z",
-      "firstSeenAt": "2026-12-04T16:40:53.968Z",
-      "isNew": true,
-      "existing": false
-    },
-    {
-      "id": "gh-topic-1481044652",
-      "repoId": 1481044652,
-      "fullName": "b8mi/RecallDeck",
-      "name": "RecallDeck",
-      "description": "Local-first spaced repetition flashcard app built with Python, Tkinter, and SQLite. Features SM-2 scheduling, study analytics, progress charts, and JSON/CSV import/export.",
-      "url": "https://github.com/b8mi/RecallDeck",
-      "homepage": null,
-      "stars": 79,
-      "forks": 0,
-      "watchers": 79,
-      "language": "Python",
-      "topics": [
-        "flashcard",
-        "flashcard-app",
-        "flashcard-application",
-        "flashcards",
-        "flashcards-app",
-        "flashcards-generator",
-        "open-source",
-        "opensource",
-        "python",
-        "tool",
-        "tool-use",
-        "toolkit",
-        "tools"
-      ],
-      "owner": {
-        "login": "b8mi",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/228583818?v=4",
-        "url": "https://github.com/b8mi"
-      },
-      "createdAt": "2026-12-02T17:06:26Z",
-      "updatedAt": "2026-12-04T13:35:11Z",
-      "firstSeenAt": "2026-12-04T16:40:53.968Z",
+      "firstSeenAt": "2026-12-05T16:50:24.846Z",
       "isNew": true,
       "existing": false
     },
@@ -291,7 +291,7 @@
       },
       "createdAt": "2023-10-06T16:20:07Z",
       "updatedAt": "2026-11-22T18:07:14Z",
-      "firstSeenAt": "2026-12-04T16:40:53.968Z",
+      "firstSeenAt": "2026-12-05T16:50:24.846Z",
       "isNew": true,
       "existing": false
     },
@@ -325,7 +325,7 @@
       },
       "createdAt": "2021-12-21T03:24:06Z",
       "updatedAt": "2026-11-10T02:24:46Z",
-      "firstSeenAt": "2026-12-04T16:40:53.968Z",
+      "firstSeenAt": "2026-12-05T16:50:24.846Z",
       "isNew": true,
       "existing": false
     },
@@ -353,7 +353,7 @@
       },
       "createdAt": "2022-11-26T15:16:03Z",
       "updatedAt": "2026-10-27T02:05:31Z",
-      "firstSeenAt": "2026-12-04T16:40:53.968Z",
+      "firstSeenAt": "2026-12-05T16:50:24.846Z",
       "isNew": true,
       "existing": false
     },
@@ -385,7 +385,7 @@
       },
       "createdAt": "2020-07-24T22:09:32Z",
       "updatedAt": "2026-05-10T09:37:27Z",
-      "firstSeenAt": "2026-12-04T16:40:53.968Z",
+      "firstSeenAt": "2026-12-05T16:50:24.846Z",
       "isNew": true,
       "existing": false
     },
@@ -418,7 +418,7 @@
       },
       "createdAt": "2019-05-13T20:00:38Z",
       "updatedAt": "2026-07-01T08:49:33Z",
-      "firstSeenAt": "2026-12-04T16:40:53.968Z",
+      "firstSeenAt": "2026-12-05T16:50:24.846Z",
       "isNew": true,
       "existing": false
     },
@@ -454,7 +454,7 @@
       },
       "createdAt": "2025-06-17T13:59:51Z",
       "updatedAt": "2026-11-14T14:37:41Z",
-      "firstSeenAt": "2026-12-04T16:40:53.968Z",
+      "firstSeenAt": "2026-12-05T16:50:24.846Z",
       "isNew": true,
       "existing": false
     },
@@ -495,7 +495,7 @@
       },
       "createdAt": "2022-10-30T12:26:00Z",
       "updatedAt": "2026-04-15T08:45:38Z",
-      "firstSeenAt": "2026-12-04T16:40:53.968Z",
+      "firstSeenAt": "2026-12-05T16:50:24.846Z",
       "isNew": true,
       "existing": false
     },
@@ -533,7 +533,7 @@
       },
       "createdAt": "2020-02-03T21:32:26Z",
       "updatedAt": "2026-06-01T05:08:37Z",
-      "firstSeenAt": "2026-12-04T16:40:53.968Z",
+      "firstSeenAt": "2026-12-05T16:50:24.846Z",
       "isNew": true,
       "existing": false
     },
@@ -563,7 +563,7 @@
       },
       "createdAt": "2018-09-29T21:18:41Z",
       "updatedAt": "2025-12-09T13:28:21Z",
-      "firstSeenAt": "2026-12-04T16:40:53.968Z",
+      "firstSeenAt": "2026-12-05T16:50:24.846Z",
       "isNew": true,
       "existing": false
     },
@@ -597,7 +597,7 @@
       },
       "createdAt": "2022-12-13T21:22:46Z",
       "updatedAt": "2026-11-29T20:46:55Z",
-      "firstSeenAt": "2026-12-04T16:40:53.968Z",
+      "firstSeenAt": "2026-12-05T16:50:24.846Z",
       "isNew": true,
       "existing": false
     },
@@ -642,7 +642,7 @@
       },
       "createdAt": "2022-08-01T15:03:06Z",
       "updatedAt": "2026-10-29T22:49:44Z",
-      "firstSeenAt": "2026-12-04T16:40:53.968Z",
+      "firstSeenAt": "2026-12-05T16:50:24.846Z",
       "isNew": true,
       "existing": false
     },
@@ -672,7 +672,39 @@
       },
       "createdAt": "2020-05-18T13:25:16Z",
       "updatedAt": "2026-11-10T09:35:00Z",
-      "firstSeenAt": "2026-12-04T16:40:53.968Z",
+      "firstSeenAt": "2026-12-05T16:50:24.846Z",
+      "isNew": true,
+      "existing": false
+    },
+    {
+      "id": "gh-topic-1071592173",
+      "repoId": 1071592173,
+      "fullName": "NguyenMinhDuc163/Card-Mind",
+      "name": "Card-Mind",
+      "description": "Smart flashcard learning app built with Flutter and Firebase, featuring spaced repetition for effective memorization.",
+      "url": "https://github.com/NguyenMinhDuc163/Card-Mind",
+      "homepage": "https://nguyenminhduc163.github.io/Card-Mind",
+      "stars": 18,
+      "forks": 4,
+      "watchers": 18,
+      "language": "Dart",
+      "topics": [
+        "dart",
+        "firebase",
+        "flashcard",
+        "flutter",
+        "hive",
+        "mobile",
+        "spaced-repetition"
+      ],
+      "owner": {
+        "login": "NguyenMinhDuc163",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/98523496?v=4",
+        "url": "https://github.com/NguyenMinhDuc163"
+      },
+      "createdAt": "2025-10-07T14:51:56Z",
+      "updatedAt": "2026-12-05T09:22:59Z",
+      "firstSeenAt": "2026-12-05T16:50:24.846Z",
       "isNew": true,
       "existing": false
     },
@@ -702,7 +734,39 @@
       },
       "createdAt": "2019-07-28T03:48:20Z",
       "updatedAt": "2025-09-22T15:49:27Z",
-      "firstSeenAt": "2026-12-04T16:40:53.968Z",
+      "firstSeenAt": "2026-12-05T16:50:24.846Z",
+      "isNew": true,
+      "existing": false
+    },
+    {
+      "id": "gh-topic-745126997",
+      "repoId": 745126997,
+      "fullName": "NguyenMinhDuc163/English-card",
+      "name": "English-card",
+      "description": "Flutter vocabulary learning app using digital flashcards with quiz mode, vocabulary sets, and progress tracking.",
+      "url": "https://github.com/NguyenMinhDuc163/English-card",
+      "homepage": null,
+      "stars": 17,
+      "forks": 0,
+      "watchers": 17,
+      "language": "Dart",
+      "topics": [
+        "android",
+        "dart",
+        "education",
+        "flashcard",
+        "flutter",
+        "mobile",
+        "vocabulary"
+      ],
+      "owner": {
+        "login": "NguyenMinhDuc163",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/98523496?v=4",
+        "url": "https://github.com/NguyenMinhDuc163"
+      },
+      "createdAt": "2024-01-18T17:37:34Z",
+      "updatedAt": "2026-12-05T09:25:18Z",
+      "firstSeenAt": "2026-12-05T16:50:24.846Z",
       "isNew": true,
       "existing": false
     },
@@ -731,7 +795,7 @@
       },
       "createdAt": "2021-09-27T12:36:14Z",
       "updatedAt": "2024-06-12T12:49:39Z",
-      "firstSeenAt": "2026-12-04T16:40:53.968Z",
+      "firstSeenAt": "2026-12-05T16:50:24.846Z",
       "isNew": true,
       "existing": false
     },
@@ -764,7 +828,7 @@
       },
       "createdAt": "2021-06-10T04:31:47Z",
       "updatedAt": "2026-04-18T15:55:02Z",
-      "firstSeenAt": "2026-12-04T16:40:53.968Z",
+      "firstSeenAt": "2026-12-05T16:50:24.846Z",
       "isNew": true,
       "existing": false
     },
@@ -796,7 +860,7 @@
       },
       "createdAt": "2023-05-22T07:36:17Z",
       "updatedAt": "2026-10-20T11:15:33Z",
-      "firstSeenAt": "2026-12-04T16:40:53.968Z",
+      "firstSeenAt": "2026-12-05T16:50:24.846Z",
       "isNew": true,
       "existing": false
     },
@@ -830,7 +894,7 @@
       },
       "createdAt": "2025-07-03T05:37:33Z",
       "updatedAt": "2026-09-14T11:08:21Z",
-      "firstSeenAt": "2026-12-04T16:40:53.968Z",
+      "firstSeenAt": "2026-12-05T16:50:24.846Z",
       "isNew": true,
       "existing": false
     },
@@ -860,7 +924,7 @@
       },
       "createdAt": "2021-02-13T00:35:36Z",
       "updatedAt": "2025-12-09T13:43:31Z",
-      "firstSeenAt": "2026-12-04T16:40:53.968Z",
+      "firstSeenAt": "2026-12-05T16:50:24.846Z",
       "isNew": true,
       "existing": false
     },
@@ -894,7 +958,7 @@
       },
       "createdAt": "2023-10-07T04:15:56Z",
       "updatedAt": "2026-09-08T05:17:01Z",
-      "firstSeenAt": "2026-12-04T16:40:53.968Z",
+      "firstSeenAt": "2026-12-05T16:50:24.846Z",
       "isNew": true,
       "existing": false
     },
@@ -927,7 +991,7 @@
       },
       "createdAt": "2023-11-17T16:01:29Z",
       "updatedAt": "2026-05-17T06:27:41Z",
-      "firstSeenAt": "2026-12-04T16:40:53.968Z",
+      "firstSeenAt": "2026-12-05T16:50:24.846Z",
       "isNew": true,
       "existing": false
     },
@@ -956,7 +1020,7 @@
       },
       "createdAt": "2020-07-31T15:13:54Z",
       "updatedAt": "2026-07-22T10:43:58Z",
-      "firstSeenAt": "2026-12-04T16:40:53.968Z",
+      "firstSeenAt": "2026-12-05T16:50:24.846Z",
       "isNew": true,
       "existing": false
     },
@@ -985,7 +1049,7 @@
       },
       "createdAt": "2021-03-28T00:21:24Z",
       "updatedAt": "2026-09-02T22:57:47Z",
-      "firstSeenAt": "2026-12-04T16:40:53.968Z",
+      "firstSeenAt": "2026-12-05T16:50:24.846Z",
       "isNew": true,
       "existing": false
     },
@@ -1016,7 +1080,7 @@
       },
       "createdAt": "2026-01-18T03:35:38Z",
       "updatedAt": "2026-10-07T10:11:49Z",
-      "firstSeenAt": "2026-12-04T16:40:53.968Z",
+      "firstSeenAt": "2026-12-05T16:50:24.846Z",
       "isNew": true,
       "existing": false
     },
@@ -1046,7 +1110,7 @@
       },
       "createdAt": "2024-08-29T05:01:40Z",
       "updatedAt": "2026-04-04T02:38:04Z",
-      "firstSeenAt": "2026-12-04T16:40:53.968Z",
+      "firstSeenAt": "2026-12-05T16:50:24.846Z",
       "isNew": true,
       "existing": false
     },
@@ -1076,7 +1140,7 @@
       },
       "createdAt": "2022-04-17T08:40:46Z",
       "updatedAt": "2025-04-28T22:50:35Z",
-      "firstSeenAt": "2026-12-04T16:40:53.968Z",
+      "firstSeenAt": "2026-12-05T16:50:24.846Z",
       "isNew": true,
       "existing": false
     },
@@ -1114,7 +1178,7 @@
       },
       "createdAt": "2021-08-31T13:57:37Z",
       "updatedAt": "2025-12-09T13:47:25Z",
-      "firstSeenAt": "2026-12-04T16:40:53.968Z",
+      "firstSeenAt": "2026-12-05T16:50:24.846Z",
       "isNew": true,
       "existing": false
     },
@@ -1143,7 +1207,7 @@
       },
       "createdAt": "2020-07-12T10:01:30Z",
       "updatedAt": "2024-01-25T16:08:31Z",
-      "firstSeenAt": "2026-12-04T16:40:53.968Z",
+      "firstSeenAt": "2026-12-05T16:50:24.846Z",
       "isNew": true,
       "existing": false
     },
@@ -1171,41 +1235,7 @@
       },
       "createdAt": "2018-10-16T10:32:47Z",
       "updatedAt": "2026-03-03T21:59:45Z",
-      "firstSeenAt": "2026-12-04T16:40:53.968Z",
-      "isNew": true,
-      "existing": false
-    },
-    {
-      "id": "gh-topic-626522529",
-      "repoId": 626522529,
-      "fullName": "cdmoro/anki-material-flashcard",
-      "name": "anki-material-flashcard",
-      "description": "Material-based Anki flashcards",
-      "url": "https://github.com/cdmoro/anki-material-flashcard",
-      "homepage": "https://codepen.io/cdmoro/pen/gOBrMqz",
-      "stars": 7,
-      "forks": 0,
-      "watchers": 7,
-      "language": "CSS",
-      "topics": [
-        "anki",
-        "anki-cards",
-        "anki-deck",
-        "anki-flashcards",
-        "ankidroid",
-        "flashcard",
-        "flashcards",
-        "material",
-        "material-design"
-      ],
-      "owner": {
-        "login": "cdmoro",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/28156761?v=4",
-        "url": "https://github.com/cdmoro"
-      },
-      "createdAt": "2023-04-11T16:27:03Z",
-      "updatedAt": "2026-02-28T13:51:00Z",
-      "firstSeenAt": "2026-12-04T16:40:53.968Z",
+      "firstSeenAt": "2026-12-05T16:50:24.846Z",
       "isNew": true,
       "existing": false
     },
@@ -1250,7 +1280,41 @@
       },
       "createdAt": "2026-10-06T17:21:38Z",
       "updatedAt": "2026-11-14T11:04:23Z",
-      "firstSeenAt": "2026-12-04T16:40:53.968Z",
+      "firstSeenAt": "2026-12-05T16:50:24.846Z",
+      "isNew": true,
+      "existing": false
+    },
+    {
+      "id": "gh-topic-626522529",
+      "repoId": 626522529,
+      "fullName": "cdmoro/anki-material-flashcard",
+      "name": "anki-material-flashcard",
+      "description": "Material-based Anki flashcards",
+      "url": "https://github.com/cdmoro/anki-material-flashcard",
+      "homepage": "https://codepen.io/cdmoro/pen/gOBrMqz",
+      "stars": 7,
+      "forks": 0,
+      "watchers": 7,
+      "language": "CSS",
+      "topics": [
+        "anki",
+        "anki-cards",
+        "anki-deck",
+        "anki-flashcards",
+        "ankidroid",
+        "flashcard",
+        "flashcards",
+        "material",
+        "material-design"
+      ],
+      "owner": {
+        "login": "cdmoro",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/28156761?v=4",
+        "url": "https://github.com/cdmoro"
+      },
+      "createdAt": "2023-04-11T16:27:03Z",
+      "updatedAt": "2026-02-28T13:51:00Z",
+      "firstSeenAt": "2026-12-05T16:50:24.846Z",
       "isNew": true,
       "existing": false
     },
@@ -1287,7 +1351,7 @@
       },
       "createdAt": "2020-04-24T07:27:25Z",
       "updatedAt": "2025-04-21T14:03:50Z",
-      "firstSeenAt": "2026-12-04T16:40:53.968Z",
+      "firstSeenAt": "2026-12-05T16:50:24.846Z",
       "isNew": true,
       "existing": false
     },
@@ -1329,7 +1393,7 @@
       },
       "createdAt": "2024-02-25T21:07:47Z",
       "updatedAt": "2026-10-09T14:51:45Z",
-      "firstSeenAt": "2026-12-04T16:40:53.968Z",
+      "firstSeenAt": "2026-12-05T16:50:24.846Z",
       "isNew": true,
       "existing": false
     },
@@ -1366,7 +1430,7 @@
       },
       "createdAt": "2018-04-09T22:11:59Z",
       "updatedAt": "2023-01-28T00:59:07Z",
-      "firstSeenAt": "2026-12-04T16:40:53.968Z",
+      "firstSeenAt": "2026-12-05T16:50:24.846Z",
       "isNew": true,
       "existing": false
     },
@@ -1398,7 +1462,7 @@
       },
       "createdAt": "2023-07-14T17:21:32Z",
       "updatedAt": "2025-04-28T18:29:36Z",
-      "firstSeenAt": "2026-12-04T16:40:53.968Z",
+      "firstSeenAt": "2026-12-05T16:50:24.846Z",
       "isNew": true,
       "existing": false
     },
@@ -1427,7 +1491,7 @@
       },
       "createdAt": "2025-08-24T04:01:25Z",
       "updatedAt": "2025-09-04T08:14:08Z",
-      "firstSeenAt": "2026-12-04T16:40:53.968Z",
+      "firstSeenAt": "2026-12-05T16:50:24.846Z",
       "isNew": true,
       "existing": false
     },
@@ -1462,7 +1526,7 @@
       },
       "createdAt": "2023-02-18T19:48:32Z",
       "updatedAt": "2025-04-10T13:39:23Z",
-      "firstSeenAt": "2026-12-04T16:40:53.968Z",
+      "firstSeenAt": "2026-12-05T16:50:24.846Z",
       "isNew": true,
       "existing": false
     },
@@ -1495,7 +1559,7 @@
       },
       "createdAt": "2026-05-20T13:50:40Z",
       "updatedAt": "2026-11-15T14:11:53Z",
-      "firstSeenAt": "2026-12-04T16:40:53.968Z",
+      "firstSeenAt": "2026-12-05T16:50:24.846Z",
       "isNew": true,
       "existing": false
     },
@@ -1526,7 +1590,7 @@
       },
       "createdAt": "2025-01-07T13:35:13Z",
       "updatedAt": "2025-12-26T12:13:05Z",
-      "firstSeenAt": "2026-12-04T16:40:53.968Z",
+      "firstSeenAt": "2026-12-05T16:50:24.846Z",
       "isNew": true,
       "existing": false
     },
@@ -1558,7 +1622,7 @@
       },
       "createdAt": "2023-01-05T06:48:50Z",
       "updatedAt": "2026-09-24T08:15:04Z",
-      "firstSeenAt": "2026-12-04T16:40:53.968Z",
+      "firstSeenAt": "2026-12-05T16:50:24.846Z",
       "isNew": true,
       "existing": false
     },
@@ -1586,77 +1650,7 @@
       },
       "createdAt": "2019-01-25T21:02:05Z",
       "updatedAt": "2026-11-25T01:30:11Z",
-      "firstSeenAt": "2026-12-04T16:40:53.968Z",
-      "isNew": true,
-      "existing": false
-    },
-    {
-      "id": "gh-topic-1309351669",
-      "repoId": 1309351669,
-      "fullName": "ChHsiching/word-drill",
-      "name": "word-drill",
-      "description": "极简英语学习闪卡 App · 纯离线 · Jetpack Compose · 内置 10 万词词典 · 文件导入 · 跳过复习 · 回收站",
-      "url": "https://github.com/ChHsiching/word-drill",
-      "homepage": "https://chhsiching.github.io/word-drill/",
-      "stars": 4,
-      "forks": 1,
-      "watchers": 4,
-      "language": "Kotlin",
-      "topics": [
-        "android",
-        "ecdict",
-        "english-learning",
-        "flashcard",
-        "jetpack-compose",
-        "kotlin",
-        "material3",
-        "offline",
-        "room",
-        "vocabulary"
-      ],
-      "owner": {
-        "login": "ChHsiching",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/115392229?v=4",
-        "url": "https://github.com/ChHsiching"
-      },
-      "createdAt": "2026-07-22T23:44:34Z",
-      "updatedAt": "2026-11-30T12:24:29Z",
-      "firstSeenAt": "2026-12-04T16:40:53.968Z",
-      "isNew": true,
-      "existing": false
-    },
-    {
-      "id": "gh-topic-470431862",
-      "repoId": 470431862,
-      "fullName": "raferdev/zaprecall",
-      "name": "zaprecall",
-      "description": "This project is one web app with flashcards which help on fixing concepts and learn faster.",
-      "url": "https://github.com/raferdev/zaprecall",
-      "homepage": "https://projeto8-zaprecall-lac.vercel.app/",
-      "stars": 3,
-      "forks": 0,
-      "watchers": 3,
-      "language": "JavaScript",
-      "topics": [
-        "css",
-        "flashcard",
-        "flashcards",
-        "html",
-        "javascript",
-        "learning",
-        "memory",
-        "react",
-        "reactjs",
-        "study"
-      ],
-      "owner": {
-        "login": "raferdev",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/98192761?v=4",
-        "url": "https://github.com/raferdev"
-      },
-      "createdAt": "2022-03-16T04:30:34Z",
-      "updatedAt": "2023-06-11T17:16:47Z",
-      "firstSeenAt": "2026-12-04T16:40:53.968Z",
+      "firstSeenAt": "2026-12-05T16:50:24.846Z",
       "isNew": true,
       "existing": false
     }
