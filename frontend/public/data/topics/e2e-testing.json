@@ -1,6 +1,6 @@
 {
   "topic": "e2e-testing",
-  "fetchedAt": "2026-12-09T23:08:49.807Z",
+  "fetchedAt": "2026-12-11T01:08:46.057Z",
   "count": 50,
   "newCount": 44,
   "existingCount": 6,
@@ -13,9 +13,9 @@
       "description": "Playwright is a framework for Web Testing and Automation. It allows testing Chromium, Firefox and WebKit with a single API. ",
       "url": "https://github.com/microsoft/playwright",
       "homepage": "https://playwright.dev",
-      "stars": 102198,
-      "forks": 7126,
-      "watchers": 102198,
+      "stars": 102291,
+      "forks": 7138,
+      "watchers": 102291,
       "language": "TypeScript",
       "topics": [
         "automation",
@@ -40,8 +40,8 @@
         "url": "https://github.com/microsoft"
       },
       "createdAt": "2019-11-15T18:32:42Z",
-      "updatedAt": "2026-12-09T22:39:04Z",
-      "firstSeenAt": "2026-12-09T23:08:49.807Z",
+      "updatedAt": "2026-12-11T00:06:57Z",
+      "firstSeenAt": "2026-12-11T01:08:46.057Z",
       "isNew": true,
       "existing": false
     },
@@ -53,9 +53,9 @@
       "description": "Fast, easy and reliable testing for anything that runs in a browser.",
       "url": "https://github.com/cypress-io/cypress",
       "homepage": "https://cypress.io",
-      "stars": 51089,
-      "forks": 3605,
-      "watchers": 51089,
+      "stars": 51082,
+      "forks": 3603,
+      "watchers": 51082,
       "language": "TypeScript",
       "topics": [
         "ai-testing",
@@ -85,8 +85,8 @@
         "url": "https://github.com/cypress-io"
       },
       "createdAt": "2015-03-04T00:46:28Z",
-      "updatedAt": "2026-12-09T22:11:55Z",
-      "firstSeenAt": "2026-12-09T23:08:49.807Z",
+      "updatedAt": "2026-12-10T18:13:14Z",
+      "firstSeenAt": "2026-12-11T01:08:46.057Z",
       "isNew": true,
       "existing": true
     },
@@ -98,9 +98,9 @@
       "description": "Use the UI like a user. E2E testing in natural language.",
       "url": "https://github.com/web-infra-dev/midscene",
       "homepage": "https://midscenejs.com",
-      "stars": 15913,
-      "forks": 1249,
-      "watchers": 15913,
+      "stars": 15925,
+      "forks": 1253,
+      "watchers": 15925,
       "language": "TypeScript",
       "topics": [
         "e2e-testing",
@@ -113,8 +113,8 @@
         "url": "https://github.com/web-infra-dev"
       },
       "createdAt": "2024-07-23T04:03:50Z",
-      "updatedAt": "2026-12-09T20:21:33Z",
-      "firstSeenAt": "2026-12-09T23:08:49.807Z",
+      "updatedAt": "2026-12-10T21:32:13Z",
+      "firstSeenAt": "2026-12-11T01:08:46.057Z",
       "isNew": true,
       "existing": true
     },
@@ -126,9 +126,9 @@
       "description": "Next generation e2e testing framework for web and mobile apps.",
       "url": "https://github.com/e2e-inc/e2e",
       "homepage": "https://e2e.com",
-      "stars": 14952,
-      "forks": 850,
-      "watchers": 14952,
+      "stars": 15015,
+      "forks": 857,
+      "watchers": 15015,
       "language": "TypeScript",
       "topics": [
         "agentic-testing",
@@ -154,8 +154,8 @@
         "url": "https://github.com/e2e-inc"
       },
       "createdAt": "2026-07-22T09:29:04Z",
-      "updatedAt": "2026-12-09T22:46:50Z",
-      "firstSeenAt": "2026-12-09T23:08:49.807Z",
+      "updatedAt": "2026-12-10T23:38:40Z",
+      "firstSeenAt": "2026-12-11T01:08:46.057Z",
       "isNew": true,
       "existing": false
     },
@@ -167,9 +167,9 @@
       "description": "Drive Chrome from Go over the Chrome DevTools Protocol: browser automation, web scraping, testing, screenshots and PDFs. No Node, Selenium or WebDriver.",
       "url": "https://github.com/chromedp/chromedp",
       "homepage": "https://chromedp.dev",
-      "stars": 13407,
+      "stars": 13413,
       "forks": 891,
-      "watchers": 13407,
+      "watchers": 13413,
       "language": "Go",
       "topics": [
         "automation",
@@ -197,8 +197,8 @@
         "url": "https://github.com/chromedp"
       },
       "createdAt": "2017-01-24T14:54:30Z",
-      "updatedAt": "2026-12-09T17:32:49Z",
-      "firstSeenAt": "2026-12-09T23:08:49.807Z",
+      "updatedAt": "2026-12-10T23:36:59Z",
+      "firstSeenAt": "2026-12-11T01:08:46.057Z",
       "isNew": true,
       "existing": false
     },
@@ -207,12 +207,12 @@
       "repoId": 17420614,
       "fullName": "seleniumbase/SeleniumBase",
       "name": "SeleniumBase",
-      "description": "Browser automation, web scraping, and testing. CDP Mode provides a Stealthy Chromium instance that bypasses bot-detection systems. Includes an MCP server.",
+      "description": "Browser automation, web scraping, and UI testing. CDP Mode is built for getting past bot-detection systems. MCP server included.",
       "url": "https://github.com/seleniumbase/SeleniumBase",
       "homepage": "https://seleniumbase.io",
-      "stars": 13316,
-      "forks": 1610,
-      "watchers": 13316,
+      "stars": 13317,
+      "forks": 1609,
+      "watchers": 13317,
       "language": "Python",
       "topics": [
         "bot-detection",
@@ -238,8 +238,8 @@
         "url": "https://github.com/seleniumbase"
       },
       "createdAt": "2014-03-04T23:07:33Z",
-      "updatedAt": "2026-12-09T22:40:40Z",
-      "firstSeenAt": "2026-12-09T23:08:49.807Z",
+      "updatedAt": "2026-12-10T23:56:18Z",
+      "firstSeenAt": "2026-12-11T01:08:46.057Z",
       "isNew": true,
       "existing": false
     },
@@ -251,9 +251,9 @@
       "description": "Go microservice template for Kubernetes",
       "url": "https://github.com/stefanprodan/podinfo",
       "homepage": null,
-      "stars": 6058,
-      "forks": 1916,
-      "watchers": 6058,
+      "stars": 6057,
+      "forks": 1915,
+      "watchers": 6057,
       "language": "Go",
       "topics": [
         "cuelang",
@@ -271,8 +271,8 @@
         "url": "https://github.com/stefanprodan"
       },
       "createdAt": "2018-01-05T14:19:59Z",
-      "updatedAt": "2026-12-09T01:46:31Z",
-      "firstSeenAt": "2026-12-09T23:08:49.807Z",
+      "updatedAt": "2026-12-10T10:17:23Z",
+      "firstSeenAt": "2026-12-11T01:08:46.057Z",
       "isNew": true,
       "existing": false
     },
@@ -285,7 +285,7 @@
       "url": "https://github.com/antiwork/shortest",
       "homepage": "https://shortest.com",
       "stars": 5711,
-      "forks": 340,
+      "forks": 339,
       "watchers": 5711,
       "language": "TypeScript",
       "topics": [
@@ -310,7 +310,7 @@
       },
       "createdAt": "2024-09-18T20:44:05Z",
       "updatedAt": "2026-12-07T01:10:20Z",
-      "firstSeenAt": "2026-12-09T23:08:49.807Z",
+      "firstSeenAt": "2026-12-11T01:08:46.057Z",
       "isNew": true,
       "existing": true
     },
@@ -322,9 +322,9 @@
       "description": "Open source device layer for AI coding agents: a CLI, MCP server, and typed Node.js API to control mobile, web, TV, and desktop apps on devices and simulators, locally or in the cloud.",
       "url": "https://github.com/callstack/agent-device",
       "homepage": "https://agent-device.dev",
-      "stars": 5681,
-      "forks": 447,
-      "watchers": 5681,
+      "stars": 5689,
+      "forks": 450,
+      "watchers": 5689,
       "language": "TypeScript",
       "topics": [
         "adb",
@@ -351,8 +351,8 @@
         "url": "https://github.com/callstack"
       },
       "createdAt": "2026-01-30T18:41:54Z",
-      "updatedAt": "2026-12-09T22:56:41Z",
-      "firstSeenAt": "2026-12-09T23:08:49.807Z",
+      "updatedAt": "2026-12-10T22:11:57Z",
+      "firstSeenAt": "2026-12-11T01:08:46.057Z",
       "isNew": true,
       "existing": false
     },
@@ -364,9 +364,9 @@
       "description": "Official TestSprite CLI — AI-powered automated testing from your terminal",
       "url": "https://github.com/TestSprite/testsprite-cli",
       "homepage": "https://www.testsprite.com",
-      "stars": 5260,
+      "stars": 5262,
       "forks": 305,
-      "watchers": 5260,
+      "watchers": 5262,
       "language": "TypeScript",
       "topics": [
         "ai",
@@ -383,8 +383,8 @@
         "url": "https://github.com/TestSprite"
       },
       "createdAt": "2026-06-11T10:44:15Z",
-      "updatedAt": "2026-12-09T20:21:24Z",
-      "firstSeenAt": "2026-12-09T23:08:49.807Z",
+      "updatedAt": "2026-12-10T20:25:18Z",
+      "firstSeenAt": "2026-12-11T01:08:46.057Z",
       "isNew": true,
       "existing": true
     },
@@ -396,9 +396,9 @@
       "description": "AI testers that use your mobile app like real users. 20 Claude Code agents on 20 iOS and Android phones, in parallel, on GitHub Actions. They report broken flows, translation, layout and accessibility bugs.",
       "url": "https://github.com/pierridotite/mobile-agent-testers",
       "homepage": null,
-      "stars": 4199,
-      "forks": 492,
-      "watchers": 4199,
+      "stars": 4304,
+      "forks": 498,
+      "watchers": 4304,
       "language": "Python",
       "topics": [
         "accessibility-testing",
@@ -428,8 +428,8 @@
         "url": "https://github.com/pierridotite"
       },
       "createdAt": "2026-11-16T19:11:44Z",
-      "updatedAt": "2026-12-09T22:28:16Z",
-      "firstSeenAt": "2026-12-09T23:08:49.807Z",
+      "updatedAt": "2026-12-11T00:43:34Z",
+      "firstSeenAt": "2026-12-11T01:08:46.057Z",
       "isNew": true,
       "existing": false
     },
@@ -464,7 +464,7 @@
       },
       "createdAt": "2017-09-30T20:32:25Z",
       "updatedAt": "2026-12-09T02:44:16Z",
-      "firstSeenAt": "2026-12-09T23:08:49.807Z",
+      "firstSeenAt": "2026-12-11T01:08:46.057Z",
       "isNew": true,
       "existing": false
     },
@@ -477,7 +477,7 @@
       "url": "https://github.com/symfony/panther",
       "homepage": "https://symfony.com/packages/Panther",
       "stars": 3072,
-      "forks": 237,
+      "forks": 236,
       "watchers": 3072,
       "language": "PHP",
       "topics": [
@@ -498,7 +498,7 @@
       },
       "createdAt": "2018-03-16T20:54:41Z",
       "updatedAt": "2026-12-06T18:48:25Z",
-      "firstSeenAt": "2026-12-09T23:08:49.807Z",
+      "firstSeenAt": "2026-12-11T01:08:46.057Z",
       "isNew": true,
       "existing": false
     },
@@ -534,7 +534,7 @@
       },
       "createdAt": "2018-02-11T14:53:01Z",
       "updatedAt": "2026-12-08T17:21:28Z",
-      "firstSeenAt": "2026-12-09T23:08:49.807Z",
+      "firstSeenAt": "2026-12-11T01:08:46.057Z",
       "isNew": true,
       "existing": false
     },
@@ -564,7 +564,7 @@
       },
       "createdAt": "2019-03-15T18:05:12Z",
       "updatedAt": "2026-12-01T13:51:23Z",
-      "firstSeenAt": "2026-12-09T23:08:49.807Z",
+      "firstSeenAt": "2026-12-11T01:08:46.057Z",
       "isNew": true,
       "existing": false
     },
@@ -598,7 +598,7 @@
       },
       "createdAt": "2020-07-07T17:19:36Z",
       "updatedAt": "2026-12-06T01:22:05Z",
-      "firstSeenAt": "2026-12-09T23:08:49.807Z",
+      "firstSeenAt": "2026-12-11T01:08:46.057Z",
       "isNew": true,
       "existing": false
     },
@@ -634,7 +634,7 @@
       },
       "createdAt": "2017-01-30T15:45:30Z",
       "updatedAt": "2026-11-19T20:19:18Z",
-      "firstSeenAt": "2026-12-09T23:08:49.807Z",
+      "firstSeenAt": "2026-12-11T01:08:46.057Z",
       "isNew": true,
       "existing": false
     },
@@ -674,7 +674,7 @@
       },
       "createdAt": "2026-03-29T18:22:06Z",
       "updatedAt": "2026-12-09T10:46:09Z",
-      "firstSeenAt": "2026-12-09T23:08:49.807Z",
+      "firstSeenAt": "2026-12-11T01:08:46.057Z",
       "isNew": true,
       "existing": false
     },
@@ -686,9 +686,9 @@
       "description": "Testsigma is a quality intelligence platform for AI-first engineering teams.  AI made developers faster. More code ships, more surface area needs testing, and coverage gaps open faster than teams can close them.",
       "url": "https://github.com/testsigmahq/testsigma",
       "homepage": "https://testsigma.com",
-      "stars": 1237,
+      "stars": 1238,
       "forks": 261,
-      "watchers": 1237,
+      "watchers": 1238,
       "language": "Java",
       "topics": [
         "automated-testing",
@@ -718,8 +718,8 @@
         "url": "https://github.com/testsigmahq"
       },
       "createdAt": "2021-12-27T08:20:06Z",
-      "updatedAt": "2026-12-01T18:48:02Z",
-      "firstSeenAt": "2026-12-09T23:08:49.807Z",
+      "updatedAt": "2026-12-10T06:24:48Z",
+      "firstSeenAt": "2026-12-11T01:08:46.057Z",
       "isNew": true,
       "existing": false
     },
@@ -732,7 +732,7 @@
       "url": "https://github.com/wellwelwel/poku",
       "homepage": "https://poku.io",
       "stars": 1181,
-      "forks": 29,
+      "forks": 28,
       "watchers": 1181,
       "language": "TypeScript",
       "topics": [
@@ -764,7 +764,7 @@
       },
       "createdAt": "2024-02-13T06:36:15Z",
       "updatedAt": "2026-12-01T16:23:46Z",
-      "firstSeenAt": "2026-12-09T23:08:49.807Z",
+      "firstSeenAt": "2026-12-11T01:08:46.057Z",
       "isNew": true,
       "existing": false
     },
@@ -805,7 +805,7 @@
       },
       "createdAt": "2010-08-03T03:58:46Z",
       "updatedAt": "2026-12-08T10:19:11Z",
-      "firstSeenAt": "2026-12-09T23:08:49.807Z",
+      "firstSeenAt": "2026-12-11T01:08:46.057Z",
       "isNew": true,
       "existing": false
     },
@@ -837,7 +837,7 @@
       },
       "createdAt": "2025-06-05T21:16:31Z",
       "updatedAt": "2026-12-06T15:41:44Z",
-      "firstSeenAt": "2026-12-09T23:08:49.807Z",
+      "firstSeenAt": "2026-12-11T01:08:46.057Z",
       "isNew": true,
       "existing": false
     },
@@ -850,7 +850,7 @@
       "url": "https://github.com/microsoft/XStudio",
       "homepage": null,
       "stars": 1031,
-      "forks": 111,
+      "forks": 112,
       "watchers": 1031,
       "language": "Java",
       "topics": [
@@ -877,8 +877,8 @@
         "url": "https://github.com/microsoft"
       },
       "createdAt": "2022-04-28T09:18:16Z",
-      "updatedAt": "2026-12-07T22:57:37Z",
-      "firstSeenAt": "2026-12-09T23:08:49.807Z",
+      "updatedAt": "2026-12-10T16:17:46Z",
+      "firstSeenAt": "2026-12-11T01:08:46.057Z",
       "isNew": true,
       "existing": false
     },
@@ -916,7 +916,7 @@
       },
       "createdAt": "2018-11-01T15:11:47Z",
       "updatedAt": "2026-12-05T02:54:05Z",
-      "firstSeenAt": "2026-12-09T23:08:49.807Z",
+      "firstSeenAt": "2026-12-11T01:08:46.057Z",
       "isNew": true,
       "existing": false
     },
@@ -958,7 +958,7 @@
       },
       "createdAt": "2016-02-17T11:26:05Z",
       "updatedAt": "2026-11-28T14:33:24Z",
-      "firstSeenAt": "2026-12-09T23:08:49.807Z",
+      "firstSeenAt": "2026-12-11T01:08:46.057Z",
       "isNew": true,
       "existing": false
     },
@@ -992,7 +992,7 @@
       },
       "createdAt": "2015-04-17T08:52:14Z",
       "updatedAt": "2026-11-27T11:39:29Z",
-      "firstSeenAt": "2026-12-09T23:08:49.807Z",
+      "firstSeenAt": "2026-12-11T01:08:46.057Z",
       "isNew": true,
       "existing": false
     },
@@ -1029,7 +1029,7 @@
       },
       "createdAt": "2019-06-03T08:54:58Z",
       "updatedAt": "2026-12-06T05:35:51Z",
-      "firstSeenAt": "2026-12-09T23:08:49.807Z",
+      "firstSeenAt": "2026-12-11T01:08:46.057Z",
       "isNew": true,
       "existing": false
     },
@@ -1041,9 +1041,9 @@
       "description": "A TypeScript-native acceptance testing framework that gives your Playwright Test, WebdriverIO, or Cucumber test suite the architecture it needs to scale.",
       "url": "https://github.com/serenity-js/serenity-js",
       "homepage": "https://serenity-js.org",
-      "stars": 624,
+      "stars": 625,
       "forks": 153,
-      "watchers": 624,
+      "watchers": 625,
       "language": "TypeScript",
       "topics": [
         "acceptance-testing",
@@ -1071,8 +1071,8 @@
         "url": "https://github.com/serenity-js"
       },
       "createdAt": "2016-06-16T16:20:06Z",
-      "updatedAt": "2026-11-23T18:48:07Z",
-      "firstSeenAt": "2026-12-09T23:08:49.807Z",
+      "updatedAt": "2026-12-10T13:58:29Z",
+      "firstSeenAt": "2026-12-11T01:08:46.057Z",
       "isNew": true,
       "existing": false
     },
@@ -1111,7 +1111,7 @@
       },
       "createdAt": "2019-12-25T11:53:42Z",
       "updatedAt": "2026-11-28T15:15:15Z",
-      "firstSeenAt": "2026-12-09T23:08:49.807Z",
+      "firstSeenAt": "2026-12-11T01:08:46.057Z",
       "isNew": true,
       "existing": false
     },
@@ -1123,9 +1123,9 @@
       "description": "Open-source test automation for Android, iOS, web, smart TV (Android TV, Tizen, webOS) and Bluetooth (BLE) devices. Write tests as CSV/YAML, record them live, or let an AI agent build them over MCP. Self-healing locators: XPath, text, OCR, image.",
       "url": "https://github.com/mozarkai/optics-framework",
       "homepage": "https://optics-framework.org",
-      "stars": 555,
-      "forks": 450,
-      "watchers": 555,
+      "stars": 559,
+      "forks": 452,
+      "watchers": 559,
       "language": "Python",
       "topics": [
         "android",
@@ -1155,8 +1155,8 @@
         "url": "https://github.com/mozarkai"
       },
       "createdAt": "2025-03-31T06:49:11Z",
-      "updatedAt": "2026-12-09T20:14:14Z",
-      "firstSeenAt": "2026-12-09T23:08:49.807Z",
+      "updatedAt": "2026-12-10T20:56:13Z",
+      "firstSeenAt": "2026-12-11T01:08:46.057Z",
       "isNew": true,
       "existing": false
     },
@@ -1165,12 +1165,12 @@
       "repoId": 1190481444,
       "fullName": "mobile-next/mobilewright",
       "name": "mobilewright",
-      "description": "Mobilewright is a dev framework for Mobile App Testing and Automation. It allows testing iOS/Android app on real devices, emulators and simulators with a single API. ",
+      "description": "Playwright for mobile: one API for iOS and Android apps and devices. Test on simulators, emulators and real devices.",
       "url": "https://github.com/mobile-next/mobilewright",
       "homepage": "https://mobilewright.dev",
-      "stars": 535,
-      "forks": 81,
-      "watchers": 535,
+      "stars": 536,
+      "forks": 80,
+      "watchers": 536,
       "language": "TypeScript",
       "topics": [
         "ai",
@@ -1191,8 +1191,8 @@
         "url": "https://github.com/mobile-next"
       },
       "createdAt": "2026-03-24T10:22:09Z",
-      "updatedAt": "2026-12-09T10:44:18Z",
-      "firstSeenAt": "2026-12-09T23:08:49.807Z",
+      "updatedAt": "2026-12-10T08:58:13Z",
+      "firstSeenAt": "2026-12-11T01:08:46.057Z",
       "isNew": true,
       "existing": false
     },
@@ -1227,7 +1227,7 @@
       },
       "createdAt": "2020-07-26T13:46:10Z",
       "updatedAt": "2026-12-08T20:10:24Z",
-      "firstSeenAt": "2026-12-09T23:08:49.807Z",
+      "firstSeenAt": "2026-12-11T01:08:46.057Z",
       "isNew": true,
       "existing": false
     },
@@ -1262,7 +1262,82 @@
       },
       "createdAt": "2018-07-15T07:02:02Z",
       "updatedAt": "2026-12-09T17:25:19Z",
-      "firstSeenAt": "2026-12-09T23:08:49.807Z",
+      "firstSeenAt": "2026-12-11T01:08:46.057Z",
+      "isNew": true,
+      "existing": false
+    },
+    {
+      "id": "gh-topic-1410238239",
+      "repoId": 1410238239,
+      "fullName": "sunwenzhe-git/atlas",
+      "name": "atlas",
+      "description": "Project Harness: repository-level workflow & gate governance for AI-assisted coding (atlas-project-harness).",
+      "url": "https://github.com/sunwenzhe-git/atlas",
+      "homepage": "https://sunwenzhe-git.github.io/atlas/",
+      "stars": 421,
+      "forks": 13,
+      "watchers": 421,
+      "language": "HTML",
+      "topics": [
+        "agent-harness",
+        "ai-coding",
+        "atlas",
+        "e2e-testing",
+        "harness-engineering",
+        "project-harness",
+        "spec-driven-development",
+        "workflow-governance"
+      ],
+      "owner": {
+        "login": "sunwenzhe-git",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/69883401?v=4",
+        "url": "https://github.com/sunwenzhe-git"
+      },
+      "createdAt": "2026-10-08T11:48:19Z",
+      "updatedAt": "2026-12-10T11:21:29Z",
+      "firstSeenAt": "2026-12-11T01:08:46.057Z",
+      "isNew": true,
+      "existing": false
+    },
+    {
+      "id": "gh-topic-1409889224",
+      "repoId": 1409889224,
+      "fullName": "xcodebeast/flashwright",
+      "name": "flashwright",
+      "description": "The fastest e2e testing framework: a drop-in replacement for Playwright. 2-4x faster than Playwright and insanely faster than Cypress, WebdriverIO, Selenium and Puppeteer. The best Playwright alternative.",
+      "url": "https://github.com/xcodebeast/flashwright",
+      "homepage": "https://flashwright.dev",
+      "stars": 419,
+      "forks": 9,
+      "watchers": 419,
+      "language": "TypeScript",
+      "topics": [
+        "ai-agents",
+        "browser-automation",
+        "chromium",
+        "e2e-testing",
+        "headless-browser",
+        "javascript",
+        "mcp",
+        "nodejs",
+        "performance",
+        "playwright",
+        "playwright-test",
+        "speed",
+        "test-automation",
+        "test-runner",
+        "testing",
+        "typescript",
+        "web-testing"
+      ],
+      "owner": {
+        "login": "xcodebeast",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/24497306?v=4",
+        "url": "https://github.com/xcodebeast"
+      },
+      "createdAt": "2026-10-08T07:05:39Z",
+      "updatedAt": "2026-12-10T10:29:55Z",
+      "firstSeenAt": "2026-12-11T01:08:46.057Z",
       "isNew": true,
       "existing": false
     },
@@ -1307,82 +1382,7 @@
       },
       "createdAt": "2026-01-29T20:55:29Z",
       "updatedAt": "2026-12-09T02:55:40Z",
-      "firstSeenAt": "2026-12-09T23:08:49.807Z",
-      "isNew": true,
-      "existing": false
-    },
-    {
-      "id": "gh-topic-1409889224",
-      "repoId": 1409889224,
-      "fullName": "xcodebeast/flashwright",
-      "name": "flashwright",
-      "description": "The fastest e2e testing framework: a drop-in replacement for Playwright. 2-4x faster than Playwright and insanely faster than Cypress, WebdriverIO, Selenium and Puppeteer. The best Playwright alternative.",
-      "url": "https://github.com/xcodebeast/flashwright",
-      "homepage": "https://flashwright.dev",
-      "stars": 417,
-      "forks": 9,
-      "watchers": 417,
-      "language": "TypeScript",
-      "topics": [
-        "ai-agents",
-        "browser-automation",
-        "chromium",
-        "e2e-testing",
-        "headless-browser",
-        "javascript",
-        "mcp",
-        "nodejs",
-        "performance",
-        "playwright",
-        "playwright-test",
-        "speed",
-        "test-automation",
-        "test-runner",
-        "testing",
-        "typescript",
-        "web-testing"
-      ],
-      "owner": {
-        "login": "xcodebeast",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/24497306?v=4",
-        "url": "https://github.com/xcodebeast"
-      },
-      "createdAt": "2026-10-08T07:05:39Z",
-      "updatedAt": "2026-12-09T20:47:01Z",
-      "firstSeenAt": "2026-12-09T23:08:49.807Z",
-      "isNew": true,
-      "existing": false
-    },
-    {
-      "id": "gh-topic-1410238239",
-      "repoId": 1410238239,
-      "fullName": "sunwenzhe-git/atlas",
-      "name": "atlas",
-      "description": "Project Harness: repository-level workflow & gate governance for AI-assisted coding (atlas-project-harness).",
-      "url": "https://github.com/sunwenzhe-git/atlas",
-      "homepage": "https://sunwenzhe-git.github.io/atlas/",
-      "stars": 416,
-      "forks": 13,
-      "watchers": 416,
-      "language": "HTML",
-      "topics": [
-        "agent-harness",
-        "ai-coding",
-        "atlas",
-        "e2e-testing",
-        "harness-engineering",
-        "project-harness",
-        "spec-driven-development",
-        "workflow-governance"
-      ],
-      "owner": {
-        "login": "sunwenzhe-git",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/69883401?v=4",
-        "url": "https://github.com/sunwenzhe-git"
-      },
-      "createdAt": "2026-10-08T11:48:19Z",
-      "updatedAt": "2026-12-09T02:38:24Z",
-      "firstSeenAt": "2026-12-09T23:08:49.807Z",
+      "firstSeenAt": "2026-12-11T01:08:46.057Z",
       "isNew": true,
       "existing": false
     },
@@ -1416,7 +1416,7 @@
       },
       "createdAt": "2017-05-03T03:45:27Z",
       "updatedAt": "2026-11-19T20:27:02Z",
-      "firstSeenAt": "2026-12-09T23:08:49.807Z",
+      "firstSeenAt": "2026-12-11T01:08:46.057Z",
       "isNew": true,
       "existing": false
     },
@@ -1451,7 +1451,7 @@
       },
       "createdAt": "2023-07-23T20:55:17Z",
       "updatedAt": "2026-10-09T15:23:11Z",
-      "firstSeenAt": "2026-12-09T23:08:49.807Z",
+      "firstSeenAt": "2026-12-11T01:08:46.057Z",
       "isNew": true,
       "existing": false
     },
@@ -1463,9 +1463,9 @@
       "description": "50 QA and test-automation skills for Claude Code, Codex, Cursor, and any Agent Skills Standard runtime.",
       "url": "https://github.com/petrkindlmann/qa-skills",
       "homepage": "https://qa-skills.com",
-      "stars": 341,
-      "forks": 55,
-      "watchers": 341,
+      "stars": 342,
+      "forks": 56,
+      "watchers": 342,
       "language": "JavaScript",
       "topics": [
         "agent-skills",
@@ -1495,8 +1495,8 @@
         "url": "https://github.com/petrkindlmann"
       },
       "createdAt": "2026-03-23T16:11:04Z",
-      "updatedAt": "2026-12-09T19:05:17Z",
-      "firstSeenAt": "2026-12-09T23:08:49.807Z",
+      "updatedAt": "2026-12-10T09:21:07Z",
+      "firstSeenAt": "2026-12-11T01:08:46.057Z",
       "isNew": true,
       "existing": true
     },
@@ -1529,7 +1529,7 @@
       },
       "createdAt": "2019-03-09T00:23:37Z",
       "updatedAt": "2026-11-29T14:37:12Z",
-      "firstSeenAt": "2026-12-09T23:08:49.807Z",
+      "firstSeenAt": "2026-12-11T01:08:46.057Z",
       "isNew": true,
       "existing": false
     },
@@ -1541,9 +1541,9 @@
       "description": "💻 control, record, & test any tui app / cli with popular terminals - makes the terminal fully accessible to AI",
       "url": "https://github.com/microsoft/tui-test",
       "homepage": "https://tui-test.dev",
-      "stars": 328,
+      "stars": 329,
       "forks": 34,
-      "watchers": 328,
+      "watchers": 329,
       "language": "Rust",
       "topics": [
         "ai-tools",
@@ -1567,8 +1567,8 @@
         "url": "https://github.com/microsoft"
       },
       "createdAt": "2024-01-25T20:11:22Z",
-      "updatedAt": "2026-12-08T23:18:51Z",
-      "firstSeenAt": "2026-12-09T23:08:49.807Z",
+      "updatedAt": "2026-12-10T18:14:52Z",
+      "firstSeenAt": "2026-12-11T01:08:46.057Z",
       "isNew": true,
       "existing": false
     },
@@ -1609,7 +1609,7 @@
       },
       "createdAt": "2026-03-12T01:47:17Z",
       "updatedAt": "2026-12-05T00:09:01Z",
-      "firstSeenAt": "2026-12-09T23:08:49.807Z",
+      "firstSeenAt": "2026-12-11T01:08:46.057Z",
       "isNew": true,
       "existing": false
     },
@@ -1647,7 +1647,7 @@
       },
       "createdAt": "2023-01-18T13:03:34Z",
       "updatedAt": "2026-12-09T11:37:24Z",
-      "firstSeenAt": "2026-12-09T23:08:49.807Z",
+      "firstSeenAt": "2026-12-11T01:08:46.057Z",
       "isNew": true,
       "existing": false
     },
@@ -1692,7 +1692,7 @@
       },
       "createdAt": "2017-12-29T15:58:24Z",
       "updatedAt": "2026-12-09T07:54:41Z",
-      "firstSeenAt": "2026-12-09T23:08:49.807Z",
+      "firstSeenAt": "2026-12-11T01:08:46.057Z",
       "isNew": true,
       "existing": false
     },
@@ -1723,7 +1723,7 @@
       },
       "createdAt": "2021-11-19T16:14:05Z",
       "updatedAt": "2026-12-03T19:59:13Z",
-      "firstSeenAt": "2026-12-09T23:08:49.807Z",
+      "firstSeenAt": "2026-12-11T01:08:46.057Z",
       "isNew": true,
       "existing": false
     },
@@ -1763,7 +1763,7 @@
       },
       "createdAt": "2026-04-14T11:10:09Z",
       "updatedAt": "2026-12-04T04:20:32Z",
-      "firstSeenAt": "2026-12-09T23:08:49.807Z",
+      "firstSeenAt": "2026-12-11T01:08:46.057Z",
       "isNew": true,
       "existing": false
     },
@@ -1800,7 +1800,7 @@
       },
       "createdAt": "2023-02-16T20:59:01Z",
       "updatedAt": "2026-10-13T15:32:17Z",
-      "firstSeenAt": "2026-12-09T23:08:49.807Z",
+      "firstSeenAt": "2026-12-11T01:08:46.057Z",
       "isNew": true,
       "existing": false
     },
@@ -1845,7 +1845,7 @@
       },
       "createdAt": "2026-01-12T09:20:28Z",
       "updatedAt": "2026-12-09T18:01:41Z",
-      "firstSeenAt": "2026-12-09T23:08:49.807Z",
+      "firstSeenAt": "2026-12-11T01:08:46.057Z",
       "isNew": true,
       "existing": false
     },
@@ -1888,7 +1888,7 @@
       },
       "createdAt": "2020-05-01T11:05:44Z",
       "updatedAt": "2026-12-01T22:29:54Z",
-      "firstSeenAt": "2026-12-09T23:08:49.807Z",
+      "firstSeenAt": "2026-12-11T01:08:46.057Z",
       "isNew": true,
       "existing": true
     },
@@ -1933,7 +1933,7 @@
       },
       "createdAt": "2025-08-21T19:11:09Z",
       "updatedAt": "2026-12-08T11:17:59Z",
-      "firstSeenAt": "2026-12-09T23:08:49.807Z",
+      "firstSeenAt": "2026-12-11T01:08:46.057Z",
       "isNew": true,
       "existing": false
     }

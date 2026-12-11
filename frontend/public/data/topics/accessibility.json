@@ -1,9 +1,9 @@
 {
   "topic": "accessibility",
-  "fetchedAt": "2026-12-09T23:04:39.975Z",
+  "fetchedAt": "2026-12-11T01:04:37.227Z",
   "count": 50,
-  "newCount": 42,
-  "existingCount": 8,
+  "newCount": 43,
+  "existingCount": 7,
   "items": [
     {
       "id": "gh-topic-661957079",
@@ -13,9 +13,9 @@
       "description": "基于无障碍，高级选择器，订阅规则的自定义屏幕点击安卓应用 | An Android APP with custom screen tapping based on Accessibility, Advanced Selectors, and Subscription Rules",
       "url": "https://github.com/gkd-kit/gkd",
       "homepage": "https://gkd.li",
-      "stars": 46108,
+      "stars": 46191,
       "forks": 2190,
-      "watchers": 46108,
+      "watchers": 46191,
       "language": "Kotlin",
       "topics": [
         "accessibility",
@@ -36,8 +36,8 @@
         "url": "https://github.com/gkd-kit"
       },
       "createdAt": "2023-07-04T03:59:15Z",
-      "updatedAt": "2026-12-09T22:46:46Z",
-      "firstSeenAt": "2026-12-09T23:04:39.975Z",
+      "updatedAt": "2026-12-11T00:51:59Z",
+      "firstSeenAt": "2026-12-11T01:04:37.227Z",
       "isNew": true,
       "existing": true
     },
@@ -49,9 +49,9 @@
       "description": "A free, open source, and extensible speech-to-text application that works completely offline.",
       "url": "https://github.com/cjpais/Handy",
       "homepage": "https://handy.computer",
-      "stars": 41976,
-      "forks": 3984,
-      "watchers": 41976,
+      "stars": 42111,
+      "forks": 3999,
+      "watchers": 42111,
       "language": "Rust",
       "topics": [
         "accessibility",
@@ -65,53 +65,8 @@
         "url": "https://github.com/cjpais"
       },
       "createdAt": "2025-02-13T02:42:29Z",
-      "updatedAt": "2026-12-09T23:03:17Z",
-      "firstSeenAt": "2026-12-09T23:04:39.975Z",
-      "isNew": true,
-      "existing": true
-    },
-    {
-      "id": "gh-topic-982587624",
-      "repoId": 982587624,
-      "fullName": "opendataloader-project/opendataloader-pdf",
-      "name": "opendataloader-pdf",
-      "description": "PDF Parser for AI-ready data. Automate PDF accessibility. Open-source.",
-      "url": "https://github.com/opendataloader-project/opendataloader-pdf",
-      "homepage": "https://opendataloader.org",
-      "stars": 30441,
-      "forks": 2898,
-      "watchers": 30441,
-      "language": "Java",
-      "topics": [
-        "a11y",
-        "accessibility",
-        "ai",
-        "bounding-box",
-        "document-parsing",
-        "eaa",
-        "html",
-        "json",
-        "markdown",
-        "ocr",
-        "ocr-recognition",
-        "pdf",
-        "pdf-accessibility",
-        "pdf-converter",
-        "pdf-extraction",
-        "pdf-parser",
-        "pdf-ua",
-        "rag",
-        "tables",
-        "tagged-pdf"
-      ],
-      "owner": {
-        "login": "opendataloader-project",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/211280852?v=4",
-        "url": "https://github.com/opendataloader-project"
-      },
-      "createdAt": "2025-05-13T05:48:02Z",
-      "updatedAt": "2026-12-09T17:22:59Z",
-      "firstSeenAt": "2026-12-09T23:04:39.975Z",
+      "updatedAt": "2026-12-11T00:22:12Z",
+      "firstSeenAt": "2026-12-11T01:04:37.227Z",
       "isNew": true,
       "existing": true
     },
@@ -123,9 +78,9 @@
       "description": "A collection of tips to help take your CSS skills pro. 🕹 ",
       "url": "https://github.com/AllThingsSmitty/css-protips",
       "homepage": null,
-      "stars": 30310,
+      "stars": 30309,
       "forks": 2190,
-      "watchers": 30310,
+      "watchers": 30309,
       "language": null,
       "topics": [
         "accessibility",
@@ -146,8 +101,8 @@
         "url": "https://github.com/AllThingsSmitty"
       },
       "createdAt": "2015-08-29T12:29:03Z",
-      "updatedAt": "2026-12-09T17:16:02Z",
-      "firstSeenAt": "2026-12-09T23:04:39.975Z",
+      "updatedAt": "2026-12-11T00:49:51Z",
+      "firstSeenAt": "2026-12-11T01:04:37.227Z",
       "isNew": true,
       "existing": false
     },
@@ -159,9 +114,9 @@
       "description": "Completely unstyled, fully accessible UI components, designed to integrate beautifully with Tailwind CSS.",
       "url": "https://github.com/tailwindlabs/headlessui",
       "homepage": "https://headlessui.com",
-      "stars": 28859,
+      "stars": 28860,
       "forks": 1226,
-      "watchers": 28859,
+      "watchers": 28860,
       "language": "TypeScript",
       "topics": [
         "a11y",
@@ -179,8 +134,8 @@
         "url": "https://github.com/tailwindlabs"
       },
       "createdAt": "2020-09-16T09:53:09Z",
-      "updatedAt": "2026-12-09T21:00:54Z",
-      "firstSeenAt": "2026-12-09T23:04:39.975Z",
+      "updatedAt": "2026-12-10T10:11:35Z",
+      "firstSeenAt": "2026-12-11T01:04:37.227Z",
       "isNew": true,
       "existing": false
     },
@@ -192,9 +147,9 @@
       "description": "Computer use CLI for AI agents",
       "url": "https://github.com/vercel-labs/agent-desktop",
       "homepage": "https://agent-browser.dev/desktop",
-      "stars": 28654,
-      "forks": 2153,
-      "watchers": 28654,
+      "stars": 28746,
+      "forks": 2159,
+      "watchers": 28746,
       "language": "Rust",
       "topics": [
         "accessibility",
@@ -216,8 +171,8 @@
         "url": "https://github.com/vercel-labs"
       },
       "createdAt": "2026-02-19T18:00:49Z",
-      "updatedAt": "2026-12-09T22:54:49Z",
-      "firstSeenAt": "2026-12-09T23:04:39.975Z",
+      "updatedAt": "2026-12-10T23:56:57Z",
+      "firstSeenAt": "2026-12-11T01:04:37.227Z",
       "isNew": true,
       "existing": true
     },
@@ -229,9 +184,9 @@
       "description": "Dark Reader Chrome and Firefox extension",
       "url": "https://github.com/darkreader/darkreader",
       "homepage": "https://darkreader.org/",
-      "stars": 22673,
+      "stars": 22675,
       "forks": 2804,
-      "watchers": 22673,
+      "watchers": 22675,
       "language": "TypeScript",
       "topics": [
         "accessibility",
@@ -250,8 +205,8 @@
         "url": "https://github.com/darkreader"
       },
       "createdAt": "2014-11-15T14:22:52Z",
-      "updatedAt": "2026-12-09T19:02:33Z",
-      "firstSeenAt": "2026-12-09T23:04:39.975Z",
+      "updatedAt": "2026-12-10T23:55:46Z",
+      "firstSeenAt": "2026-12-11T01:04:37.227Z",
       "isNew": true,
       "existing": false
     },
@@ -263,9 +218,9 @@
       "description": "Radix Primitives is an open-source UI component library for building high-quality, accessible design systems and web apps. Maintained by @workos.",
       "url": "https://github.com/radix-ui/primitives",
       "homepage": "https://radix-ui.com/primitives",
-      "stars": 19832,
-      "forks": 1372,
-      "watchers": 19832,
+      "stars": 19839,
+      "forks": 1373,
+      "watchers": 19839,
       "language": "TypeScript",
       "topics": [
         "accessibility",
@@ -284,8 +239,8 @@
         "url": "https://github.com/radix-ui"
       },
       "createdAt": "2020-06-19T13:23:22Z",
-      "updatedAt": "2026-12-09T21:01:09Z",
-      "firstSeenAt": "2026-12-09T23:04:39.975Z",
+      "updatedAt": "2026-12-11T00:06:55Z",
+      "firstSeenAt": "2026-12-11T01:04:37.227Z",
       "isNew": true,
       "existing": false
     },
@@ -297,9 +252,9 @@
       "description": "A collection of libraries and tools that help you build adaptive, accessible, and robust user experiences.",
       "url": "https://github.com/adobe/react-spectrum",
       "homepage": "https://react-spectrum.adobe.com",
-      "stars": 16121,
-      "forks": 1683,
-      "watchers": 16121,
+      "stars": 16125,
+      "forks": 1684,
+      "watchers": 16125,
       "language": "TypeScript",
       "topics": [
         "accessibility",
@@ -315,8 +270,8 @@
         "url": "https://github.com/adobe"
       },
       "createdAt": "2019-09-13T23:32:51Z",
-      "updatedAt": "2026-12-09T21:01:23Z",
-      "firstSeenAt": "2026-12-09T23:04:39.975Z",
+      "updatedAt": "2026-12-10T19:31:52Z",
+      "firstSeenAt": "2026-12-11T01:04:37.227Z",
       "isNew": true,
       "existing": false
     },
@@ -353,7 +308,7 @@
       },
       "createdAt": "2016-10-08T15:59:35Z",
       "updatedAt": "2026-12-09T03:32:09Z",
-      "firstSeenAt": "2026-12-09T23:04:39.975Z",
+      "firstSeenAt": "2026-12-11T01:04:37.227Z",
       "isNew": true,
       "existing": false
     },
@@ -365,9 +320,9 @@
       "description": "Guide your users through a tour of your app",
       "url": "https://github.com/shipshapecode/shepherd",
       "homepage": "https://shepherdjs.dev",
-      "stars": 13845,
+      "stars": 13846,
       "forks": 657,
-      "watchers": 13845,
+      "watchers": 13846,
       "language": "JavaScript",
       "topics": [
         "accessibility",
@@ -390,8 +345,8 @@
         "url": "https://github.com/shipshapecode"
       },
       "createdAt": "2013-12-17T06:30:27Z",
-      "updatedAt": "2026-12-09T16:17:30Z",
-      "firstSeenAt": "2026-12-09T23:04:39.975Z",
+      "updatedAt": "2026-12-10T19:05:05Z",
+      "firstSeenAt": "2026-12-11T01:04:37.227Z",
       "isNew": true,
       "existing": false
     },
@@ -403,9 +358,9 @@
       "description": "Free Tailwind CSS v4 components for your next project, designed to enhance your web development with the latest features and styles 🚀",
       "url": "https://github.com/markmead/hyperui",
       "homepage": "https://hyperui.dev",
-      "stars": 12291,
-      "forks": 526,
-      "watchers": 12291,
+      "stars": 12292,
+      "forks": 527,
+      "watchers": 12292,
       "language": "TypeScript",
       "topics": [
         "accessibility",
@@ -426,53 +381,8 @@
         "url": "https://github.com/markmead"
       },
       "createdAt": "2021-11-12T17:14:11Z",
-      "updatedAt": "2026-12-09T20:21:27Z",
-      "firstSeenAt": "2026-12-09T23:04:39.975Z",
-      "isNew": true,
-      "existing": false
-    },
-    {
-      "id": "gh-topic-64060314",
-      "repoId": 64060314,
-      "fullName": "screetsec/TheFatRat",
-      "name": "TheFatRat",
-      "description": "Thefatrat a massive exploiting tool : Easy tool to generate backdoor and easy tool to post exploitation attack like browser attack and etc . This tool compiles a malware with popular payload and then the compiled malware can be execute on windows, android, mac . The malware that created with this tool also have an ability to bypass most AV software protection .",
-      "url": "https://github.com/screetsec/TheFatRat",
-      "homepage": null,
-      "stars": 11683,
-      "forks": 2560,
-      "watchers": 11683,
-      "language": "C",
-      "topics": [
-        "accessibility",
-        "antivirus",
-        "autorun",
-        "backdoor",
-        "bypass",
-        "bypass-av",
-        "bypassantivirus",
-        "dracos",
-        "hacking",
-        "kali-linux",
-        "linux",
-        "malware",
-        "metasploit-framework",
-        "msfvenom",
-        "rat",
-        "remote",
-        "remote-access",
-        "thefatrat",
-        "tool",
-        "trojan"
-      ],
-      "owner": {
-        "login": "screetsec",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/17976841?v=4",
-        "url": "https://github.com/screetsec"
-      },
-      "createdAt": "2016-07-24T10:30:19Z",
-      "updatedAt": "2026-12-09T21:56:44Z",
-      "firstSeenAt": "2026-12-09T23:04:39.975Z",
+      "updatedAt": "2026-12-10T09:08:07Z",
+      "firstSeenAt": "2026-12-11T01:04:37.227Z",
       "isNew": true,
       "existing": false
     },
@@ -484,9 +394,9 @@
       "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
       "url": "https://github.com/mjmirza/app-store-compliance",
       "homepage": "https://mjmirza.github.io/app-store-compliance/",
-      "stars": 11652,
-      "forks": 864,
-      "watchers": 11652,
+      "stars": 11714,
+      "forks": 871,
+      "watchers": 11714,
       "language": "Shell",
       "topics": [
         "accessibility",
@@ -516,10 +426,55 @@
         "url": "https://github.com/mjmirza"
       },
       "createdAt": "2026-06-06T11:29:45Z",
-      "updatedAt": "2026-12-09T22:33:44Z",
-      "firstSeenAt": "2026-12-09T23:04:39.975Z",
+      "updatedAt": "2026-12-11T00:43:21Z",
+      "firstSeenAt": "2026-12-11T01:04:37.227Z",
       "isNew": true,
       "existing": true
+    },
+    {
+      "id": "gh-topic-64060314",
+      "repoId": 64060314,
+      "fullName": "screetsec/TheFatRat",
+      "name": "TheFatRat",
+      "description": "Thefatrat a massive exploiting tool : Easy tool to generate backdoor and easy tool to post exploitation attack like browser attack and etc . This tool compiles a malware with popular payload and then the compiled malware can be execute on windows, android, mac . The malware that created with this tool also have an ability to bypass most AV software protection .",
+      "url": "https://github.com/screetsec/TheFatRat",
+      "homepage": null,
+      "stars": 11688,
+      "forks": 2561,
+      "watchers": 11688,
+      "language": "C",
+      "topics": [
+        "accessibility",
+        "antivirus",
+        "autorun",
+        "backdoor",
+        "bypass",
+        "bypass-av",
+        "bypassantivirus",
+        "dracos",
+        "hacking",
+        "kali-linux",
+        "linux",
+        "malware",
+        "metasploit-framework",
+        "msfvenom",
+        "rat",
+        "remote",
+        "remote-access",
+        "thefatrat",
+        "tool",
+        "trojan"
+      ],
+      "owner": {
+        "login": "screetsec",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/17976841?v=4",
+        "url": "https://github.com/screetsec"
+      },
+      "createdAt": "2016-07-24T10:30:19Z",
+      "updatedAt": "2026-12-10T22:24:06Z",
+      "firstSeenAt": "2026-12-11T01:04:37.227Z",
+      "isNew": true,
+      "existing": false
     },
     {
       "id": "gh-topic-762289766",
@@ -529,9 +484,9 @@
       "description": "Unstyled UI components for building accessible web apps and design systems. From the creators of Radix, Floating UI, and Material UI.",
       "url": "https://github.com/mui/base-ui",
       "homepage": "https://base-ui.com",
-      "stars": 11605,
-      "forks": 655,
-      "watchers": 11605,
+      "stars": 11613,
+      "forks": 659,
+      "watchers": 11613,
       "language": "TypeScript",
       "topics": [
         "accessibility",
@@ -549,10 +504,43 @@
         "url": "https://github.com/mui"
       },
       "createdAt": "2024-02-23T13:23:54Z",
-      "updatedAt": "2026-12-09T21:01:18Z",
-      "firstSeenAt": "2026-12-09T23:04:39.975Z",
+      "updatedAt": "2026-12-11T00:44:42Z",
+      "firstSeenAt": "2026-12-11T01:04:37.227Z",
       "isNew": true,
       "existing": true
+    },
+    {
+      "id": "gh-topic-1438540053",
+      "repoId": 1438540053,
+      "fullName": "wangzan101/Mika",
+      "name": "Mika",
+      "description": "An on-device AI agent for Android that operates apps and the web to get things done for you.",
+      "url": "https://github.com/wangzan101/Mika",
+      "homepage": "https://mikaphone.com",
+      "stars": 11223,
+      "forks": 2519,
+      "watchers": 11223,
+      "language": "Kotlin",
+      "topics": [
+        "accessibility",
+        "ai-agent",
+        "android",
+        "automation",
+        "jetpack-compose",
+        "kotlin",
+        "llm",
+        "mobile-agent"
+      ],
+      "owner": {
+        "login": "wangzan101",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/102038245?v=4",
+        "url": "https://github.com/wangzan101"
+      },
+      "createdAt": "2026-10-29T14:34:07Z",
+      "updatedAt": "2026-12-11T00:47:51Z",
+      "firstSeenAt": "2026-12-11T01:04:37.227Z",
+      "isNew": true,
+      "existing": false
     },
     {
       "id": "gh-topic-1326531152",
@@ -562,9 +550,9 @@
       "description": "Rules for an AI coding agent to filter out generic AI-generated UI designs, text, and code.",
       "url": "https://github.com/miqdadbadjuber/anti-slop",
       "homepage": "https://antislop.ai.id",
-      "stars": 11164,
-      "forks": 740,
-      "watchers": 11164,
+      "stars": 11209,
+      "forks": 743,
+      "watchers": 11209,
       "language": "Python",
       "topics": [
         "accessibility",
@@ -584,41 +572,8 @@
         "url": "https://github.com/miqdadbadjuber"
       },
       "createdAt": "2026-08-07T10:29:56Z",
-      "updatedAt": "2026-12-09T20:53:56Z",
-      "firstSeenAt": "2026-12-09T23:04:39.975Z",
-      "isNew": true,
-      "existing": false
-    },
-    {
-      "id": "gh-topic-1438540053",
-      "repoId": 1438540053,
-      "fullName": "wangzan101/Mika",
-      "name": "Mika",
-      "description": "An on-device AI agent for Android that operates apps and the web to get things done for you.",
-      "url": "https://github.com/wangzan101/Mika",
-      "homepage": "https://mikaphone.com",
-      "stars": 11156,
-      "forks": 2491,
-      "watchers": 11156,
-      "language": "Kotlin",
-      "topics": [
-        "accessibility",
-        "ai-agent",
-        "android",
-        "automation",
-        "jetpack-compose",
-        "kotlin",
-        "llm",
-        "mobile-agent"
-      ],
-      "owner": {
-        "login": "wangzan101",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/102038245?v=4",
-        "url": "https://github.com/wangzan101"
-      },
-      "createdAt": "2026-10-29T14:34:07Z",
-      "updatedAt": "2026-12-09T23:03:49Z",
-      "firstSeenAt": "2026-12-09T23:04:39.975Z",
+      "updatedAt": "2026-12-10T23:59:05Z",
+      "firstSeenAt": "2026-12-11T01:04:37.227Z",
       "isNew": true,
       "existing": false
     },
@@ -630,9 +585,9 @@
       "description": "Beautiful and accessible math in all browsers",
       "url": "https://github.com/mathjax/MathJax",
       "homepage": "http://www.mathjax.org/",
-      "stars": 10960,
+      "stars": 10959,
       "forks": 1190,
-      "watchers": 10960,
+      "watchers": 10959,
       "language": "JavaScript",
       "topics": [
         "accessibility",
@@ -653,8 +608,8 @@
         "url": "https://github.com/mathjax"
       },
       "createdAt": "2010-08-19T03:28:53Z",
-      "updatedAt": "2026-12-09T12:43:06Z",
-      "firstSeenAt": "2026-12-09T23:04:39.975Z",
+      "updatedAt": "2026-12-10T16:08:56Z",
+      "firstSeenAt": "2026-12-11T01:04:37.227Z",
       "isNew": true,
       "existing": false
     },
@@ -666,9 +621,9 @@
       "description": "Open source website builder and Webflow alternative. Webstudio is an advanced visual builder that connects to any headless CMS, supports all CSS properties, and can be hosted anywhere, including with us.",
       "url": "https://github.com/webstudio-is/webstudio",
       "homepage": "https://webstudio.is",
-      "stars": 9223,
+      "stars": 9226,
       "forks": 1648,
-      "watchers": 9223,
+      "watchers": 9226,
       "language": "TypeScript",
       "topics": [
         "accessibility",
@@ -695,8 +650,8 @@
         "url": "https://github.com/webstudio-is"
       },
       "createdAt": "2022-03-13T04:19:01Z",
-      "updatedAt": "2026-12-09T18:43:16Z",
-      "firstSeenAt": "2026-12-09T23:04:39.975Z",
+      "updatedAt": "2026-12-10T23:19:10Z",
+      "firstSeenAt": "2026-12-11T01:04:37.227Z",
       "isNew": true,
       "existing": false
     },
@@ -708,9 +663,9 @@
       "description": "Radix Themes is an open-source component library optimized for fast development, easy maintenance, and accessibility. Maintained by @workos.",
       "url": "https://github.com/radix-ui/themes",
       "homepage": "https://radix-ui.com/themes",
-      "stars": 8916,
+      "stars": 8923,
       "forks": 352,
-      "watchers": 8916,
+      "watchers": 8923,
       "language": "TypeScript",
       "topics": [
         "accessibility",
@@ -731,8 +686,8 @@
         "url": "https://github.com/radix-ui"
       },
       "createdAt": "2023-06-15T12:21:08Z",
-      "updatedAt": "2026-12-09T20:54:16Z",
-      "firstSeenAt": "2026-12-09T23:04:39.975Z",
+      "updatedAt": "2026-12-10T16:08:37Z",
+      "firstSeenAt": "2026-12-11T01:04:37.227Z",
       "isNew": true,
       "existing": false
     },
@@ -744,9 +699,9 @@
       "description": "A library of behaviors for agents to build and drive the next generation of user interfaces.",
       "url": "https://github.com/vercel-labs/ui",
       "homepage": "https://ui-sdk.dev",
-      "stars": 8841,
-      "forks": 319,
-      "watchers": 8841,
+      "stars": 8901,
+      "forks": 325,
+      "watchers": 8901,
       "language": "TypeScript",
       "topics": [
         "accessibility",
@@ -773,8 +728,8 @@
         "url": "https://github.com/vercel-labs"
       },
       "createdAt": "2026-10-26T17:39:27Z",
-      "updatedAt": "2026-12-09T22:23:47Z",
-      "firstSeenAt": "2026-12-09T23:04:39.975Z",
+      "updatedAt": "2026-12-11T00:41:43Z",
+      "firstSeenAt": "2026-12-11T01:04:37.227Z",
       "isNew": true,
       "existing": false
     },
@@ -786,9 +741,9 @@
       "description": "Toolkit with accessible components, styles, and examples for your next web app",
       "url": "https://github.com/ariakit/ariakit",
       "homepage": "https://ariakit.com",
-      "stars": 8671,
-      "forks": 429,
-      "watchers": 8671,
+      "stars": 8681,
+      "forks": 430,
+      "watchers": 8681,
       "language": "TypeScript",
       "topics": [
         "a11y",
@@ -809,8 +764,8 @@
         "url": "https://github.com/ariakit"
       },
       "createdAt": "2017-09-19T22:00:42Z",
-      "updatedAt": "2026-12-08T23:19:04Z",
-      "firstSeenAt": "2026-12-09T23:04:39.975Z",
+      "updatedAt": "2026-12-10T19:55:58Z",
+      "firstSeenAt": "2026-12-11T01:04:37.227Z",
       "isNew": true,
       "existing": false
     },
@@ -842,7 +797,7 @@
       },
       "createdAt": "2012-12-30T20:17:34Z",
       "updatedAt": "2026-12-07T14:56:46Z",
-      "firstSeenAt": "2026-12-09T23:04:39.975Z",
+      "firstSeenAt": "2026-12-11T01:04:37.227Z",
       "isNew": true,
       "existing": false
     },
@@ -854,9 +809,9 @@
       "description": "Accessibility engine for automated Web UI testing",
       "url": "https://github.com/dequelabs/axe-core",
       "homepage": "https://www.deque.com/axe/",
-      "stars": 8002,
-      "forks": 1026,
-      "watchers": 8002,
+      "stars": 8005,
+      "forks": 1028,
+      "watchers": 8005,
       "language": "HTML",
       "topics": [
         "a11y",
@@ -869,8 +824,8 @@
         "url": "https://github.com/dequelabs"
       },
       "createdAt": "2015-06-10T15:26:45Z",
-      "updatedAt": "2026-12-09T21:20:31Z",
-      "firstSeenAt": "2026-12-09T23:04:39.975Z",
+      "updatedAt": "2026-12-11T01:01:31Z",
+      "firstSeenAt": "2026-12-11T01:04:37.227Z",
       "isNew": true,
       "existing": false
     },
@@ -882,9 +837,9 @@
       "description": "A visual overview of useful skills to learn as a web developer",
       "url": "https://github.com/andreasbm/web-skills",
       "homepage": "https://andreasbm.github.io/web-skills/",
-      "stars": 7686,
+      "stars": 7688,
       "forks": 732,
-      "watchers": 7686,
+      "watchers": 7688,
       "language": "JavaScript",
       "topics": [
         "accessibility",
@@ -907,8 +862,8 @@
         "url": "https://github.com/andreasbm"
       },
       "createdAt": "2019-09-29T13:11:44Z",
-      "updatedAt": "2026-12-07T14:53:03Z",
-      "firstSeenAt": "2026-12-09T23:04:39.975Z",
+      "updatedAt": "2026-12-10T20:33:34Z",
+      "firstSeenAt": "2026-12-11T01:04:37.227Z",
       "isNew": true,
       "existing": false
     },
@@ -920,9 +875,9 @@
       "description": "An open-source UI component library for building high-quality, accessible design systems and web apps for Vue. Previously Radix Vue",
       "url": "https://github.com/unovue/reka-ui",
       "homepage": "https://reka-ui.com",
-      "stars": 6997,
+      "stars": 7001,
       "forks": 603,
-      "watchers": 6997,
+      "watchers": 7001,
       "language": "TypeScript",
       "topics": [
         "accessibility",
@@ -948,8 +903,8 @@
         "url": "https://github.com/unovue"
       },
       "createdAt": "2023-06-22T11:08:02Z",
-      "updatedAt": "2026-12-09T13:46:49Z",
-      "firstSeenAt": "2026-12-09T23:04:39.975Z",
+      "updatedAt": "2026-12-10T15:10:21Z",
+      "firstSeenAt": "2026-12-11T01:04:37.227Z",
       "isNew": true,
       "existing": true
     },
@@ -961,9 +916,9 @@
       "description": "Clarity is a scalable, accessible, customizable, open source design system built with web components. Works with any JavaScript framework, built for enterprises, and designed to  be inclusive.",
       "url": "https://github.com/vmware-archive/clarity",
       "homepage": "http://clarity.design",
-      "stars": 6381,
+      "stars": 6380,
       "forks": 721,
-      "watchers": 6381,
+      "watchers": 6380,
       "language": "TypeScript",
       "topics": [
         "accessibility",
@@ -990,47 +945,8 @@
         "url": "https://github.com/vmware-archive"
       },
       "createdAt": "2016-09-29T17:24:17Z",
-      "updatedAt": "2026-12-06T17:48:03Z",
-      "firstSeenAt": "2026-12-09T23:04:39.975Z",
-      "isNew": true,
-      "existing": false
-    },
-    {
-      "id": "gh-topic-462808010",
-      "repoId": 462808010,
-      "fullName": "skeletonlabs/skeleton",
-      "name": "skeleton",
-      "description": "Skeleton is an adaptive design system powered by Tailwind CSS.",
-      "url": "https://github.com/skeletonlabs/skeleton",
-      "homepage": "https://skeleton.dev",
-      "stars": 6098,
-      "forks": 390,
-      "watchers": 6098,
-      "language": "TypeScript",
-      "topics": [
-        "a11y",
-        "accessibility",
-        "astro",
-        "components",
-        "components-library",
-        "design",
-        "design-system",
-        "nextjs",
-        "react",
-        "svelte",
-        "sveltekit",
-        "tailwindcss",
-        "user-interface",
-        "vite"
-      ],
-      "owner": {
-        "login": "skeletonlabs",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/118298875?v=4",
-        "url": "https://github.com/skeletonlabs"
-      },
-      "createdAt": "2022-02-23T16:04:46Z",
-      "updatedAt": "2026-12-08T17:37:38Z",
-      "firstSeenAt": "2026-12-09T23:04:39.975Z",
+      "updatedAt": "2026-12-10T15:54:45Z",
+      "firstSeenAt": "2026-12-11T01:04:37.227Z",
       "isNew": true,
       "existing": false
     },
@@ -1042,9 +958,9 @@
       "description": "An agent skill for building premium, immersive, scroll-driven websites. Works with Codex, Claude Code, and other coding agents. Also available as a Claude Code plugin.",
       "url": "https://github.com/nateherkai/scroll-craft",
       "homepage": "https://github.com/nateherkai/scroll-craft",
-      "stars": 6082,
-      "forks": 849,
-      "watchers": 6082,
+      "stars": 6208,
+      "forks": 861,
+      "watchers": 6208,
       "language": "JavaScript",
       "topics": [
         "accessibility",
@@ -1069,8 +985,47 @@
         "url": "https://github.com/nateherkai"
       },
       "createdAt": "2026-08-22T15:25:08Z",
-      "updatedAt": "2026-12-09T23:04:30Z",
-      "firstSeenAt": "2026-12-09T23:04:39.975Z",
+      "updatedAt": "2026-12-11T00:37:00Z",
+      "firstSeenAt": "2026-12-11T01:04:37.227Z",
+      "isNew": true,
+      "existing": false
+    },
+    {
+      "id": "gh-topic-462808010",
+      "repoId": 462808010,
+      "fullName": "skeletonlabs/skeleton",
+      "name": "skeleton",
+      "description": "Skeleton is an adaptive design system powered by Tailwind CSS.",
+      "url": "https://github.com/skeletonlabs/skeleton",
+      "homepage": "https://skeleton.dev",
+      "stars": 6099,
+      "forks": 391,
+      "watchers": 6099,
+      "language": "TypeScript",
+      "topics": [
+        "a11y",
+        "accessibility",
+        "astro",
+        "components",
+        "components-library",
+        "design",
+        "design-system",
+        "nextjs",
+        "react",
+        "svelte",
+        "sveltekit",
+        "tailwindcss",
+        "user-interface",
+        "vite"
+      ],
+      "owner": {
+        "login": "skeletonlabs",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/118298875?v=4",
+        "url": "https://github.com/skeletonlabs"
+      },
+      "createdAt": "2022-02-23T16:04:46Z",
+      "updatedAt": "2026-12-10T12:57:47Z",
+      "firstSeenAt": "2026-12-11T01:04:37.227Z",
       "isNew": true,
       "existing": false
     },
@@ -1082,9 +1037,9 @@
       "description": "noUiSlider is a lightweight, ARIA-accessible JavaScript range slider with multi-touch and keyboard support. It is fully GPU animated: no reflows, so it is fast; even on older devices. It also fits wonderfully in responsive designs and has no dependencies.",
       "url": "https://github.com/leongersen/noUiSlider",
       "homepage": "https://refreshless.com/nouislider/",
-      "stars": 5787,
+      "stars": 5788,
       "forks": 644,
-      "watchers": 5787,
+      "watchers": 5788,
       "language": "TypeScript",
       "topics": [
         "accessibility",
@@ -1102,8 +1057,8 @@
         "url": "https://github.com/leongersen"
       },
       "createdAt": "2011-11-19T12:38:41Z",
-      "updatedAt": "2026-12-04T12:21:09Z",
-      "firstSeenAt": "2026-12-09T23:04:39.975Z",
+      "updatedAt": "2026-12-10T06:21:01Z",
+      "firstSeenAt": "2026-12-11T01:04:37.227Z",
       "isNew": true,
       "existing": false
     },
@@ -1138,7 +1093,7 @@
       },
       "createdAt": "2023-01-11T12:03:50Z",
       "updatedAt": "2026-12-09T13:31:56Z",
-      "firstSeenAt": "2026-12-09T23:04:39.975Z",
+      "firstSeenAt": "2026-12-11T01:04:37.227Z",
       "isNew": true,
       "existing": false
     },
@@ -1174,7 +1129,7 @@
       },
       "createdAt": "2020-10-16T00:58:41Z",
       "updatedAt": "2026-12-08T13:27:24Z",
-      "firstSeenAt": "2026-12-09T23:04:39.975Z",
+      "firstSeenAt": "2026-12-11T01:04:37.227Z",
       "isNew": true,
       "existing": false
     },
@@ -1186,9 +1141,9 @@
       "description": "Build your design system in React, Solid, Vue, Svelte or Vanilla. Powered by finite state machines",
       "url": "https://github.com/chakra-ui/zag",
       "homepage": "http://zagjs.com",
-      "stars": 5302,
+      "stars": 5310,
       "forks": 331,
-      "watchers": 5302,
+      "watchers": 5310,
       "language": "TypeScript",
       "topics": [
         "a11y",
@@ -1218,8 +1173,8 @@
         "url": "https://github.com/chakra-ui"
       },
       "createdAt": "2021-07-07T11:38:07Z",
-      "updatedAt": "2026-12-09T20:38:14Z",
-      "firstSeenAt": "2026-12-09T23:04:39.975Z",
+      "updatedAt": "2026-12-10T21:48:12Z",
+      "firstSeenAt": "2026-12-11T01:04:37.227Z",
       "isNew": true,
       "existing": false
     },
@@ -1231,9 +1186,9 @@
       "description": "Extract any website's complete design system with one command. DTCG tokens, semantic+primitive+composite, MCP server for Claude Code/Cursor/Windsurf, multi-platform emitters (iOS SwiftUI, Android Compose, Flutter, WordPress), Tailwind v4, Figma variables, shadcn/ui, CSS health audit, WCAG remediation, Chrome extension. MIT, Playwright, Node 20+.",
       "url": "https://github.com/Manavarya09/design-extract",
       "homepage": "https://www.designlang.app",
-      "stars": 5299,
+      "stars": 5304,
       "forks": 439,
-      "watchers": 5299,
+      "watchers": 5304,
       "language": "JavaScript",
       "topics": [
         "accessibility",
@@ -1263,8 +1218,8 @@
         "url": "https://github.com/Manavarya09"
       },
       "createdAt": "2026-04-15T10:11:22Z",
-      "updatedAt": "2026-12-09T13:00:20Z",
-      "firstSeenAt": "2026-12-09T23:04:39.975Z",
+      "updatedAt": "2026-12-11T00:56:29Z",
+      "firstSeenAt": "2026-12-11T01:04:37.227Z",
       "isNew": true,
       "existing": false
     },
@@ -1276,9 +1231,9 @@
       "description": "A minimal, accessible and SEO-friendly Astro blog theme.",
       "url": "https://github.com/satnaing/astro-paper",
       "homepage": "https://astro-paper.pages.dev/",
-      "stars": 5247,
-      "forks": 1146,
-      "watchers": 5247,
+      "stars": 5248,
+      "forks": 1147,
+      "watchers": 5248,
       "language": "Astro",
       "topics": [
         "a11y",
@@ -1303,8 +1258,8 @@
         "url": "https://github.com/satnaing"
       },
       "createdAt": "2022-09-08T12:46:37Z",
-      "updatedAt": "2026-12-09T20:53:36Z",
-      "firstSeenAt": "2026-12-09T23:04:39.975Z",
+      "updatedAt": "2026-12-10T20:38:21Z",
+      "firstSeenAt": "2026-12-11T01:04:37.227Z",
       "isNew": true,
       "existing": false
     },
@@ -1338,7 +1293,7 @@
       },
       "createdAt": "2013-03-05T09:51:11Z",
       "updatedAt": "2026-12-08T01:38:27Z",
-      "firstSeenAt": "2026-12-09T23:04:39.975Z",
+      "firstSeenAt": "2026-12-11T01:04:37.227Z",
       "isNew": true,
       "existing": false
     },
@@ -1350,9 +1305,9 @@
       "description": "Популярные HTML / CSS / JavaScript / ECMAScript / TypeScript / React / Vue / Angular / Node вопросы на интервью и ответы на них (https://tinyurl.com/wxysrpsy)",
       "url": "https://github.com/YauhenKavalchuk/interview-questions",
       "homepage": "http://youtube.com/c/YauhenKavalchuk/",
-      "stars": 4565,
+      "stars": 4564,
       "forks": 596,
-      "watchers": 4565,
+      "watchers": 4564,
       "language": "JavaScript",
       "topics": [
         "accessibility",
@@ -1378,8 +1333,8 @@
         "url": "https://github.com/YauhenKavalchuk"
       },
       "createdAt": "2021-03-30T14:06:13Z",
-      "updatedAt": "2026-12-08T18:35:50Z",
-      "firstSeenAt": "2026-12-09T23:04:39.975Z",
+      "updatedAt": "2026-12-10T15:12:17Z",
+      "firstSeenAt": "2026-12-11T01:04:37.227Z",
       "isNew": true,
       "existing": false
     },
@@ -1420,7 +1375,7 @@
       },
       "createdAt": "2014-07-14T21:23:52Z",
       "updatedAt": "2026-12-09T19:30:35Z",
-      "firstSeenAt": "2026-12-09T23:04:39.975Z",
+      "firstSeenAt": "2026-12-11T01:04:37.227Z",
       "isNew": true,
       "existing": false
     },
@@ -1433,7 +1388,7 @@
       "url": "https://github.com/a11yproject/a11yproject.com",
       "homepage": "https://a11yproject.com",
       "stars": 3915,
-      "forks": 641,
+      "forks": 643,
       "watchers": 3915,
       "language": "Nunjucks",
       "topics": [
@@ -1450,7 +1405,7 @@
       },
       "createdAt": "2013-01-10T20:39:57Z",
       "updatedAt": "2026-12-08T02:41:28Z",
-      "firstSeenAt": "2026-12-09T23:04:39.975Z",
+      "firstSeenAt": "2026-12-11T01:04:37.227Z",
       "isNew": true,
       "existing": false
     },
@@ -1489,7 +1444,7 @@
       },
       "createdAt": "2019-08-03T11:58:26Z",
       "updatedAt": "2026-12-08T10:19:02Z",
-      "firstSeenAt": "2026-12-09T23:04:39.975Z",
+      "firstSeenAt": "2026-12-11T01:04:37.227Z",
       "isNew": true,
       "existing": false
     },
@@ -1502,7 +1457,7 @@
       "url": "https://github.com/vidstack/player",
       "homepage": "https://vidstack.io",
       "stars": 3732,
-      "forks": 233,
+      "forks": 234,
       "watchers": 3732,
       "language": "TypeScript",
       "topics": [
@@ -1533,8 +1488,8 @@
         "url": "https://github.com/vidstack"
       },
       "createdAt": "2021-01-25T22:50:37Z",
-      "updatedAt": "2026-12-09T11:41:20Z",
-      "firstSeenAt": "2026-12-09T23:04:39.975Z",
+      "updatedAt": "2026-12-10T21:49:12Z",
+      "firstSeenAt": "2026-12-11T01:04:37.227Z",
       "isNew": true,
       "existing": true
     },
@@ -1546,9 +1501,9 @@
       "description": "Finished, accessible charts that any page, and any agent, can add with one script tag or one validated JSON config.",
       "url": "https://github.com/britecharts/britecharts",
       "homepage": "https://britecharts.github.io/britecharts/",
-      "stars": 3722,
+      "stars": 3723,
       "forks": 216,
-      "watchers": 3722,
+      "watchers": 3723,
       "language": "TypeScript",
       "topics": [
         "a11y",
@@ -1576,8 +1531,8 @@
         "url": "https://github.com/britecharts"
       },
       "createdAt": "2015-05-19T22:42:39Z",
-      "updatedAt": "2026-12-09T03:24:27Z",
-      "firstSeenAt": "2026-12-09T23:04:39.975Z",
+      "updatedAt": "2026-12-10T08:03:44Z",
+      "firstSeenAt": "2026-12-11T01:04:37.227Z",
       "isNew": true,
       "existing": false
     },
@@ -1589,9 +1544,9 @@
       "description": "⭕   Tiny javascript library for creating accessible modal dialogs",
       "url": "https://github.com/micromodal/Micromodal",
       "homepage": "https://micromodal.now.sh/",
-      "stars": 3660,
+      "stars": 3659,
       "forks": 234,
-      "watchers": 3660,
+      "watchers": 3659,
       "language": "JavaScript",
       "topics": [
         "accessibility",
@@ -1606,8 +1561,8 @@
         "url": "https://github.com/micromodal"
       },
       "createdAt": "2017-08-10T17:24:03Z",
-      "updatedAt": "2026-12-08T23:21:46Z",
-      "firstSeenAt": "2026-12-09T23:04:39.975Z",
+      "updatedAt": "2026-12-10T16:34:10Z",
+      "firstSeenAt": "2026-12-11T01:04:37.227Z",
       "isNew": true,
       "existing": false
     },
@@ -1620,7 +1575,7 @@
       "url": "https://github.com/jsx-eslint/eslint-plugin-jsx-a11y",
       "homepage": null,
       "stars": 3632,
-      "forks": 656,
+      "forks": 657,
       "watchers": 3632,
       "language": "JavaScript",
       "topics": [
@@ -1639,7 +1594,7 @@
       },
       "createdAt": "2016-02-17T20:50:33Z",
       "updatedAt": "2026-12-07T01:28:52Z",
-      "firstSeenAt": "2026-12-09T23:04:39.975Z",
+      "firstSeenAt": "2026-12-11T01:04:37.227Z",
       "isNew": true,
       "existing": false
     },
@@ -1651,9 +1606,9 @@
       "description": "Your app looks AI-generated. Vincent Van Gogh noticed. An agent skill that finds and fixes AI-looking UI and UX in mobile apps, web apps, and websites.",
       "url": "https://github.com/erkamyaman/unslop-anything",
       "homepage": "https://www.npmjs.com/package/unslop-anything",
-      "stars": 3475,
-      "forks": 323,
-      "watchers": 3475,
+      "stars": 3517,
+      "forks": 325,
+      "watchers": 3517,
       "language": "JavaScript",
       "topics": [
         "accessibility",
@@ -1683,8 +1638,8 @@
         "url": "https://github.com/erkamyaman"
       },
       "createdAt": "2026-11-09T19:42:33Z",
-      "updatedAt": "2026-12-09T22:35:42Z",
-      "firstSeenAt": "2026-12-09T23:04:39.975Z",
+      "updatedAt": "2026-12-10T22:09:46Z",
+      "firstSeenAt": "2026-12-11T01:04:37.227Z",
       "isNew": true,
       "existing": false
     },
@@ -1696,9 +1651,9 @@
       "description": "Design-system skills for Claude Code, Codex, Cursor, Copilot and Gemini CLI: DTCG tokens, WCAG 2.2 AA to AAA, 2,144 design systems, 26 skills, any-framework code, and 52 gates that fail the build instead of taking the agent's word for it.",
       "url": "https://github.com/plugin87/ux-ui-agent-skills",
       "homepage": "https://plugin87.github.io/ux-ui-agent-skills/",
-      "stars": 3301,
+      "stars": 3303,
       "forks": 321,
-      "watchers": 3301,
+      "watchers": 3303,
       "language": "JavaScript",
       "topics": [
         "accessibility",
@@ -1724,8 +1679,8 @@
         "url": "https://github.com/plugin87"
       },
       "createdAt": "2026-03-16T13:08:49Z",
-      "updatedAt": "2026-12-09T19:58:50Z",
-      "firstSeenAt": "2026-12-09T23:04:39.975Z",
+      "updatedAt": "2026-12-10T20:14:59Z",
+      "firstSeenAt": "2026-12-11T01:04:37.227Z",
       "isNew": true,
       "existing": false
     },
@@ -1737,9 +1692,9 @@
       "description": "👾 Open Computer Use – Open-Source Alternative to Codex Computer Use",
       "url": "https://github.com/iFurySt/open-computer-use",
       "homepage": null,
-      "stars": 3207,
+      "stars": 3222,
       "forks": 302,
-      "watchers": 3207,
+      "watchers": 3222,
       "language": "Swift",
       "topics": [
         "accessibility",
@@ -1769,8 +1724,8 @@
         "url": "https://github.com/iFurySt"
       },
       "createdAt": "2026-04-17T06:51:32Z",
-      "updatedAt": "2026-12-09T19:42:38Z",
-      "firstSeenAt": "2026-12-09T23:04:39.975Z",
+      "updatedAt": "2026-12-11T00:47:12Z",
+      "firstSeenAt": "2026-12-11T01:04:37.227Z",
       "isNew": true,
       "existing": false
     },
@@ -1782,9 +1737,9 @@
       "description": "Agent Skills for optimizing web quality based on Lighthouse and Core Web Vitals.",
       "url": "https://github.com/addyosmani/web-quality-skills",
       "homepage": null,
-      "stars": 3190,
-      "forks": 276,
-      "watchers": 3190,
+      "stars": 3198,
+      "forks": 277,
+      "watchers": 3198,
       "language": "Shell",
       "topics": [
         "accessibility",
@@ -1802,8 +1757,8 @@
         "url": "https://github.com/addyosmani"
       },
       "createdAt": "2026-01-18T10:53:04Z",
-      "updatedAt": "2026-12-09T12:30:41Z",
-      "firstSeenAt": "2026-12-09T23:04:39.975Z",
+      "updatedAt": "2026-12-11T00:55:03Z",
+      "firstSeenAt": "2026-12-11T01:04:37.227Z",
       "isNew": true,
       "existing": false
     },
@@ -1815,9 +1770,9 @@
       "description": "Cutting-edge tools powering Angular full-stack development.",
       "url": "https://github.com/spartan-ng/spartan",
       "homepage": "https://spartan.ng",
-      "stars": 3020,
+      "stars": 3019,
       "forks": 345,
-      "watchers": 3020,
+      "watchers": 3019,
       "language": "TypeScript",
       "topics": [
         "accessibility",
@@ -1832,8 +1787,8 @@
         "url": "https://github.com/spartan-ng"
       },
       "createdAt": "2023-04-06T13:04:03Z",
-      "updatedAt": "2026-12-09T18:48:29Z",
-      "firstSeenAt": "2026-12-09T23:04:39.975Z",
+      "updatedAt": "2026-12-10T14:13:25Z",
+      "firstSeenAt": "2026-12-11T01:04:37.227Z",
       "isNew": true,
       "existing": false
     },
@@ -1866,7 +1821,35 @@
       },
       "createdAt": "2020-04-16T21:22:34Z",
       "updatedAt": "2026-11-22T16:25:23Z",
-      "firstSeenAt": "2026-12-09T23:04:39.975Z",
+      "firstSeenAt": "2026-12-11T01:04:37.227Z",
+      "isNew": true,
+      "existing": false
+    },
+    {
+      "id": "gh-topic-45885732",
+      "repoId": 45885732,
+      "fullName": "nvaccess/nvda",
+      "name": "nvda",
+      "description": "NVDA, the free and open source Screen Reader for Microsoft Windows",
+      "url": "https://github.com/nvaccess/nvda",
+      "homepage": "https://www.nvaccess.org/",
+      "stars": 2703,
+      "forks": 886,
+      "watchers": 2703,
+      "language": "Python",
+      "topics": [
+        "accessibility",
+        "blind",
+        "screen-reader"
+      ],
+      "owner": {
+        "login": "nvaccess",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/4166525?v=4",
+        "url": "https://github.com/nvaccess"
+      },
+      "createdAt": "2015-11-10T03:47:11Z",
+      "updatedAt": "2026-12-10T11:36:49Z",
+      "firstSeenAt": "2026-12-11T01:04:37.227Z",
       "isNew": true,
       "existing": false
     }
