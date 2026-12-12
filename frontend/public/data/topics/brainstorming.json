@@ -1,6 +1,6 @@
 {
   "topic": "brainstorming",
-  "fetchedAt": "2026-12-11T01:06:41.632Z",
+  "fetchedAt": "2026-12-12T01:11:09.361Z",
   "count": 50,
   "newCount": 48,
   "existingCount": 2,
@@ -13,9 +13,9 @@
       "description": "An agentic skills framework & software development methodology that works.",
       "url": "https://github.com/obra/superpowers",
       "homepage": null,
-      "stars": 335999,
-      "forks": 30009,
-      "watchers": 335999,
+      "stars": 336454,
+      "forks": 30044,
+      "watchers": 336454,
       "language": "Shell",
       "topics": [
         "ai",
@@ -33,8 +33,8 @@
         "url": "https://github.com/obra"
       },
       "createdAt": "2025-10-09T19:45:18Z",
-      "updatedAt": "2026-12-11T01:06:37Z",
-      "firstSeenAt": "2026-12-11T01:06:41.632Z",
+      "updatedAt": "2026-12-12T01:07:17Z",
+      "firstSeenAt": "2026-12-12T01:11:09.361Z",
       "isNew": true,
       "existing": true
     },
@@ -46,9 +46,9 @@
       "description": "Hierarchical spreadsheet: a free-form data organizer that replaces outliners, mind maps and spreadsheets.",
       "url": "https://github.com/aardappel/treesheets",
       "homepage": "https://strlen.com/treesheets/",
-      "stars": 3225,
+      "stars": 3227,
       "forks": 228,
-      "watchers": 3225,
+      "watchers": 3227,
       "language": "C++",
       "topics": [
         "brainstorming",
@@ -78,8 +78,8 @@
         "url": "https://github.com/aardappel"
       },
       "createdAt": "2013-06-13T17:30:30Z",
-      "updatedAt": "2026-12-06T09:52:30Z",
-      "firstSeenAt": "2026-12-11T01:06:41.632Z",
+      "updatedAt": "2026-12-11T06:56:50Z",
+      "firstSeenAt": "2026-12-12T01:11:09.361Z",
       "isNew": true,
       "existing": false
     },
@@ -91,9 +91,9 @@
       "description": "Artifacts for coding agents, made to decide with you. Your agent draws artboards, design docs, whiteboards, decks, and verify reports; you pick, comment, and pass right on the page.",
       "url": "https://github.com/Innei/artideck",
       "homepage": "https://artideck.dev",
-      "stars": 1207,
+      "stars": 1215,
       "forks": 57,
-      "watchers": 1207,
+      "watchers": 1215,
       "language": "Swift",
       "topics": [
         "agent-skills",
@@ -123,8 +123,8 @@
         "url": "https://github.com/Innei"
       },
       "createdAt": "2026-10-19T10:05:43Z",
-      "updatedAt": "2026-12-10T20:03:48Z",
-      "firstSeenAt": "2026-12-11T01:06:41.632Z",
+      "updatedAt": "2026-12-11T20:22:25Z",
+      "firstSeenAt": "2026-12-12T01:11:09.361Z",
       "isNew": true,
       "existing": false
     },
@@ -160,7 +160,7 @@
       },
       "createdAt": "2026-01-02T11:03:50Z",
       "updatedAt": "2026-12-10T18:20:23Z",
-      "firstSeenAt": "2026-12-11T01:06:41.632Z",
+      "firstSeenAt": "2026-12-12T01:11:09.361Z",
       "isNew": true,
       "existing": false
     },
@@ -172,9 +172,9 @@
       "description": "Mindmapping made simple: Host and create your own mindmaps. Share your mindmap sessions with your team and collaborate on mindmaps.",
       "url": "https://github.com/b310-digital/teammapper",
       "homepage": "https://teammapper.org",
-      "stars": 534,
+      "stars": 535,
       "forks": 43,
-      "watchers": 534,
+      "watchers": 535,
       "language": "TypeScript",
       "topics": [
         "brainstorming",
@@ -194,8 +194,8 @@
         "url": "https://github.com/b310-digital"
       },
       "createdAt": "2021-12-05T07:54:22Z",
-      "updatedAt": "2026-12-10T16:30:11Z",
-      "firstSeenAt": "2026-12-11T01:06:41.632Z",
+      "updatedAt": "2026-12-11T13:11:11Z",
+      "firstSeenAt": "2026-12-12T01:11:09.361Z",
       "isNew": true,
       "existing": false
     },
@@ -236,9 +236,49 @@
       },
       "createdAt": "2026-04-13T22:13:08Z",
       "updatedAt": "2026-12-10T09:09:44Z",
-      "firstSeenAt": "2026-12-11T01:06:41.632Z",
+      "firstSeenAt": "2026-12-12T01:11:09.361Z",
       "isNew": true,
       "existing": true
+    },
+    {
+      "id": "gh-topic-1168049837",
+      "repoId": 1168049837,
+      "fullName": "smixs/creative-director-skill",
+      "name": "creative-director-skill",
+      "description": "World-class creative director in a skill. Methodology-driven ideation (SIT, TRIZ, Lateral Thinking, bisociation) + a Cannes Lions evaluation engine, powered by a library of 571 legendary award-winning cases.",
+      "url": "https://github.com/smixs/creative-director-skill",
+      "homepage": null,
+      "stars": 342,
+      "forks": 77,
+      "watchers": 342,
+      "language": "Python",
+      "topics": [
+        "advertising",
+        "agent-skill",
+        "ai-agent",
+        "ai-creative",
+        "brainstorming",
+        "cannes-lions",
+        "claude-code",
+        "claude-skill",
+        "creative-director",
+        "cursor",
+        "gemini-cli",
+        "ideation",
+        "marketing",
+        "prompt-engineering",
+        "triz"
+      ],
+      "owner": {
+        "login": "smixs",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/32239508?v=4",
+        "url": "https://github.com/smixs"
+      },
+      "createdAt": "2026-02-27T00:45:48Z",
+      "updatedAt": "2026-12-11T20:40:53Z",
+      "firstSeenAt": "2026-12-12T01:11:09.361Z",
+      "isNew": true,
+      "existing": false
     },
     {
       "id": "gh-topic-1295752474",
@@ -267,47 +307,7 @@
       },
       "createdAt": "2026-07-09T20:28:40Z",
       "updatedAt": "2026-12-07T18:44:54Z",
-      "firstSeenAt": "2026-12-11T01:06:41.632Z",
-      "isNew": true,
-      "existing": false
-    },
-    {
-      "id": "gh-topic-1168049837",
-      "repoId": 1168049837,
-      "fullName": "smixs/creative-director-skill",
-      "name": "creative-director-skill",
-      "description": "World-class creative director in a skill. Methodology-driven ideation (SIT, TRIZ, Lateral Thinking, bisociation) + a Cannes Lions evaluation engine, powered by a library of 571 legendary award-winning cases.",
-      "url": "https://github.com/smixs/creative-director-skill",
-      "homepage": null,
-      "stars": 340,
-      "forks": 76,
-      "watchers": 340,
-      "language": "Python",
-      "topics": [
-        "advertising",
-        "agent-skill",
-        "ai-agent",
-        "ai-creative",
-        "brainstorming",
-        "cannes-lions",
-        "claude-code",
-        "claude-skill",
-        "creative-director",
-        "cursor",
-        "gemini-cli",
-        "ideation",
-        "marketing",
-        "prompt-engineering",
-        "triz"
-      ],
-      "owner": {
-        "login": "smixs",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/32239508?v=4",
-        "url": "https://github.com/smixs"
-      },
-      "createdAt": "2026-02-27T00:45:48Z",
-      "updatedAt": "2026-12-11T00:04:52Z",
-      "firstSeenAt": "2026-12-11T01:06:41.632Z",
+      "firstSeenAt": "2026-12-12T01:11:09.361Z",
       "isNew": true,
       "existing": false
     },
@@ -349,7 +349,7 @@
       },
       "createdAt": "2026-06-13T20:05:21Z",
       "updatedAt": "2026-11-29T01:13:56Z",
-      "firstSeenAt": "2026-12-11T01:06:41.632Z",
+      "firstSeenAt": "2026-12-12T01:11:09.361Z",
       "isNew": true,
       "existing": false
     },
@@ -386,7 +386,7 @@
       },
       "createdAt": "2020-06-21T06:11:03Z",
       "updatedAt": "2026-08-11T16:54:19Z",
-      "firstSeenAt": "2026-12-11T01:06:41.632Z",
+      "firstSeenAt": "2026-12-12T01:11:09.361Z",
       "isNew": true,
       "existing": false
     },
@@ -398,9 +398,9 @@
       "description": "View Your Mind",
       "url": "https://github.com/insilmaril/vym",
       "homepage": "https://sourceforge.net/projects/vym/",
-      "stars": 196,
+      "stars": 194,
       "forks": 38,
-      "watchers": 196,
+      "watchers": 194,
       "language": "C++",
       "topics": [
         "brainstorming",
@@ -415,8 +415,8 @@
         "url": "https://github.com/insilmaril"
       },
       "createdAt": "2020-09-08T08:40:54Z",
-      "updatedAt": "2026-11-09T18:44:33Z",
-      "firstSeenAt": "2026-12-11T01:06:41.632Z",
+      "updatedAt": "2026-12-11T17:56:56Z",
+      "firstSeenAt": "2026-12-12T01:11:09.361Z",
       "isNew": true,
       "existing": false
     },
@@ -461,7 +461,7 @@
       },
       "createdAt": "2018-07-26T02:35:10Z",
       "updatedAt": "2026-12-10T14:08:33Z",
-      "firstSeenAt": "2026-12-11T01:06:41.632Z",
+      "firstSeenAt": "2026-12-12T01:11:09.361Z",
       "isNew": true,
       "existing": false
     },
@@ -500,7 +500,7 @@
       },
       "createdAt": "2021-01-19T19:25:30Z",
       "updatedAt": "2026-12-08T13:51:12Z",
-      "firstSeenAt": "2026-12-11T01:06:41.632Z",
+      "firstSeenAt": "2026-12-12T01:11:09.361Z",
       "isNew": true,
       "existing": false
     },
@@ -534,7 +534,7 @@
       },
       "createdAt": "2018-12-06T19:58:53Z",
       "updatedAt": "2026-11-23T07:13:38Z",
-      "firstSeenAt": "2026-12-11T01:06:41.632Z",
+      "firstSeenAt": "2026-12-12T01:11:09.361Z",
       "isNew": true,
       "existing": false
     },
@@ -565,39 +565,7 @@
       },
       "createdAt": "2020-04-07T13:52:11Z",
       "updatedAt": "2026-11-29T02:19:03Z",
-      "firstSeenAt": "2026-12-11T01:06:41.632Z",
-      "isNew": true,
-      "existing": false
-    },
-    {
-      "id": "gh-topic-1010059976",
-      "repoId": 1010059976,
-      "fullName": "baibao577/dumbnote-page",
-      "name": "dumbnote-page",
-      "description": "a lightning-fast Markdown note app — perfect for those surprise calls, impromptu meetings, or quick debriefs where every second counts. Open, type, and capture — before the moment passes.",
-      "url": "https://github.com/baibao577/dumbnote-page",
-      "homepage": "https://dumbnote.app/",
-      "stars": 78,
-      "forks": 5,
-      "watchers": 78,
-      "language": "HTML",
-      "topics": [
-        "brainstorming",
-        "electron-app",
-        "markdown",
-        "markdown-editor",
-        "mindmap",
-        "note-taking",
-        "notes-app"
-      ],
-      "owner": {
-        "login": "baibao577",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/6975608?v=4",
-        "url": "https://github.com/baibao577"
-      },
-      "createdAt": "2025-06-28T08:57:06Z",
-      "updatedAt": "2026-11-29T02:18:57Z",
-      "firstSeenAt": "2026-12-11T01:06:41.632Z",
+      "firstSeenAt": "2026-12-12T01:11:09.361Z",
       "isNew": true,
       "existing": false
     },
@@ -629,7 +597,39 @@
       },
       "createdAt": "2026-03-27T14:50:09Z",
       "updatedAt": "2026-12-10T21:59:49Z",
-      "firstSeenAt": "2026-12-11T01:06:41.632Z",
+      "firstSeenAt": "2026-12-12T01:11:09.361Z",
+      "isNew": true,
+      "existing": false
+    },
+    {
+      "id": "gh-topic-1010059976",
+      "repoId": 1010059976,
+      "fullName": "baibao577/dumbnote-page",
+      "name": "dumbnote-page",
+      "description": "a lightning-fast Markdown note app — perfect for those surprise calls, impromptu meetings, or quick debriefs where every second counts. Open, type, and capture — before the moment passes.",
+      "url": "https://github.com/baibao577/dumbnote-page",
+      "homepage": "https://dumbnote.app/",
+      "stars": 77,
+      "forks": 5,
+      "watchers": 77,
+      "language": "HTML",
+      "topics": [
+        "brainstorming",
+        "electron-app",
+        "markdown",
+        "markdown-editor",
+        "mindmap",
+        "note-taking",
+        "notes-app"
+      ],
+      "owner": {
+        "login": "baibao577",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/6975608?v=4",
+        "url": "https://github.com/baibao577"
+      },
+      "createdAt": "2025-06-28T08:57:06Z",
+      "updatedAt": "2026-12-11T16:13:00Z",
+      "firstSeenAt": "2026-12-12T01:11:09.361Z",
       "isNew": true,
       "existing": false
     },
@@ -671,7 +671,7 @@
       },
       "createdAt": "2026-02-23T04:44:43Z",
       "updatedAt": "2026-12-09T07:41:13Z",
-      "firstSeenAt": "2026-12-11T01:06:41.632Z",
+      "firstSeenAt": "2026-12-12T01:11:09.361Z",
       "isNew": true,
       "existing": false
     },
@@ -716,7 +716,7 @@
       },
       "createdAt": "2026-05-25T16:40:29Z",
       "updatedAt": "2026-12-07T08:39:59Z",
-      "firstSeenAt": "2026-12-11T01:06:41.632Z",
+      "firstSeenAt": "2026-12-12T01:11:09.361Z",
       "isNew": true,
       "existing": false
     },
@@ -761,7 +761,7 @@
       },
       "createdAt": "2026-04-07T00:46:10Z",
       "updatedAt": "2026-12-05T13:20:41Z",
-      "firstSeenAt": "2026-12-11T01:06:41.632Z",
+      "firstSeenAt": "2026-12-12T01:11:09.361Z",
       "isNew": true,
       "existing": false
     },
@@ -803,7 +803,7 @@
       },
       "createdAt": "2026-06-13T20:05:16Z",
       "updatedAt": "2026-12-08T05:22:21Z",
-      "firstSeenAt": "2026-12-11T01:06:41.632Z",
+      "firstSeenAt": "2026-12-12T01:11:09.361Z",
       "isNew": true,
       "existing": false
     },
@@ -846,7 +846,7 @@
       },
       "createdAt": "2025-08-28T05:28:58Z",
       "updatedAt": "2026-11-30T04:30:54Z",
-      "firstSeenAt": "2026-12-11T01:06:41.632Z",
+      "firstSeenAt": "2026-12-12T01:11:09.361Z",
       "isNew": true,
       "existing": false
     },
@@ -886,7 +886,7 @@
       },
       "createdAt": "2025-10-16T08:23:04Z",
       "updatedAt": "2026-11-11T09:17:26Z",
-      "firstSeenAt": "2026-12-11T01:06:41.632Z",
+      "firstSeenAt": "2026-12-12T01:11:09.361Z",
       "isNew": true,
       "existing": false
     },
@@ -926,7 +926,7 @@
       },
       "createdAt": "2025-11-07T21:03:06Z",
       "updatedAt": "2026-11-17T13:47:25Z",
-      "firstSeenAt": "2026-12-11T01:06:41.632Z",
+      "firstSeenAt": "2026-12-12T01:11:09.361Z",
       "isNew": true,
       "existing": false
     },
@@ -956,7 +956,7 @@
       },
       "createdAt": "2026-07-14T07:44:56Z",
       "updatedAt": "2026-12-06T17:01:02Z",
-      "firstSeenAt": "2026-12-11T01:06:41.632Z",
+      "firstSeenAt": "2026-12-12T01:11:09.361Z",
       "isNew": true,
       "existing": false
     },
@@ -985,7 +985,7 @@
       },
       "createdAt": "2026-09-29T12:51:53Z",
       "updatedAt": "2026-12-08T03:43:43Z",
-      "firstSeenAt": "2026-12-11T01:06:41.632Z",
+      "firstSeenAt": "2026-12-12T01:11:09.361Z",
       "isNew": true,
       "existing": false
     },
@@ -1030,7 +1030,7 @@
       },
       "createdAt": "2026-04-06T06:02:42Z",
       "updatedAt": "2026-12-08T15:58:50Z",
-      "firstSeenAt": "2026-12-11T01:06:41.632Z",
+      "firstSeenAt": "2026-12-12T01:11:09.361Z",
       "isNew": true,
       "existing": false
     },
@@ -1075,7 +1075,7 @@
       },
       "createdAt": "2026-08-21T17:30:06Z",
       "updatedAt": "2026-12-06T18:56:03Z",
-      "firstSeenAt": "2026-12-11T01:06:41.632Z",
+      "firstSeenAt": "2026-12-12T01:11:09.361Z",
       "isNew": true,
       "existing": false
     },
@@ -1106,7 +1106,7 @@
       },
       "createdAt": "2025-12-28T06:05:45Z",
       "updatedAt": "2026-08-29T17:14:22Z",
-      "firstSeenAt": "2026-12-11T01:06:41.632Z",
+      "firstSeenAt": "2026-12-12T01:11:09.361Z",
       "isNew": true,
       "existing": false
     },
@@ -1149,7 +1149,7 @@
       },
       "createdAt": "2026-07-29T09:05:08Z",
       "updatedAt": "2026-11-06T13:33:58Z",
-      "firstSeenAt": "2026-12-11T01:06:41.632Z",
+      "firstSeenAt": "2026-12-12T01:11:09.361Z",
       "isNew": true,
       "existing": false
     },
@@ -1179,7 +1179,7 @@
       },
       "createdAt": "2026-08-14T15:07:38Z",
       "updatedAt": "2026-09-15T22:18:25Z",
-      "firstSeenAt": "2026-12-11T01:06:41.632Z",
+      "firstSeenAt": "2026-12-12T01:11:09.361Z",
       "isNew": true,
       "existing": false
     },
@@ -1213,7 +1213,7 @@
       },
       "createdAt": "2026-02-11T22:26:29Z",
       "updatedAt": "2026-12-05T06:38:07Z",
-      "firstSeenAt": "2026-12-11T01:06:41.632Z",
+      "firstSeenAt": "2026-12-12T01:11:09.361Z",
       "isNew": true,
       "existing": false
     },
@@ -1249,7 +1249,7 @@
       },
       "createdAt": "2020-04-25T05:54:18Z",
       "updatedAt": "2026-08-04T15:24:27Z",
-      "firstSeenAt": "2026-12-11T01:06:41.632Z",
+      "firstSeenAt": "2026-12-12T01:11:09.361Z",
       "isNew": true,
       "existing": false
     },
@@ -1261,9 +1261,9 @@
       "description": "You bring the topic. AI assembles any fictional famous-persona council, challenges ideas, and builds a practical plan. Custom themes and lineups; English + 繁體中文; downloadable text packs and recorded model trials. Public preview.",
       "url": "https://github.com/sowork-dev/SoWork-Brainstorm-Kit",
       "homepage": null,
-      "stars": 15,
+      "stars": 16,
       "forks": 3,
-      "watchers": 15,
+      "watchers": 16,
       "language": "Python",
       "topics": [
         "ai",
@@ -1292,8 +1292,8 @@
         "url": "https://github.com/sowork-dev"
       },
       "createdAt": "2026-11-06T22:11:28Z",
-      "updatedAt": "2026-12-07T11:10:49Z",
-      "firstSeenAt": "2026-12-11T01:06:41.632Z",
+      "updatedAt": "2026-12-11T04:01:01Z",
+      "firstSeenAt": "2026-12-12T01:11:09.361Z",
       "isNew": true,
       "existing": false
     },
@@ -1326,7 +1326,7 @@
       },
       "createdAt": "2026-08-29T15:09:45Z",
       "updatedAt": "2026-11-17T13:54:50Z",
-      "firstSeenAt": "2026-12-11T01:06:41.632Z",
+      "firstSeenAt": "2026-12-12T01:11:09.361Z",
       "isNew": true,
       "existing": false
     },
@@ -1356,7 +1356,7 @@
       },
       "createdAt": "2014-04-05T20:27:00Z",
       "updatedAt": "2026-04-13T23:07:30Z",
-      "firstSeenAt": "2026-12-11T01:06:41.632Z",
+      "firstSeenAt": "2026-12-12T01:11:09.361Z",
       "isNew": true,
       "existing": false
     },
@@ -1400,7 +1400,7 @@
       },
       "createdAt": "2026-10-13T22:51:11Z",
       "updatedAt": "2026-12-02T11:13:50Z",
-      "firstSeenAt": "2026-12-11T01:06:41.632Z",
+      "firstSeenAt": "2026-12-12T01:11:09.361Z",
       "isNew": true,
       "existing": false
     },
@@ -1436,7 +1436,7 @@
       },
       "createdAt": "2021-02-11T15:22:24Z",
       "updatedAt": "2025-04-21T11:58:28Z",
-      "firstSeenAt": "2026-12-11T01:06:41.632Z",
+      "firstSeenAt": "2026-12-12T01:11:09.361Z",
       "isNew": true,
       "existing": false
     },
@@ -1481,7 +1481,7 @@
       },
       "createdAt": "2026-11-23T08:28:14Z",
       "updatedAt": "2026-12-10T12:12:08Z",
-      "firstSeenAt": "2026-12-11T01:06:41.632Z",
+      "firstSeenAt": "2026-12-12T01:11:09.361Z",
       "isNew": true,
       "existing": false
     },
@@ -1517,7 +1517,7 @@
       },
       "createdAt": "2025-08-16T10:40:30Z",
       "updatedAt": "2026-10-23T03:35:20Z",
-      "firstSeenAt": "2026-12-11T01:06:41.632Z",
+      "firstSeenAt": "2026-12-12T01:11:09.361Z",
       "isNew": true,
       "existing": false
     },
@@ -1552,7 +1552,7 @@
       },
       "createdAt": "2026-05-29T16:48:20Z",
       "updatedAt": "2026-10-27T23:20:41Z",
-      "firstSeenAt": "2026-12-11T01:06:41.632Z",
+      "firstSeenAt": "2026-12-12T01:11:09.361Z",
       "isNew": true,
       "existing": false
     },
@@ -1588,7 +1588,7 @@
       },
       "createdAt": "2020-04-05T02:18:50Z",
       "updatedAt": "2026-09-25T01:57:25Z",
-      "firstSeenAt": "2026-12-11T01:06:41.632Z",
+      "firstSeenAt": "2026-12-12T01:11:09.361Z",
       "isNew": true,
       "existing": false
     },
@@ -1633,7 +1633,36 @@
       },
       "createdAt": "2026-03-30T14:29:45Z",
       "updatedAt": "2026-11-01T15:15:09Z",
-      "firstSeenAt": "2026-12-11T01:06:41.632Z",
+      "firstSeenAt": "2026-12-12T01:11:09.361Z",
+      "isNew": true,
+      "existing": false
+    },
+    {
+      "id": "gh-topic-1003443270",
+      "repoId": 1003443270,
+      "fullName": "Lum1104/agent-brainstorm",
+      "name": "agent-brainstorm",
+      "description": "Your AI-native partner for brainstorming research and project ideas. 你的AI原生伙伴，专注科研与项目创意的头脑风暴。",
+      "url": "https://github.com/Lum1104/agent-brainstorm",
+      "homepage": "https://lum1104.github.io/agent-brainstorm/",
+      "stars": 11,
+      "forks": 3,
+      "watchers": 11,
+      "language": "Python",
+      "topics": [
+        "agents",
+        "brainstorming",
+        "llm",
+        "research-ideas"
+      ],
+      "owner": {
+        "login": "Lum1104",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/87774050?v=4",
+        "url": "https://github.com/Lum1104"
+      },
+      "createdAt": "2025-06-17T06:50:22Z",
+      "updatedAt": "2026-12-03T09:01:43Z",
+      "firstSeenAt": "2026-12-12T01:11:09.361Z",
       "isNew": true,
       "existing": false
     },
@@ -1665,36 +1694,7 @@
       },
       "createdAt": "2025-12-29T05:30:22Z",
       "updatedAt": "2026-07-26T07:27:31Z",
-      "firstSeenAt": "2026-12-11T01:06:41.632Z",
-      "isNew": true,
-      "existing": false
-    },
-    {
-      "id": "gh-topic-1003443270",
-      "repoId": 1003443270,
-      "fullName": "Lum1104/agent-brainstorm",
-      "name": "agent-brainstorm",
-      "description": "Your AI-native partner for brainstorming research and project ideas. 你的AI原生伙伴，专注科研与项目创意的头脑风暴。",
-      "url": "https://github.com/Lum1104/agent-brainstorm",
-      "homepage": "https://lum1104.github.io/agent-brainstorm/",
-      "stars": 11,
-      "forks": 3,
-      "watchers": 11,
-      "language": "Python",
-      "topics": [
-        "agents",
-        "brainstorming",
-        "llm",
-        "research-ideas"
-      ],
-      "owner": {
-        "login": "Lum1104",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/87774050?v=4",
-        "url": "https://github.com/Lum1104"
-      },
-      "createdAt": "2025-06-17T06:50:22Z",
-      "updatedAt": "2026-12-03T09:01:43Z",
-      "firstSeenAt": "2026-12-11T01:06:41.632Z",
+      "firstSeenAt": "2026-12-12T01:11:09.361Z",
       "isNew": true,
       "existing": false
     },
@@ -1739,7 +1739,7 @@
       },
       "createdAt": "2026-06-15T19:36:33Z",
       "updatedAt": "2026-12-01T17:21:43Z",
-      "firstSeenAt": "2026-12-11T01:06:41.632Z",
+      "firstSeenAt": "2026-12-12T01:11:09.361Z",
       "isNew": true,
       "existing": false
     },
@@ -1779,42 +1779,7 @@
       },
       "createdAt": "2026-03-05T00:06:37Z",
       "updatedAt": "2026-11-23T00:55:59Z",
-      "firstSeenAt": "2026-12-11T01:06:41.632Z",
-      "isNew": true,
-      "existing": false
-    },
-    {
-      "id": "gh-topic-970703395",
-      "repoId": 970703395,
-      "fullName": "bocaletto-luca/Mind-Maps",
-      "name": "Mind-Maps",
-      "description": "Mind Maps Example Basic is a software application for creating, managing and organizing mind maps. This tool allows users to create customized mind maps, organize ideas and concepts in a hierarchical manner, and navigate through information intuitively.",
-      "url": "https://github.com/bocaletto-luca/Mind-Maps",
-      "homepage": "https://bocaletto-luca.github.io/",
-      "stars": 10,
-      "forks": 0,
-      "watchers": 10,
-      "language": "Python",
-      "topics": [
-        "brainstorming",
-        "customizable",
-        "desktop-application",
-        "gui",
-        "hierarchical-structure",
-        "idea-organization",
-        "mind-maps",
-        "open-source",
-        "productivity",
-        "python"
-      ],
-      "owner": {
-        "login": "bocaletto-luca",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/58043613?v=4",
-        "url": "https://github.com/bocaletto-luca"
-      },
-      "createdAt": "2025-04-22T12:11:24Z",
-      "updatedAt": "2026-05-12T04:01:47Z",
-      "firstSeenAt": "2026-12-11T01:06:41.632Z",
+      "firstSeenAt": "2026-12-12T01:11:09.361Z",
       "isNew": true,
       "existing": false
     },
@@ -1855,43 +1820,80 @@
       },
       "createdAt": "2026-09-30T13:51:45Z",
       "updatedAt": "2026-11-05T23:49:25Z",
-      "firstSeenAt": "2026-12-11T01:06:41.632Z",
+      "firstSeenAt": "2026-12-12T01:11:09.361Z",
       "isNew": true,
       "existing": false
     },
     {
-      "id": "gh-topic-811140603",
-      "repoId": 811140603,
-      "fullName": "calcium-webapp/calcium",
-      "name": "calcium",
-      "description": "Calcium combines the functionality of a digital whiteboard with a code editor and a terminal. It provides a versatile platform for collaborative brainstorming.",
-      "url": "https://github.com/calcium-webapp/calcium",
-      "homepage": "https://calcium-webapp.vercel.app/",
+      "id": "gh-topic-970703395",
+      "repoId": 970703395,
+      "fullName": "bocaletto-luca/Mind-Maps",
+      "name": "Mind-Maps",
+      "description": "Mind Maps Example Basic is a software application for creating, managing and organizing mind maps. This tool allows users to create customized mind maps, organize ideas and concepts in a hierarchical manner, and navigate through information intuitively.",
+      "url": "https://github.com/bocaletto-luca/Mind-Maps",
+      "homepage": "https://bocaletto-luca.github.io/",
       "stars": 10,
       "forks": 0,
       "watchers": 10,
-      "language": null,
+      "language": "Python",
       "topics": [
         "brainstorming",
-        "calcium",
-        "calcium-webapp",
-        "collaborative-editor",
-        "nest-js",
-        "nextjs",
-        "peer-to-peer",
-        "react",
-        "real-time",
-        "typescript",
-        "websockets"
+        "customizable",
+        "desktop-application",
+        "gui",
+        "hierarchical-structure",
+        "idea-organization",
+        "mind-maps",
+        "open-source",
+        "productivity",
+        "python"
       ],
       "owner": {
-        "login": "calcium-webapp",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/171730564?v=4",
-        "url": "https://github.com/calcium-webapp"
+        "login": "bocaletto-luca",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/58043613?v=4",
+        "url": "https://github.com/bocaletto-luca"
       },
-      "createdAt": "2024-06-06T02:42:05Z",
-      "updatedAt": "2026-01-25T09:20:09Z",
-      "firstSeenAt": "2026-12-11T01:06:41.632Z",
+      "createdAt": "2025-04-22T12:11:24Z",
+      "updatedAt": "2026-05-12T04:01:47Z",
+      "firstSeenAt": "2026-12-12T01:11:09.361Z",
+      "isNew": true,
+      "existing": false
+    },
+    {
+      "id": "gh-topic-794654278",
+      "repoId": 794654278,
+      "fullName": "florian-kalisch/graphchatai",
+      "name": "graphchatai",
+      "description": "GraphChatAI transforms user interaction with AI using a graph-based interface. It enables dynamic management of multiple conversation threads and structured exploration of ideas, enhancing creativity and efficiency in dialogues.",
+      "url": "https://github.com/florian-kalisch/graphchatai",
+      "homepage": "https://florian-kalisch.github.io/graphchatai/",
+      "stars": 10,
+      "forks": 2,
+      "watchers": 10,
+      "language": "HTML",
+      "topics": [
+        "ai",
+        "artificial-intelligence",
+        "brainstorming",
+        "chat",
+        "gpt-3",
+        "gpt-4",
+        "graph",
+        "knowledge-graph",
+        "mindmap",
+        "openai",
+        "react",
+        "react-flow",
+        "xyflow"
+      ],
+      "owner": {
+        "login": "florian-kalisch",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/5501881?v=4",
+        "url": "https://github.com/florian-kalisch"
+      },
+      "createdAt": "2024-05-01T17:11:34Z",
+      "updatedAt": "2026-06-01T16:44:30Z",
+      "firstSeenAt": "2026-12-12T01:11:09.361Z",
       "isNew": true,
       "existing": false
     }

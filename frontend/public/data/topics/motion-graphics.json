@@ -1,9 +1,9 @@
 {
   "topic": "motion-graphics",
-  "fetchedAt": "2026-12-11T01:06:24.885Z",
+  "fetchedAt": "2026-12-12T01:10:54.124Z",
   "count": 50,
-  "newCount": 46,
-  "existingCount": 4,
+  "newCount": 45,
+  "existingCount": 5,
   "items": [
     {
       "id": "gh-topic-1177402105",
@@ -13,9 +13,9 @@
       "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
       "url": "https://github.com/heygen-com/hyperframes",
       "homepage": "https://hyperframes.studio",
-      "stars": 98392,
-      "forks": 9426,
-      "watchers": 98392,
+      "stars": 98760,
+      "forks": 9465,
+      "watchers": 98760,
       "language": "TypeScript",
       "topics": [
         "agent-skills",
@@ -45,52 +45,8 @@
         "url": "https://github.com/heygen-com"
       },
       "createdAt": "2026-03-10T01:51:06Z",
-      "updatedAt": "2026-12-11T01:02:13Z",
-      "firstSeenAt": "2026-12-11T01:06:24.885Z",
-      "isNew": true,
-      "existing": true
-    },
-    {
-      "id": "gh-topic-258967860",
-      "repoId": 258967860,
-      "fullName": "GraphiteEditor/Graphite",
-      "name": "Graphite",
-      "description": "Community-built comprehensive 2D content creation appplication for graphic design, digital art, and interactive real-time motion graphics powered by a node-based procedural graphics engine",
-      "url": "https://github.com/GraphiteEditor/Graphite",
-      "homepage": "https://graphite.art",
-      "stars": 28194,
-      "forks": 1358,
-      "watchers": 28194,
-      "language": "Rust",
-      "topics": [
-        "2d-graphics",
-        "animation",
-        "art",
-        "creative-coding",
-        "design",
-        "graphic-design",
-        "graphics",
-        "graphics-editor",
-        "image-manipulation",
-        "image-processing",
-        "motion-design",
-        "motion-graphics",
-        "node-graph",
-        "photo-editor",
-        "procedural",
-        "procedural-drawing",
-        "procedural-generation",
-        "svg-editor",
-        "vector-graphics"
-      ],
-      "owner": {
-        "login": "GraphiteEditor",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/68179154?v=4",
-        "url": "https://github.com/GraphiteEditor"
-      },
-      "createdAt": "2020-04-26T07:29:29Z",
-      "updatedAt": "2026-12-10T19:44:44Z",
-      "firstSeenAt": "2026-12-11T01:06:24.885Z",
+      "updatedAt": "2026-12-12T01:06:57Z",
+      "firstSeenAt": "2026-12-12T01:10:54.124Z",
       "isNew": true,
       "existing": true
     },
@@ -102,9 +58,9 @@
       "description": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的",
       "url": "https://github.com/lemomo-ai/lemo-opuscar",
       "homepage": "https://lemomo-ai.github.io/lemo-opuscar/",
-      "stars": 27943,
-      "forks": 3727,
-      "watchers": 27943,
+      "stars": 28481,
+      "forks": 3788,
+      "watchers": 28481,
       "language": "JavaScript",
       "topics": [
         "agent-skills",
@@ -134,8 +90,52 @@
         "url": "https://github.com/lemomo-ai"
       },
       "createdAt": "2026-09-26T10:10:41Z",
-      "updatedAt": "2026-12-11T01:06:03Z",
-      "firstSeenAt": "2026-12-11T01:06:24.885Z",
+      "updatedAt": "2026-12-12T01:06:17Z",
+      "firstSeenAt": "2026-12-12T01:10:54.124Z",
+      "isNew": true,
+      "existing": true
+    },
+    {
+      "id": "gh-topic-258967860",
+      "repoId": 258967860,
+      "fullName": "GraphiteEditor/Graphite",
+      "name": "Graphite",
+      "description": "Community-built comprehensive 2D content creation appplication for graphic design, digital art, and interactive real-time motion graphics powered by a node-based procedural graphics engine",
+      "url": "https://github.com/GraphiteEditor/Graphite",
+      "homepage": "https://graphite.art",
+      "stars": 28206,
+      "forks": 1360,
+      "watchers": 28206,
+      "language": "Rust",
+      "topics": [
+        "2d-graphics",
+        "animation",
+        "art",
+        "creative-coding",
+        "design",
+        "graphic-design",
+        "graphics",
+        "graphics-editor",
+        "image-manipulation",
+        "image-processing",
+        "motion-design",
+        "motion-graphics",
+        "node-graph",
+        "photo-editor",
+        "procedural",
+        "procedural-drawing",
+        "procedural-generation",
+        "svg-editor",
+        "vector-graphics"
+      ],
+      "owner": {
+        "login": "GraphiteEditor",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/68179154?v=4",
+        "url": "https://github.com/GraphiteEditor"
+      },
+      "createdAt": "2020-04-26T07:29:29Z",
+      "updatedAt": "2026-12-11T19:17:08Z",
+      "firstSeenAt": "2026-12-12T01:10:54.124Z",
       "isNew": true,
       "existing": true
     },
@@ -147,9 +147,9 @@
       "description": "AI video skill for Claude Code & Codex — cinematic, editable product promos with Remotion: 124 shot recipe cards, 150 motion previews, beat sync, sound design, Motion Workbench & JianYing (CapCut CN) export.",
       "url": "https://github.com/Vincentwei1021/video-shotcraft",
       "homepage": "https://vincentwei1021.github.io/video-shotcraft/",
-      "stars": 26331,
-      "forks": 2363,
-      "watchers": 26331,
+      "stars": 26538,
+      "forks": 2383,
+      "watchers": 26538,
       "language": "TypeScript",
       "topics": [
         "agent-skills",
@@ -173,8 +173,8 @@
         "url": "https://github.com/Vincentwei1021"
       },
       "createdAt": "2026-07-19T11:44:41Z",
-      "updatedAt": "2026-12-11T01:06:07Z",
-      "firstSeenAt": "2026-12-11T01:06:24.885Z",
+      "updatedAt": "2026-12-12T00:42:44Z",
+      "firstSeenAt": "2026-12-12T01:10:54.124Z",
       "isNew": true,
       "existing": true
     },
@@ -186,9 +186,9 @@
       "description": "The open-source Claude Motion & CapCut alternative. Turn a reference video into editable motion graphics with your brand kit. Export MP4s for YouTube, YouTube Shorts, Instagram Reels, and TikTok. A full-stack agentic video studio with 300+ Motion.md guides and support for 22 agents, including Claude Code, Codex, DSH, and WorkBuddy.",
       "url": "https://github.com/nexu-io/openmotion",
       "homepage": "https://open-design.ai/motion/",
-      "stars": 19529,
-      "forks": 1954,
-      "watchers": 19529,
+      "stars": 19644,
+      "forks": 1967,
+      "watchers": 19644,
       "language": "TypeScript",
       "topics": [
         "agent-skills",
@@ -218,8 +218,8 @@
         "url": "https://github.com/nexu-io"
       },
       "createdAt": "2026-05-11T09:40:38Z",
-      "updatedAt": "2026-12-11T00:57:56Z",
-      "firstSeenAt": "2026-12-11T01:06:24.885Z",
+      "updatedAt": "2026-12-12T01:05:49Z",
+      "firstSeenAt": "2026-12-12T01:10:54.124Z",
       "isNew": true,
       "existing": false
     },
@@ -231,9 +231,9 @@
       "description": "The motion graphics toolbelt for the web",
       "url": "https://github.com/mojs/mojs",
       "homepage": "https://mojs.github.io",
-      "stars": 18982,
-      "forks": 914,
-      "watchers": 18982,
+      "stars": 18984,
+      "forks": 915,
+      "watchers": 18984,
       "language": "CoffeeScript",
       "topics": [
         "animation",
@@ -262,8 +262,8 @@
         "url": "https://github.com/mojs"
       },
       "createdAt": "2014-06-26T08:49:14Z",
-      "updatedAt": "2026-12-10T14:49:52Z",
-      "firstSeenAt": "2026-12-11T01:06:24.885Z",
+      "updatedAt": "2026-12-11T18:16:32Z",
+      "firstSeenAt": "2026-12-12T01:10:54.124Z",
       "isNew": true,
       "existing": false
     },
@@ -275,9 +275,9 @@
       "description": "A growing collection of viral videos made with Claude Opus 5.5 and the prompts behind them. Watch each original next to a live remake on Skillry. Updated regularly.",
       "url": "https://github.com/yihui-dev/awesome-opus5-5-videos",
       "homepage": "https://skillry.dev/ai-videos/opus-5-5",
-      "stars": 17521,
-      "forks": 1887,
-      "watchers": 17521,
+      "stars": 17582,
+      "forks": 1896,
+      "watchers": 17582,
       "language": null,
       "topics": [
         "ai-video",
@@ -296,8 +296,8 @@
         "url": "https://github.com/yihui-dev"
       },
       "createdAt": "2026-09-27T06:19:36Z",
-      "updatedAt": "2026-12-11T00:30:59Z",
-      "firstSeenAt": "2026-12-11T01:06:24.885Z",
+      "updatedAt": "2026-12-12T00:48:09Z",
+      "firstSeenAt": "2026-12-12T01:10:54.124Z",
       "isNew": true,
       "existing": false
     },
@@ -309,9 +309,9 @@
       "description": "The open source AI video agent: turns any coding agent into a video agent, with editors to change anything it makes.",
       "url": "https://github.com/openfilm/openfilm",
       "homepage": "https://openfilm.dev",
-      "stars": 10677,
-      "forks": 1076,
-      "watchers": 10677,
+      "stars": 10721,
+      "forks": 1081,
+      "watchers": 10721,
       "language": "TypeScript",
       "topics": [
         "ai-video",
@@ -329,8 +329,8 @@
         "url": "https://github.com/openfilm"
       },
       "createdAt": "2026-10-04T09:29:07Z",
-      "updatedAt": "2026-12-11T01:05:25Z",
-      "firstSeenAt": "2026-12-11T01:06:24.885Z",
+      "updatedAt": "2026-12-12T00:57:04Z",
+      "firstSeenAt": "2026-12-12T01:10:54.124Z",
       "isNew": true,
       "existing": false
     },
@@ -342,9 +342,9 @@
       "description": "EffectCraft: An open-source motion graphics and compositing tool written from scratch in pure Rust",
       "url": "https://github.com/storytold/effectcraft",
       "homepage": "https://getartcraft.com/apps/effectcraft",
-      "stars": 9744,
-      "forks": 4816,
-      "watchers": 9744,
+      "stars": 9771,
+      "forks": 4827,
+      "watchers": 9771,
       "language": "Rust",
       "topics": [
         "art",
@@ -359,8 +359,8 @@
         "url": "https://github.com/storytold"
       },
       "createdAt": "2026-10-01T14:24:46Z",
-      "updatedAt": "2026-12-11T00:55:11Z",
-      "firstSeenAt": "2026-12-11T01:06:24.885Z",
+      "updatedAt": "2026-12-12T01:08:46Z",
+      "firstSeenAt": "2026-12-12T01:10:54.124Z",
       "isNew": true,
       "existing": false
     },
@@ -372,9 +372,9 @@
       "description": "艺术动画skill：35种艺术风格、9种解说语法，用代码让画动起来。",
       "url": "https://github.com/alchaincyf/huashu-art-motion",
       "homepage": "https://www.huasheng.ai/skills/huashu-art-motion/",
-      "stars": 8552,
-      "forks": 830,
-      "watchers": 8552,
+      "stars": 8591,
+      "forks": 834,
+      "watchers": 8591,
       "language": "JavaScript",
       "topics": [
         "agent-skills",
@@ -396,8 +396,8 @@
         "url": "https://github.com/alchaincyf"
       },
       "createdAt": "2026-10-06T04:49:37Z",
-      "updatedAt": "2026-12-10T23:24:56Z",
-      "firstSeenAt": "2026-12-11T01:06:24.885Z",
+      "updatedAt": "2026-12-11T20:58:32Z",
+      "firstSeenAt": "2026-12-12T01:10:54.124Z",
       "isNew": true,
       "existing": false
     },
@@ -409,9 +409,9 @@
       "description": "programmatic video rendering framework that is actually fast",
       "url": "https://github.com/dmtrKovalenko/fframes",
       "homepage": "https://fframes.studio/",
-      "stars": 6616,
-      "forks": 217,
-      "watchers": 6616,
+      "stars": 6785,
+      "forks": 226,
+      "watchers": 6785,
       "language": "Rust",
       "topics": [
         "agentic-ai",
@@ -425,10 +425,10 @@
         "url": "https://github.com/dmtrKovalenko"
       },
       "createdAt": "2021-11-22T14:40:26Z",
-      "updatedAt": "2026-12-11T01:04:48Z",
-      "firstSeenAt": "2026-12-11T01:06:24.885Z",
+      "updatedAt": "2026-12-12T01:05:40Z",
+      "firstSeenAt": "2026-12-12T01:10:54.124Z",
       "isNew": true,
-      "existing": false
+      "existing": true
     },
     {
       "id": "gh-topic-1424671157",
@@ -438,10 +438,10 @@
       "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
       "url": "https://github.com/shinyobjectz/raea",
       "homepage": "https://raea.io",
-      "stars": 6251,
-      "forks": 488,
-      "watchers": 6251,
-      "language": "TypeScript",
+      "stars": 6275,
+      "forks": 493,
+      "watchers": 6275,
+      "language": "Rust",
       "topics": [
         "3d",
         "agent-skills",
@@ -469,8 +469,8 @@
         "url": "https://github.com/shinyobjectz"
       },
       "createdAt": "2026-10-18T18:08:48Z",
-      "updatedAt": "2026-12-10T23:18:19Z",
-      "firstSeenAt": "2026-12-11T01:06:24.885Z",
+      "updatedAt": "2026-12-12T00:56:00Z",
+      "firstSeenAt": "2026-12-12T01:10:54.124Z",
       "isNew": true,
       "existing": false
     },
@@ -482,9 +482,9 @@
       "description": "Motion films that never cut to the next slide: every beat grows out of the one before, one continuous camera, continuity measured by an oracle. Product launch films and feature demos, made with a coding agent.",
       "url": "https://github.com/feitangyuan/onetake",
       "homepage": "https://onetakemotion.com",
-      "stars": 5109,
-      "forks": 378,
-      "watchers": 5109,
+      "stars": 5146,
+      "forks": 379,
+      "watchers": 5146,
       "language": "Python",
       "topics": [
         "agent-skill",
@@ -501,8 +501,8 @@
         "url": "https://github.com/feitangyuan"
       },
       "createdAt": "2026-09-26T05:35:17Z",
-      "updatedAt": "2026-12-11T00:33:19Z",
-      "firstSeenAt": "2026-12-11T01:06:24.885Z",
+      "updatedAt": "2026-12-11T23:15:29Z",
+      "firstSeenAt": "2026-12-12T01:10:54.124Z",
       "isNew": true,
       "existing": false
     },
@@ -542,7 +542,7 @@
       },
       "createdAt": "2022-08-29T21:03:50Z",
       "updatedAt": "2026-12-10T02:46:48Z",
-      "firstSeenAt": "2026-12-11T01:06:24.885Z",
+      "firstSeenAt": "2026-12-12T01:10:54.124Z",
       "isNew": true,
       "existing": false
     },
@@ -554,9 +554,9 @@
       "description": "Topic in, narrated explainer video out. A Claude Code / Codex skill that turns any topic into a black-canvas motion-graphics explainer video with TTS voiceover, subtitles and a chapter progress bar. Chinese or English; every frame drawn in code with Remotion.",
       "url": "https://github.com/Vincentwei1021/anything2explainer",
       "homepage": null,
-      "stars": 4023,
-      "forks": 516,
-      "watchers": 4023,
+      "stars": 4043,
+      "forks": 520,
+      "watchers": 4043,
       "language": "TypeScript",
       "topics": [
         "agent-skills",
@@ -584,8 +584,8 @@
         "url": "https://github.com/Vincentwei1021"
       },
       "createdAt": "2026-09-08T17:19:54Z",
-      "updatedAt": "2026-12-10T22:24:47Z",
-      "firstSeenAt": "2026-12-11T01:06:24.885Z",
+      "updatedAt": "2026-12-11T20:10:29Z",
+      "firstSeenAt": "2026-12-12T01:10:54.124Z",
       "isNew": true,
       "existing": false
     },
@@ -597,9 +597,9 @@
       "description": "Open-source skills and toolkits that let Claude Code, Codex and other coding agents make video. 180 repos by type, each security-graded. English / 中文.",
       "url": "https://github.com/zhuyansen/awesome-claude-video-skills",
       "homepage": "https://agentskillshub.top/best/claude-video-skills/",
-      "stars": 3707,
-      "forks": 361,
-      "watchers": 3707,
+      "stars": 3742,
+      "forks": 366,
+      "watchers": 3742,
       "language": null,
       "topics": [
         "agent-skills",
@@ -619,8 +619,8 @@
         "url": "https://github.com/zhuyansen"
       },
       "createdAt": "2026-09-27T04:06:05Z",
-      "updatedAt": "2026-12-11T00:47:30Z",
-      "firstSeenAt": "2026-12-11T01:06:24.885Z",
+      "updatedAt": "2026-12-11T22:43:47Z",
+      "firstSeenAt": "2026-12-12T01:10:54.124Z",
       "isNew": true,
       "existing": false
     },
@@ -632,9 +632,9 @@
       "description": "让你的agent一键直出商业级产品宣传片：会作曲，能指着画面改。Commercial-grade launch films by your coding agent — point at the frame to change it.",
       "url": "https://github.com/alchaincyf/huashu-motion",
       "homepage": "https://www.huasheng.ai/skills/huashu-motion/",
-      "stars": 3592,
-      "forks": 371,
-      "watchers": 3592,
+      "stars": 3618,
+      "forks": 376,
+      "watchers": 3618,
       "language": "JavaScript",
       "topics": [
         "agent-skills",
@@ -657,8 +657,8 @@
         "url": "https://github.com/alchaincyf"
       },
       "createdAt": "2026-10-18T12:19:27Z",
-      "updatedAt": "2026-12-11T00:35:36Z",
-      "firstSeenAt": "2026-12-11T01:06:24.885Z",
+      "updatedAt": "2026-12-12T00:45:49Z",
+      "firstSeenAt": "2026-12-12T01:10:54.124Z",
       "isNew": true,
       "existing": false
     },
@@ -670,9 +670,9 @@
       "description": "Turn one topic into a finished Vox-style paper-collage explainer/ad video — automated end to end on Atlas Cloud + ffmpeg. An agent skill.",
       "url": "https://github.com/Alisa0808/vox-director",
       "homepage": null,
-      "stars": 3527,
+      "stars": 3543,
       "forks": 451,
-      "watchers": 3527,
+      "watchers": 3543,
       "language": "Python",
       "topics": [
         "ai",
@@ -699,8 +699,8 @@
         "url": "https://github.com/Alisa0808"
       },
       "createdAt": "2026-07-10T15:32:05Z",
-      "updatedAt": "2026-12-10T23:47:51Z",
-      "firstSeenAt": "2026-12-11T01:06:24.885Z",
+      "updatedAt": "2026-12-11T19:51:51Z",
+      "firstSeenAt": "2026-12-12T01:10:54.124Z",
       "isNew": true,
       "existing": false
     },
@@ -712,9 +712,9 @@
       "description": "Herk Edit Kit by Nate Herk: edit videos, reels, and YouTube Shorts with Codex or Claude Code. 15 skills, transcript-driven cuts, storytelling, 406 motion-graphics cards, and HyperFrames templates.",
       "url": "https://github.com/nateherkai/herk-edit-kit",
       "homepage": null,
-      "stars": 3512,
-      "forks": 783,
-      "watchers": 3512,
+      "stars": 3534,
+      "forks": 785,
+      "watchers": 3534,
       "language": "HTML",
       "topics": [
         "claude-code",
@@ -732,8 +732,8 @@
         "url": "https://github.com/nateherkai"
       },
       "createdAt": "2026-04-18T17:30:25Z",
-      "updatedAt": "2026-12-11T00:39:49Z",
-      "firstSeenAt": "2026-12-11T01:06:24.885Z",
+      "updatedAt": "2026-12-11T23:34:29Z",
+      "firstSeenAt": "2026-12-12T01:10:54.124Z",
       "isNew": true,
       "existing": false
     },
@@ -745,9 +745,9 @@
       "description": "Art and animation, written as code. Illustrations, loops, interactive web art, launch-videos and scored films in dozens of styles, identical on every render.",
       "url": "https://github.com/alexgreensh/anidoodle",
       "homepage": "https://alexgreenshpun.com",
-      "stars": 3031,
-      "forks": 271,
-      "watchers": 3031,
+      "stars": 3063,
+      "forks": 276,
+      "watchers": 3063,
       "language": "TypeScript",
       "topics": [
         "agent-skills",
@@ -777,43 +777,8 @@
         "url": "https://github.com/alexgreensh"
       },
       "createdAt": "2026-09-22T11:20:47Z",
-      "updatedAt": "2026-12-11T00:55:46Z",
-      "firstSeenAt": "2026-12-11T01:06:24.885Z",
-      "isNew": true,
-      "existing": false
-    },
-    {
-      "id": "gh-topic-1403731980",
-      "repoId": 1403731980,
-      "fullName": "cth9191/animate",
-      "name": "animate",
-      "description": "Procedural animation in any style for Claude Code: short single-file canvas videos with story, look and storyboard check-ins. 7 built-in styles or one matched from your references, your own music (beat-mapped), real product screenshots, every format from one piece.",
-      "url": "https://github.com/cth9191/animate",
-      "homepage": null,
-      "stars": 2912,
-      "forks": 352,
-      "watchers": 2912,
-      "language": "JavaScript",
-      "topics": [
-        "animation",
-        "canvas",
-        "claude-code",
-        "claude-code-plugin",
-        "claude-code-skill",
-        "explainer-video",
-        "generative-art",
-        "motion-graphics",
-        "procedural-animation",
-        "storyboard"
-      ],
-      "owner": {
-        "login": "cth9191",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/129889057?v=4",
-        "url": "https://github.com/cth9191"
-      },
-      "createdAt": "2026-10-04T00:05:25Z",
-      "updatedAt": "2026-12-11T00:40:38Z",
-      "firstSeenAt": "2026-12-11T01:06:24.885Z",
+      "updatedAt": "2026-12-11T23:19:35Z",
+      "firstSeenAt": "2026-12-12T01:10:54.124Z",
       "isNew": true,
       "existing": false
     },
@@ -825,9 +790,9 @@
       "description": "56 open-source skills that teach your AI coding agent to make motion graphics, animation & video — kinetic typography, data-viz, explainers, TikTok/Reels, WebGL, Manim. 19 installable packs. By iart.ai, the AI motion agent.",
       "url": "https://github.com/iart-ai/motion-skills",
       "homepage": "https://www.iart.ai/skills",
-      "stars": 2904,
-      "forks": 339,
-      "watchers": 2904,
+      "stars": 2949,
+      "forks": 343,
+      "watchers": 2949,
       "language": "JavaScript",
       "topics": [
         "agent-skills",
@@ -857,8 +822,43 @@
         "url": "https://github.com/iart-ai"
       },
       "createdAt": "2026-06-22T12:40:08Z",
-      "updatedAt": "2026-12-11T00:46:34Z",
-      "firstSeenAt": "2026-12-11T01:06:24.885Z",
+      "updatedAt": "2026-12-12T01:04:42Z",
+      "firstSeenAt": "2026-12-12T01:10:54.124Z",
+      "isNew": true,
+      "existing": false
+    },
+    {
+      "id": "gh-topic-1403731980",
+      "repoId": 1403731980,
+      "fullName": "cth9191/animate",
+      "name": "animate",
+      "description": "Procedural animation in any style for Claude Code: short single-file canvas videos with story, look and storyboard check-ins. 7 built-in styles or one matched from your references, your own music (beat-mapped), real product screenshots, every format from one piece.",
+      "url": "https://github.com/cth9191/animate",
+      "homepage": null,
+      "stars": 2928,
+      "forks": 355,
+      "watchers": 2928,
+      "language": "JavaScript",
+      "topics": [
+        "animation",
+        "canvas",
+        "claude-code",
+        "claude-code-plugin",
+        "claude-code-skill",
+        "explainer-video",
+        "generative-art",
+        "motion-graphics",
+        "procedural-animation",
+        "storyboard"
+      ],
+      "owner": {
+        "login": "cth9191",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/129889057?v=4",
+        "url": "https://github.com/cth9191"
+      },
+      "createdAt": "2026-10-04T00:05:25Z",
+      "updatedAt": "2026-12-12T01:04:56Z",
+      "firstSeenAt": "2026-12-12T01:10:54.124Z",
       "isNew": true,
       "existing": false
     },
@@ -870,9 +870,9 @@
       "description": "Agent skill that turns Claude Code / Codex into a motion-design studio for voiceover-driven explainer videos — word-level voiceover sync, 109 motion recipe cards, an anti-slideshow camera system, Remotion rendering.",
       "url": "https://github.com/Vincentwei1021/video-talkcraft",
       "homepage": "https://vincentwei1021.github.io/video-talkcraft/",
-      "stars": 2773,
-      "forks": 277,
-      "watchers": 2773,
+      "stars": 2794,
+      "forks": 280,
+      "watchers": 2794,
       "language": "HTML",
       "topics": [
         "agent-skills",
@@ -894,8 +894,8 @@
         "url": "https://github.com/Vincentwei1021"
       },
       "createdAt": "2026-08-22T17:11:05Z",
-      "updatedAt": "2026-12-11T00:30:21Z",
-      "firstSeenAt": "2026-12-11T01:06:24.885Z",
+      "updatedAt": "2026-12-11T18:53:56Z",
+      "firstSeenAt": "2026-12-12T01:10:54.124Z",
       "isNew": true,
       "existing": false
     },
@@ -907,9 +907,9 @@
       "description": "3D, VFX and motion graphics engine for AI agents. Written in Rust on Vulkan and Metal to render fast on your GPU.",
       "url": "https://github.com/voyager-so/vork",
       "homepage": "https://vork.world/",
-      "stars": 2564,
-      "forks": 221,
-      "watchers": 2564,
+      "stars": 2594,
+      "forks": 226,
+      "watchers": 2594,
       "language": "Rust",
       "topics": [
         "3d",
@@ -939,8 +939,8 @@
         "url": "https://github.com/voyager-so"
       },
       "createdAt": "2026-11-05T22:37:07Z",
-      "updatedAt": "2026-12-11T00:17:11Z",
-      "firstSeenAt": "2026-12-11T01:06:24.885Z",
+      "updatedAt": "2026-12-12T00:17:07Z",
+      "firstSeenAt": "2026-12-12T01:10:54.124Z",
       "isNew": true,
       "existing": false
     },
@@ -952,9 +952,9 @@
       "description": "Eleven Claude Code skills that make animations for reels, no footage needed: low-poly, Minecraft-style voxel, 3D cartoon explainer, Kurzgesagt-style space, Dan Koe line art, stick figure, minimal line art, 3D map route, exploded view, line graph.",
       "url": "https://github.com/artemnovitckii/claude-animation-skills",
       "homepage": "https://novitckii.com/resources/animation-skills/",
-      "stars": 2430,
-      "forks": 367,
-      "watchers": 2430,
+      "stars": 2500,
+      "forks": 377,
+      "watchers": 2500,
       "language": "JavaScript",
       "topics": [
         "animation",
@@ -973,8 +973,41 @@
         "url": "https://github.com/artemnovitckii"
       },
       "createdAt": "2026-11-01T02:53:31Z",
-      "updatedAt": "2026-12-11T01:01:21Z",
-      "firstSeenAt": "2026-12-11T01:06:24.885Z",
+      "updatedAt": "2026-12-12T01:01:06Z",
+      "firstSeenAt": "2026-12-12T01:10:54.124Z",
+      "isNew": true,
+      "existing": false
+    },
+    {
+      "id": "gh-topic-1407754231",
+      "repoId": 1407754231,
+      "fullName": "Tejashmakwana/motionmaxxing",
+      "name": "motionmaxxing",
+      "description": "Looksmaxxing for motion graphics. An agent skill that turns AI slop videos into films that look made by a motion designer.",
+      "url": "https://github.com/Tejashmakwana/motionmaxxing",
+      "homepage": null,
+      "stars": 2124,
+      "forks": 216,
+      "watchers": 2124,
+      "language": "JavaScript",
+      "topics": [
+        "agent-skills",
+        "ai",
+        "claude-code",
+        "gsap",
+        "hyperframes",
+        "motion-graphics",
+        "motionmaxxing",
+        "video"
+      ],
+      "owner": {
+        "login": "Tejashmakwana",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/89969328?v=4",
+        "url": "https://github.com/Tejashmakwana"
+      },
+      "createdAt": "2026-10-06T18:18:49Z",
+      "updatedAt": "2026-12-12T00:59:25Z",
+      "firstSeenAt": "2026-12-12T01:10:54.124Z",
       "isNew": true,
       "existing": false
     },
@@ -986,9 +1019,9 @@
       "description": "Open-source AI video style cloning for 2D animation. Give it a reference video or YouTube link; Claude Code or Codex agents rebuild its pacing, shots and transitions as a new original animation.",
       "url": "https://github.com/edenfunf/reelmimic",
       "homepage": null,
-      "stars": 2098,
-      "forks": 130,
-      "watchers": 2098,
+      "stars": 2108,
+      "forks": 131,
+      "watchers": 2108,
       "language": "JavaScript",
       "topics": [
         "2d-animation",
@@ -1014,8 +1047,8 @@
         "url": "https://github.com/edenfunf"
       },
       "createdAt": "2026-09-28T19:14:59Z",
-      "updatedAt": "2026-12-10T23:49:07Z",
-      "firstSeenAt": "2026-12-11T01:06:24.885Z",
+      "updatedAt": "2026-12-11T19:13:44Z",
+      "firstSeenAt": "2026-12-12T01:10:54.124Z",
       "isNew": true,
       "existing": false
     },
@@ -1027,9 +1060,9 @@
       "description": "DeepSeek Harness 本地视频制作与设计插件：多轨剪辑、模板与设计体系、原生预览画布和真实文件导出",
       "url": "https://github.com/Ebony-Vinyl/EAC-design-world",
       "homepage": null,
-      "stars": 2090,
+      "stars": 2106,
       "forks": 53,
-      "watchers": 2090,
+      "watchers": 2106,
       "language": "JavaScript",
       "topics": [
         "ai-design",
@@ -1059,41 +1092,8 @@
         "url": "https://github.com/Ebony-Vinyl"
       },
       "createdAt": "2026-10-17T06:46:19Z",
-      "updatedAt": "2026-12-11T00:35:43Z",
-      "firstSeenAt": "2026-12-11T01:06:24.885Z",
-      "isNew": true,
-      "existing": false
-    },
-    {
-      "id": "gh-topic-1407754231",
-      "repoId": 1407754231,
-      "fullName": "Tejashmakwana/motionmaxxing",
-      "name": "motionmaxxing",
-      "description": "Looksmaxxing for motion graphics. An agent skill that turns AI slop videos into films that look made by a motion designer.",
-      "url": "https://github.com/Tejashmakwana/motionmaxxing",
-      "homepage": null,
-      "stars": 2090,
-      "forks": 212,
-      "watchers": 2090,
-      "language": "JavaScript",
-      "topics": [
-        "agent-skills",
-        "ai",
-        "claude-code",
-        "gsap",
-        "hyperframes",
-        "motion-graphics",
-        "motionmaxxing",
-        "video"
-      ],
-      "owner": {
-        "login": "Tejashmakwana",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/89969328?v=4",
-        "url": "https://github.com/Tejashmakwana"
-      },
-      "createdAt": "2026-10-06T18:18:49Z",
-      "updatedAt": "2026-12-10T23:53:25Z",
-      "firstSeenAt": "2026-12-11T01:06:24.885Z",
+      "updatedAt": "2026-12-11T22:56:44Z",
+      "firstSeenAt": "2026-12-12T01:10:54.124Z",
       "isNew": true,
       "existing": false
     },
@@ -1105,9 +1105,9 @@
       "description": "Astrofox is a motion graphics program that lets you turn audio into stunning visuals.",
       "url": "https://github.com/astrofox-io/astrofox",
       "homepage": "https://astrofox.io",
-      "stars": 2035,
+      "stars": 2034,
       "forks": 140,
-      "watchers": 2035,
+      "watchers": 2034,
       "language": "TypeScript",
       "topics": [
         "audio",
@@ -1126,8 +1126,8 @@
         "url": "https://github.com/astrofox-io"
       },
       "createdAt": "2018-07-13T04:55:18Z",
-      "updatedAt": "2026-12-10T05:11:29Z",
-      "firstSeenAt": "2026-12-11T01:06:24.885Z",
+      "updatedAt": "2026-12-11T18:41:43Z",
+      "firstSeenAt": "2026-12-12T01:10:54.124Z",
       "isNew": true,
       "existing": false
     },
@@ -1139,9 +1139,9 @@
       "description": "抖音爆款Vibe知识大赏知识短片skill，深度拆解爆款视频，复刻画风，导演分镜表，自动配音效，一键出片",
       "url": "https://github.com/HeyChengC/vibe-knowledge-film",
       "homepage": null,
-      "stars": 1917,
-      "forks": 162,
-      "watchers": 1917,
+      "stars": 1939,
+      "forks": 164,
+      "watchers": 1939,
       "language": "JavaScript",
       "topics": [
         "agent-skills",
@@ -1165,8 +1165,8 @@
         "url": "https://github.com/HeyChengC"
       },
       "createdAt": "2026-10-06T15:53:56Z",
-      "updatedAt": "2026-12-11T00:51:02Z",
-      "firstSeenAt": "2026-12-11T01:06:24.885Z",
+      "updatedAt": "2026-12-11T21:12:33Z",
+      "firstSeenAt": "2026-12-12T01:10:54.124Z",
       "isNew": true,
       "existing": false
     },
@@ -1178,9 +1178,9 @@
       "description": "Agent skill for narrated cinematic films built entirely from code.",
       "url": "https://github.com/Moh4696/cinematic-skill",
       "homepage": "https://x.com/exploraX_",
-      "stars": 1747,
-      "forks": 283,
-      "watchers": 1747,
+      "stars": 1792,
+      "forks": 290,
+      "watchers": 1792,
       "language": "Python",
       "topics": [
         "agent-skills",
@@ -1198,8 +1198,8 @@
         "url": "https://github.com/Moh4696"
       },
       "createdAt": "2026-11-09T07:58:11Z",
-      "updatedAt": "2026-12-11T00:03:24Z",
-      "firstSeenAt": "2026-12-11T01:06:24.885Z",
+      "updatedAt": "2026-12-12T00:57:56Z",
+      "firstSeenAt": "2026-12-12T01:10:54.124Z",
       "isNew": true,
       "existing": false
     },
@@ -1211,9 +1211,9 @@
       "description": "Open-source Claude agent skill that teaches Claude Code, Claude Desktop & Claude AI to create and edit professional motion graphics videos with Remotion. AI video editing, B-roll, captions, sound design — from one prompt.",
       "url": "https://github.com/haidrrrry/claude-remotion-skill",
       "homepage": "https://instagram.com/haidercodes",
-      "stars": 1743,
-      "forks": 230,
-      "watchers": 1743,
+      "stars": 1761,
+      "forks": 232,
+      "watchers": 1761,
       "language": "TypeScript",
       "topics": [
         "ai-agents",
@@ -1241,8 +1241,8 @@
         "url": "https://github.com/haidrrrry"
       },
       "createdAt": "2026-06-13T10:04:30Z",
-      "updatedAt": "2026-12-11T00:35:42Z",
-      "firstSeenAt": "2026-12-11T01:06:24.885Z",
+      "updatedAt": "2026-12-11T23:27:26Z",
+      "firstSeenAt": "2026-12-12T01:10:54.124Z",
       "isNew": true,
       "existing": false
     },
@@ -1254,9 +1254,9 @@
       "description": "华尔街式财经/科技解读短片 skill：设计思路、风格语言，以及找片、截图、配音、渲染和混音工具。",
       "url": "https://github.com/HeyChengC/wallstreet-explainer",
       "homepage": null,
-      "stars": 1536,
-      "forks": 249,
-      "watchers": 1536,
+      "stars": 1542,
+      "forks": 248,
+      "watchers": 1542,
       "language": "JavaScript",
       "topics": [
         "agent-skills",
@@ -1280,8 +1280,8 @@
         "url": "https://github.com/HeyChengC"
       },
       "createdAt": "2026-10-18T09:33:56Z",
-      "updatedAt": "2026-12-10T14:43:38Z",
-      "firstSeenAt": "2026-12-11T01:06:24.885Z",
+      "updatedAt": "2026-12-11T14:32:52Z",
+      "firstSeenAt": "2026-12-12T01:10:54.124Z",
       "isNew": true,
       "existing": false
     },
@@ -1293,9 +1293,9 @@
       "description": "Play a finished motion-graphics ad in sync with the rough drafts it grew from, and export the breakdown as MP4.",
       "url": "https://github.com/blixvip/NullMotion",
       "homepage": "https://www.nullmotion.com/",
-      "stars": 1452,
-      "forks": 147,
-      "watchers": 1452,
+      "stars": 1453,
+      "forks": 148,
+      "watchers": 1453,
       "language": "HTML",
       "topics": [
         "after-effects-alternative",
@@ -1325,8 +1325,8 @@
         "url": "https://github.com/blixvip"
       },
       "createdAt": "2026-09-18T18:09:18Z",
-      "updatedAt": "2026-12-10T11:17:52Z",
-      "firstSeenAt": "2026-12-11T01:06:24.885Z",
+      "updatedAt": "2026-12-11T03:25:06Z",
+      "firstSeenAt": "2026-12-12T01:10:54.124Z",
       "isNew": true,
       "existing": false
     },
@@ -1338,9 +1338,9 @@
       "description": "Claude Opus 5.5 用代码生成视频：全网案例与可直接复制的提示词 | Copy-ready prompts & 54 cases of Opus 5.5 code-rendered videos",
       "url": "https://github.com/joeseesun/opus-video-prompts",
       "homepage": null,
-      "stars": 1385,
+      "stars": 1393,
       "forks": 137,
-      "watchers": 1385,
+      "watchers": 1393,
       "language": null,
       "topics": [
         "claude",
@@ -1357,8 +1357,8 @@
         "url": "https://github.com/joeseesun"
       },
       "createdAt": "2026-09-27T00:16:07Z",
-      "updatedAt": "2026-12-10T23:24:58Z",
-      "firstSeenAt": "2026-12-11T01:06:24.885Z",
+      "updatedAt": "2026-12-11T23:37:35Z",
+      "firstSeenAt": "2026-12-12T01:10:54.124Z",
       "isNew": true,
       "existing": false
     },
@@ -1370,9 +1370,9 @@
       "description": "Open-source AI video editor for Claude Code. Raw talking-head take in, finished reel out. 19 styles.",
       "url": "https://github.com/kurbaitaev/ghost-editor",
       "homepage": "https://ghost-editor.dev",
-      "stars": 1269,
-      "forks": 222,
-      "watchers": 1269,
+      "stars": 1294,
+      "forks": 232,
+      "watchers": 1294,
       "language": "Python",
       "topics": [
         "agent-skills",
@@ -1402,8 +1402,8 @@
         "url": "https://github.com/kurbaitaev"
       },
       "createdAt": "2026-09-24T02:02:11Z",
-      "updatedAt": "2026-12-10T22:11:30Z",
-      "firstSeenAt": "2026-12-11T01:06:24.885Z",
+      "updatedAt": "2026-12-12T01:07:08Z",
+      "firstSeenAt": "2026-12-12T01:10:54.124Z",
       "isNew": true,
       "existing": false
     },
@@ -1415,9 +1415,9 @@
       "description": "Motion graphics & video compositing software where humans and AI agents edit the same timeline.",
       "url": "https://github.com/b-editor/beutl",
       "homepage": "https://beutl.beditor.net",
-      "stars": 1255,
+      "stars": 1256,
       "forks": 65,
-      "watchers": 1255,
+      "watchers": 1256,
       "language": "C#",
       "topics": [
         "ai-agent",
@@ -1445,8 +1445,8 @@
         "url": "https://github.com/b-editor"
       },
       "createdAt": "2020-10-27T03:58:00Z",
-      "updatedAt": "2026-12-10T16:41:50Z",
-      "firstSeenAt": "2026-12-11T01:06:24.885Z",
+      "updatedAt": "2026-12-11T18:41:46Z",
+      "firstSeenAt": "2026-12-12T01:10:54.124Z",
       "isNew": true,
       "existing": false
     },
@@ -1458,9 +1458,9 @@
       "description": "✨ The agentic motion layer — an open-source, chat-native motion engine. Describe the feeling; your AI ships the animation.",
       "url": "https://github.com/nexu-io/motion-anything",
       "homepage": null,
-      "stars": 1174,
+      "stars": 1177,
       "forks": 140,
-      "watchers": 1174,
+      "watchers": 1177,
       "language": "JavaScript",
       "topics": [
         "ai-agent",
@@ -1478,8 +1478,8 @@
         "url": "https://github.com/nexu-io"
       },
       "createdAt": "2026-07-06T14:56:20Z",
-      "updatedAt": "2026-12-10T17:20:06Z",
-      "firstSeenAt": "2026-12-11T01:06:24.885Z",
+      "updatedAt": "2026-12-11T18:45:10Z",
+      "firstSeenAt": "2026-12-12T01:10:54.124Z",
       "isNew": true,
       "existing": false
     },
@@ -1491,9 +1491,9 @@
       "description": "AI video editor for agents. ChatCut plugin and MCP server for Codex, ChatGPT, Claude Code, Cursor, Grok, Gemini CLI, WorkBuddy, Doubao Work and Qwen Work: edit your own footage by chatting, add captions and subtitles, remove silences and filler words, create motion graphics, and export an editable timeline.",
       "url": "https://github.com/ChatCut-Inc/agent-plugin",
       "homepage": "https://chatcut.io",
-      "stars": 1163,
-      "forks": 96,
-      "watchers": 1163,
+      "stars": 1169,
+      "forks": 97,
+      "watchers": 1169,
       "language": "JavaScript",
       "topics": [
         "agent-skills",
@@ -1523,8 +1523,8 @@
         "url": "https://github.com/ChatCut-Inc"
       },
       "createdAt": "2026-06-25T09:45:29Z",
-      "updatedAt": "2026-12-10T15:28:30Z",
-      "firstSeenAt": "2026-12-11T01:06:24.885Z",
+      "updatedAt": "2026-12-11T21:25:55Z",
+      "firstSeenAt": "2026-12-12T01:10:54.124Z",
       "isNew": true,
       "existing": false
     },
@@ -1536,9 +1536,9 @@
       "description": "MCP Server for Adobe After Effects. Enables remote control (compositions, text, shapes, solids, properties) via the Model Context Protocol using ExtendScript.",
       "url": "https://github.com/Dakkshin/after-effects-mcp",
       "homepage": null,
-      "stars": 1002,
-      "forks": 173,
-      "watchers": 1002,
+      "stars": 1007,
+      "forks": 174,
+      "watchers": 1007,
       "language": "JavaScript",
       "topics": [
         "after-effects",
@@ -1559,8 +1559,43 @@
         "url": "https://github.com/Dakkshin"
       },
       "createdAt": "2025-04-12T17:48:12Z",
-      "updatedAt": "2026-12-10T21:52:43Z",
-      "firstSeenAt": "2026-12-11T01:06:24.885Z",
+      "updatedAt": "2026-12-11T23:28:03Z",
+      "firstSeenAt": "2026-12-12T01:10:54.124Z",
+      "isNew": true,
+      "existing": false
+    },
+    {
+      "id": "gh-topic-1389294768",
+      "repoId": 1389294768,
+      "fullName": "charlie947/motion-graphics-skills",
+      "name": "motion-graphics-skills",
+      "description": "13 Claude Code skills for launch-grade motion graphics. Every frame is code. No After Effects, no video generator.",
+      "url": "https://github.com/charlie947/motion-graphics-skills",
+      "homepage": "https://charliehills.substack.com",
+      "stars": 989,
+      "forks": 127,
+      "watchers": 989,
+      "language": "Shell",
+      "topics": [
+        "agent-skills",
+        "ai-marketing",
+        "animation",
+        "claude",
+        "claude-code",
+        "claude-skills",
+        "codex",
+        "hyperframes",
+        "motion-graphics",
+        "video"
+      ],
+      "owner": {
+        "login": "charlie947",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/255382850?v=4",
+        "url": "https://github.com/charlie947"
+      },
+      "createdAt": "2026-09-26T13:57:34Z",
+      "updatedAt": "2026-12-12T01:10:23Z",
+      "firstSeenAt": "2026-12-12T01:10:54.124Z",
       "isNew": true,
       "existing": false
     },
@@ -1573,7 +1608,7 @@
       "url": "https://github.com/LottieFiles/dotlottie-web",
       "homepage": "https://lottiefiles.com/dotlottie",
       "stars": 978,
-      "forks": 64,
+      "forks": 65,
       "watchers": 978,
       "language": "TypeScript",
       "topics": [
@@ -1605,42 +1640,7 @@
       },
       "createdAt": "2023-10-20T06:42:23Z",
       "updatedAt": "2026-12-08T20:05:49Z",
-      "firstSeenAt": "2026-12-11T01:06:24.885Z",
-      "isNew": true,
-      "existing": false
-    },
-    {
-      "id": "gh-topic-1389294768",
-      "repoId": 1389294768,
-      "fullName": "charlie947/motion-graphics-skills",
-      "name": "motion-graphics-skills",
-      "description": "13 Claude Code skills for launch-grade motion graphics. Every frame is code. No After Effects, no video generator.",
-      "url": "https://github.com/charlie947/motion-graphics-skills",
-      "homepage": "https://charliehills.substack.com",
-      "stars": 976,
-      "forks": 128,
-      "watchers": 976,
-      "language": "Shell",
-      "topics": [
-        "agent-skills",
-        "ai-marketing",
-        "animation",
-        "claude",
-        "claude-code",
-        "claude-skills",
-        "codex",
-        "hyperframes",
-        "motion-graphics",
-        "video"
-      ],
-      "owner": {
-        "login": "charlie947",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/255382850?v=4",
-        "url": "https://github.com/charlie947"
-      },
-      "createdAt": "2026-09-26T13:57:34Z",
-      "updatedAt": "2026-12-10T19:56:28Z",
-      "firstSeenAt": "2026-12-11T01:06:24.885Z",
+      "firstSeenAt": "2026-12-12T01:10:54.124Z",
       "isNew": true,
       "existing": false
     },
@@ -1652,9 +1652,9 @@
       "description": "VHS, CRT, NTSC and glitch effects for video and images, with fine control over every stage. Mac and Windows.",
       "url": "https://github.com/finnmckenty/NTSCRT",
       "homepage": "https://finnmckenty.com",
-      "stars": 889,
+      "stars": 891,
       "forks": 48,
-      "watchers": 889,
+      "watchers": 891,
       "language": "Swift",
       "topics": [
         "analog-video",
@@ -1684,8 +1684,8 @@
         "url": "https://github.com/finnmckenty"
       },
       "createdAt": "2026-07-18T21:52:24Z",
-      "updatedAt": "2026-12-10T19:05:52Z",
-      "firstSeenAt": "2026-12-11T01:06:24.885Z",
+      "updatedAt": "2026-12-11T05:50:32Z",
+      "firstSeenAt": "2026-12-12T01:10:54.124Z",
       "isNew": true,
       "existing": false
     },
@@ -1697,9 +1697,9 @@
       "description": "Agent skill + renderer: turn one JSON config (or an Excalidraw file) into an animated architecture diagram — terminal-style live panel or pastel infographic — as mp4 or a looping web page. 动态架构图 / agent 架构动图，适配 X 与小红书。",
       "url": "https://github.com/ythx-101/live-panel-skill",
       "homepage": null,
-      "stars": 886,
-      "forks": 112,
-      "watchers": 886,
+      "stars": 885,
+      "forks": 111,
+      "watchers": 885,
       "language": "JavaScript",
       "topics": [
         "agent-skill",
@@ -1729,8 +1729,8 @@
         "url": "https://github.com/ythx-101"
       },
       "createdAt": "2026-10-03T16:53:36Z",
-      "updatedAt": "2026-12-10T11:43:34Z",
-      "firstSeenAt": "2026-12-11T01:06:24.885Z",
+      "updatedAt": "2026-12-11T16:20:25Z",
+      "firstSeenAt": "2026-12-12T01:10:54.124Z",
       "isNew": true,
       "existing": false
     },
@@ -1742,9 +1742,9 @@
       "description": "Turn any topic, doc, codebase, or URL into a crisp 1-minute explainer video in Motion, Illustrated, or 3D style",
       "url": "https://github.com/petergyang/video-explainer",
       "homepage": null,
-      "stars": 838,
+      "stars": 841,
       "forks": 98,
-      "watchers": 838,
+      "watchers": 841,
       "language": "Python",
       "topics": [
         "agent-skills",
@@ -1761,8 +1761,8 @@
         "url": "https://github.com/petergyang"
       },
       "createdAt": "2026-11-15T21:58:32Z",
-      "updatedAt": "2026-12-10T21:22:56Z",
-      "firstSeenAt": "2026-12-11T01:06:24.885Z",
+      "updatedAt": "2026-12-11T14:34:53Z",
+      "firstSeenAt": "2026-12-12T01:10:54.124Z",
       "isNew": true,
       "existing": false
     },
@@ -1774,9 +1774,9 @@
       "description": "Open-source design agent: on-brand stills, decks, diagrams, charts and motion graphics from a chat thread, built on Deep Agents.",
       "url": "https://github.com/langchain-ai/design-agent",
       "homepage": null,
-      "stars": 813,
-      "forks": 123,
-      "watchers": 813,
+      "stars": 815,
+      "forks": 122,
+      "watchers": 815,
       "language": "JavaScript",
       "topics": [
         "agent",
@@ -1798,8 +1798,44 @@
         "url": "https://github.com/langchain-ai"
       },
       "createdAt": "2026-10-18T04:44:58Z",
-      "updatedAt": "2026-12-10T23:24:01Z",
-      "firstSeenAt": "2026-12-11T01:06:24.885Z",
+      "updatedAt": "2026-12-11T15:02:07Z",
+      "firstSeenAt": "2026-12-12T01:10:54.124Z",
+      "isNew": true,
+      "existing": false
+    },
+    {
+      "id": "gh-topic-1476346416",
+      "repoId": 1476346416,
+      "fullName": "JamesDimachkie/make-the-film",
+      "name": "make-the-film",
+      "description": "Agent skill for coding agents making short films and motion pieces with synced picture and sound from an open brief",
+      "url": "https://github.com/JamesDimachkie/make-the-film",
+      "homepage": null,
+      "stars": 789,
+      "forks": 77,
+      "watchers": 789,
+      "language": null,
+      "topics": [
+        "agent-skills",
+        "claude-code",
+        "codex",
+        "creative-coding",
+        "cursor",
+        "ffmpeg",
+        "motion-graphics",
+        "opengl",
+        "shaders",
+        "video",
+        "video-generation"
+      ],
+      "owner": {
+        "login": "JamesDimachkie",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/319213054?v=4",
+        "url": "https://github.com/JamesDimachkie"
+      },
+      "createdAt": "2026-11-29T06:56:33Z",
+      "updatedAt": "2026-12-11T21:56:31Z",
+      "firstSeenAt": "2026-12-12T01:10:54.124Z",
       "isNew": true,
       "existing": false
     },
@@ -1827,43 +1863,7 @@
       },
       "createdAt": "2017-11-08T11:05:58Z",
       "updatedAt": "2026-11-27T12:09:35Z",
-      "firstSeenAt": "2026-12-11T01:06:24.885Z",
-      "isNew": true,
-      "existing": false
-    },
-    {
-      "id": "gh-topic-1476346416",
-      "repoId": 1476346416,
-      "fullName": "JamesDimachkie/make-the-film",
-      "name": "make-the-film",
-      "description": "Agent skill for coding agents making short films and motion pieces with synced picture and sound from an open brief",
-      "url": "https://github.com/JamesDimachkie/make-the-film",
-      "homepage": null,
-      "stars": 775,
-      "forks": 76,
-      "watchers": 775,
-      "language": null,
-      "topics": [
-        "agent-skills",
-        "claude-code",
-        "codex",
-        "creative-coding",
-        "cursor",
-        "ffmpeg",
-        "motion-graphics",
-        "opengl",
-        "shaders",
-        "video",
-        "video-generation"
-      ],
-      "owner": {
-        "login": "JamesDimachkie",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/319213054?v=4",
-        "url": "https://github.com/JamesDimachkie"
-      },
-      "createdAt": "2026-11-29T06:56:33Z",
-      "updatedAt": "2026-12-10T21:26:10Z",
-      "firstSeenAt": "2026-12-11T01:06:24.885Z",
+      "firstSeenAt": "2026-12-12T01:10:54.124Z",
       "isNew": true,
       "existing": false
     },
@@ -1875,9 +1875,9 @@
       "description": "Video as code: canvas scenes rendered with WebCodecs in headless Chrome, a review viewer, and agent skills that build the video from your references.",
       "url": "https://github.com/staryone/motlab",
       "homepage": "https://motlab.dev",
-      "stars": 716,
-      "forks": 76,
-      "watchers": 716,
+      "stars": 719,
+      "forks": 77,
+      "watchers": 719,
       "language": "JavaScript",
       "topics": [
         "agent-skills",
@@ -1894,8 +1894,8 @@
         "url": "https://github.com/staryone"
       },
       "createdAt": "2026-11-16T13:45:47Z",
-      "updatedAt": "2026-12-10T18:11:04Z",
-      "firstSeenAt": "2026-12-11T01:06:24.885Z",
+      "updatedAt": "2026-12-11T08:39:11Z",
+      "firstSeenAt": "2026-12-12T01:10:54.124Z",
       "isNew": true,
       "existing": false
     },
@@ -1907,9 +1907,9 @@
       "description": "给口播视频加动效层的编辑工作台:AI 读你的字幕稿自动编排,做出来的每个元素你都能自己改,导出透明动效层直接进剪映——原片一帧不压。",
       "url": "https://github.com/jeszhou/overlay-studio",
       "homepage": null,
-      "stars": 715,
+      "stars": 719,
       "forks": 124,
-      "watchers": 715,
+      "watchers": 719,
       "language": "TypeScript",
       "topics": [
         "chinese",
@@ -1924,8 +1924,8 @@
         "url": "https://github.com/jeszhou"
       },
       "createdAt": "2026-09-01T10:13:12Z",
-      "updatedAt": "2026-12-10T10:30:43Z",
-      "firstSeenAt": "2026-12-11T01:06:24.885Z",
+      "updatedAt": "2026-12-11T17:09:48Z",
+      "firstSeenAt": "2026-12-12T01:10:54.124Z",
       "isNew": true,
       "existing": false
     }

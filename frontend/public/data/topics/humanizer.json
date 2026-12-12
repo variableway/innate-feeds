@@ -1,6 +1,6 @@
 {
   "topic": "humanizer",
-  "fetchedAt": "2026-12-11T01:05:00.688Z",
+  "fetchedAt": "2026-12-12T01:09:35.693Z",
   "count": 50,
   "newCount": 48,
   "existingCount": 2,
@@ -13,9 +13,9 @@
       "description": "Agent skill that removes signs of AI-generated writing from text",
       "url": "https://github.com/blader/humanizer",
       "homepage": "https://skills.sh/blader/humanizer",
-      "stars": 79231,
-      "forks": 6269,
-      "watchers": 79231,
+      "stars": 79601,
+      "forks": 6303,
+      "watchers": 79601,
       "language": "Python",
       "topics": [
         "agent-skills",
@@ -38,8 +38,8 @@
         "url": "https://github.com/blader"
       },
       "createdAt": "2026-01-18T05:30:15Z",
-      "updatedAt": "2026-12-11T01:03:49Z",
-      "firstSeenAt": "2026-12-11T01:05:00.688Z",
+      "updatedAt": "2026-12-12T01:08:36Z",
+      "firstSeenAt": "2026-12-12T01:09:35.693Z",
       "isNew": true,
       "existing": true
     },
@@ -51,9 +51,9 @@
       "description": "FREE FOREVER, NO LIMITS 100% Programmatic, Zero-AI Plagiarism Remover & Similarity Evader. Bypass Turnitin, iThenticate, GPTZero, CopyLeaks, Quillbot & ZeroGPT for LaTeX, DOCX, & Multi-Language Source Code.",
       "url": "https://github.com/AhmadHassan-BTed/Turnitout-Humanizer",
       "homepage": "https://ahmadhassan-bted.github.io/Turnitout-Humanizer/",
-      "stars": 13040,
-      "forks": 377,
-      "watchers": 13040,
+      "stars": 13059,
+      "forks": 376,
+      "watchers": 13059,
       "language": "HTML",
       "topics": [
         "academic-writing",
@@ -83,8 +83,8 @@
         "url": "https://github.com/AhmadHassan-BTed"
       },
       "createdAt": "2026-07-10T14:26:49Z",
-      "updatedAt": "2026-12-11T00:55:03Z",
-      "firstSeenAt": "2026-12-11T01:05:00.688Z",
+      "updatedAt": "2026-12-12T00:00:04Z",
+      "firstSeenAt": "2026-12-12T01:09:35.693Z",
       "isNew": true,
       "existing": false
     },
@@ -96,9 +96,9 @@
       "description": "AI가 쓴 한글을 사람 글처럼 윤문하는 에이전트 스킬 (Claude Code · Codex CLI · Gemini CLI · GitHub Copilot CLI) — Korean AI-text humanizer: detects and rewrites translationese, mechanical parallelism, awkward AI vocabulary and 80+ other AI tells",
       "url": "https://github.com/epoko77-ai/im-not-ai",
       "homepage": "https://imnotai.kr",
-      "stars": 7004,
-      "forks": 788,
-      "watchers": 7004,
+      "stars": 7030,
+      "forks": 790,
+      "watchers": 7030,
       "language": "Python",
       "topics": [
         "agent-skills",
@@ -123,8 +123,8 @@
         "url": "https://github.com/epoko77-ai"
       },
       "createdAt": "2026-04-24T12:48:40Z",
-      "updatedAt": "2026-12-11T00:57:03Z",
-      "firstSeenAt": "2026-12-11T01:05:00.688Z",
+      "updatedAt": "2026-12-11T14:43:34Z",
+      "firstSeenAt": "2026-12-12T01:09:35.693Z",
       "isNew": true,
       "existing": false
     },
@@ -136,9 +136,9 @@
       "description": "De-AI writing skill for any Agent Skills-compatible agent (77+ via the Skills CLI), with native plugins for Claude Code, Codex, Grok Build, and Antigravity. Narrative-architecture repair for fiction, venue-matched rules for professional prose. Based on StoryScope (arXiv:2604.03136).",
       "url": "https://github.com/Nanako0129/sepia",
       "homepage": null,
-      "stars": 4078,
-      "forks": 253,
-      "watchers": 4078,
+      "stars": 4083,
+      "forks": 252,
+      "watchers": 4083,
       "language": "Python",
       "topics": [
         "agent-skills",
@@ -160,8 +160,47 @@
         "url": "https://github.com/Nanako0129"
       },
       "createdAt": "2026-08-28T05:56:49Z",
-      "updatedAt": "2026-12-11T00:14:15Z",
-      "firstSeenAt": "2026-12-11T01:05:00.688Z",
+      "updatedAt": "2026-12-11T22:35:50Z",
+      "firstSeenAt": "2026-12-12T01:09:35.693Z",
+      "isNew": true,
+      "existing": false
+    },
+    {
+      "id": "gh-topic-1451662178",
+      "repoId": 1451662178,
+      "fullName": "Dodaios/ste80-humanizer",
+      "name": "ste80-humanizer",
+      "description": "STE80 Humanizer: agent skill that removes AI tells and rewrites text 80% of the way to ASD-STE100 (Simplified Technical English), the method Andrej Karpathy shared.",
+      "url": "https://github.com/Dodaios/ste80-humanizer",
+      "homepage": "https://skills.sh/Dodaios/ste80-humanizer",
+      "stars": 1373,
+      "forks": 95,
+      "watchers": 1373,
+      "language": "Python",
+      "topics": [
+        "agent-skills",
+        "ai-writing",
+        "asd-ste100",
+        "claude-code",
+        "claude-skills",
+        "codex",
+        "cursor",
+        "humanize-ai-text",
+        "humanizer",
+        "karpathy",
+        "llm",
+        "plain-language",
+        "simplified-technical-english",
+        "writing"
+      ],
+      "owner": {
+        "login": "Dodaios",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/285448159?v=4",
+        "url": "https://github.com/Dodaios"
+      },
+      "createdAt": "2026-11-09T17:18:59Z",
+      "updatedAt": "2026-12-11T19:45:28Z",
+      "firstSeenAt": "2026-12-12T01:09:35.693Z",
       "isNew": true,
       "existing": false
     },
@@ -173,9 +212,9 @@
       "description": "Rewrites AI drafts so they read like a person wrote them — runs locally, keeps the facts",
       "url": "https://github.com/sgaofen/humanizer-local-model",
       "homepage": "https://huggingface.co/jialinyyzz/humanizer",
-      "stars": 1356,
-      "forks": 211,
-      "watchers": 1356,
+      "stars": 1357,
+      "forks": 212,
+      "watchers": 1357,
       "language": "Python",
       "topics": [
         "gguf",
@@ -191,8 +230,8 @@
         "url": "https://github.com/sgaofen"
       },
       "createdAt": "2026-09-11T05:00:10Z",
-      "updatedAt": "2026-12-10T23:42:41Z",
-      "firstSeenAt": "2026-12-11T01:05:00.688Z",
+      "updatedAt": "2026-12-11T22:33:22Z",
+      "firstSeenAt": "2026-12-12T01:09:35.693Z",
       "isNew": true,
       "existing": false
     },
@@ -204,9 +243,9 @@
       "description": "「說人話」：繁體中文的去 AI 味改寫 skill。抓 38 種 AI 寫作痕跡，順手校正中國用語與半形標點，給 Claude Code / Codex / Cursor 用。",
       "url": "https://github.com/Raymondhou0917/speak-human-tw",
       "homepage": null,
-      "stars": 1260,
+      "stars": 1264,
       "forks": 125,
-      "watchers": 1260,
+      "watchers": 1264,
       "language": "Python",
       "topics": [
         "agent-skills",
@@ -226,8 +265,8 @@
         "url": "https://github.com/Raymondhou0917"
       },
       "createdAt": "2026-07-08T09:23:53Z",
-      "updatedAt": "2026-12-10T21:01:20Z",
-      "firstSeenAt": "2026-12-11T01:05:00.688Z",
+      "updatedAt": "2026-12-11T09:35:15Z",
+      "firstSeenAt": "2026-12-12T01:09:35.693Z",
       "isNew": true,
       "existing": false
     },
@@ -239,9 +278,9 @@
       "description": "去 AI 味：去除简体中文 AI 写作痕迹 / Chinese humanizer skill",
       "url": "https://github.com/LifelongLazyLearner/qu-ai-wei",
       "homepage": null,
-      "stars": 1061,
+      "stars": 1075,
       "forks": 66,
-      "watchers": 1061,
+      "watchers": 1075,
       "language": "Python",
       "topics": [
         "agent-skills",
@@ -265,8 +304,8 @@
         "url": "https://github.com/LifelongLazyLearner"
       },
       "createdAt": "2026-04-21T08:55:49Z",
-      "updatedAt": "2026-12-10T16:06:27Z",
-      "firstSeenAt": "2026-12-11T01:05:00.688Z",
+      "updatedAt": "2026-12-11T08:49:31Z",
+      "firstSeenAt": "2026-12-12T01:09:35.693Z",
       "isNew": true,
       "existing": false
     },
@@ -298,7 +337,7 @@
       },
       "createdAt": "2026-05-14T05:37:41Z",
       "updatedAt": "2026-12-08T15:06:20Z",
-      "firstSeenAt": "2026-12-11T01:05:00.688Z",
+      "firstSeenAt": "2026-12-12T01:09:35.693Z",
       "isNew": true,
       "existing": true
     },
@@ -335,7 +374,7 @@
       },
       "createdAt": "2014-11-12T00:23:55Z",
       "updatedAt": "2026-12-03T13:47:02Z",
-      "firstSeenAt": "2026-12-11T01:05:00.688Z",
+      "firstSeenAt": "2026-12-12T01:09:35.693Z",
       "isNew": true,
       "existing": false
     },
@@ -347,9 +386,9 @@
       "description": "太上老君·AI炼丹炉：抖音/小红书短视频创作 Skill。不知道拍啥、不会写稿，丢给你的 AI：找对标拆爆款、选题、系列策划、口播稿、标题、复盘、去AI味。Claude Code / Codex 等 npx 一行安装，豆包等聊天智能体用 Bot 版。",
       "url": "https://github.com/liuhaisi2026212-maker/taishang-laojun",
       "homepage": "https://liuhaisi2026212-maker.github.io/taishang-laojun/mindmap/preview.html",
-      "stars": 786,
+      "stars": 790,
       "forks": 109,
-      "watchers": 786,
+      "watchers": 790,
       "language": "Markdown",
       "topics": [
         "agent-skills",
@@ -373,8 +412,8 @@
         "url": "https://github.com/liuhaisi2026212-maker"
       },
       "createdAt": "2026-10-22T07:42:15Z",
-      "updatedAt": "2026-12-11T00:28:12Z",
-      "firstSeenAt": "2026-12-11T01:05:00.688Z",
+      "updatedAt": "2026-12-11T22:10:07Z",
+      "firstSeenAt": "2026-12-12T01:09:35.693Z",
       "isNew": true,
       "existing": false
     },
@@ -386,9 +425,9 @@
       "description": "Best static AI text humanizer. Two research-grounded LLM-agnostic skills that make AI writing sound human and relatable. Nine levers, 50+ peer-reviewed sources, 2024-2026 detection literature.",
       "url": "https://github.com/harshaneel/humanize",
       "homepage": null,
-      "stars": 672,
-      "forks": 75,
-      "watchers": 672,
+      "stars": 670,
+      "forks": 74,
+      "watchers": 670,
       "language": "HTML",
       "topics": [
         "ai-content-detection",
@@ -412,8 +451,8 @@
         "url": "https://github.com/harshaneel"
       },
       "createdAt": "2026-05-26T02:58:44Z",
-      "updatedAt": "2026-12-10T20:25:50Z",
-      "firstSeenAt": "2026-12-11T01:05:00.688Z",
+      "updatedAt": "2026-12-11T16:20:19Z",
+      "firstSeenAt": "2026-12-12T01:09:35.693Z",
       "isNew": true,
       "existing": false
     },
@@ -425,9 +464,9 @@
       "description": "humanizer-ru: редактура русского текста для AI-агентов. Убирает канцелярит и шаблонные обороты, сверяет смысл и факты. 67 признаков, 21 жёсткий запрет, сканер, CLI, MCP и расширение Chrome. | Russian text editing for AI agents: removes bureaucratese and template phrasing, checks facts.",
       "url": "https://github.com/ilyautov/humanizer-ru",
       "homepage": "https://humanizer-ru.aifrontier.tech/",
-      "stars": 661,
+      "stars": 663,
       "forks": 40,
-      "watchers": 661,
+      "watchers": 663,
       "language": "Python",
       "topics": [
         "agent-skills",
@@ -457,8 +496,8 @@
         "url": "https://github.com/ilyautov"
       },
       "createdAt": "2026-04-03T08:33:05Z",
-      "updatedAt": "2026-12-10T21:28:09Z",
-      "firstSeenAt": "2026-12-11T01:05:00.688Z",
+      "updatedAt": "2026-12-11T15:07:26Z",
+      "firstSeenAt": "2026-12-12T01:09:35.693Z",
       "isNew": true,
       "existing": false
     },
@@ -503,7 +542,7 @@
       },
       "createdAt": "2026-08-13T08:09:10Z",
       "updatedAt": "2026-12-10T18:33:47Z",
-      "firstSeenAt": "2026-12-11T01:05:00.688Z",
+      "firstSeenAt": "2026-12-12T01:09:35.693Z",
       "isNew": true,
       "existing": false
     },
@@ -548,7 +587,7 @@
       },
       "createdAt": "2026-02-24T06:59:15Z",
       "updatedAt": "2026-12-10T13:27:10Z",
-      "firstSeenAt": "2026-12-11T01:05:00.688Z",
+      "firstSeenAt": "2026-12-12T01:09:35.693Z",
       "isNew": true,
       "existing": false
     },
@@ -560,9 +599,9 @@
       "description": "Two-pass pipeline for removing AI writing tells from outward-facing text: a surface pass plus a structural pass grounded in the StoryScope study. Packaged as Claude Code Skills.      Free community: skool.com/jens-ai-community-1306",
       "url": "https://github.com/JensHeitmann/humanizer-stack",
       "homepage": "https://www.skool.com/jens-ai-community-1306",
-      "stars": 393,
+      "stars": 394,
       "forks": 28,
-      "watchers": 393,
+      "watchers": 394,
       "language": "Python",
       "topics": [
         "ai-detection",
@@ -579,8 +618,8 @@
         "url": "https://github.com/JensHeitmann"
       },
       "createdAt": "2026-07-23T15:47:07Z",
-      "updatedAt": "2026-12-10T14:12:17Z",
-      "firstSeenAt": "2026-12-11T01:05:00.688Z",
+      "updatedAt": "2026-12-11T14:10:45Z",
+      "firstSeenAt": "2026-12-12T01:09:35.693Z",
       "isNew": true,
       "existing": false
     },
@@ -592,9 +631,9 @@
       "description": "Membuat tulisan AI lebih luwes dan enak dibaca, bukan untuk mengelabui deteksi AI",
       "url": "https://github.com/adhiprib/humanizer-indonesia",
       "homepage": null,
-      "stars": 389,
+      "stars": 390,
       "forks": 43,
-      "watchers": 389,
+      "watchers": 390,
       "language": "Python",
       "topics": [
         "academic-writing",
@@ -611,8 +650,8 @@
         "url": "https://github.com/adhiprib"
       },
       "createdAt": "2026-10-24T05:21:12Z",
-      "updatedAt": "2026-12-10T07:08:51Z",
-      "firstSeenAt": "2026-12-11T01:05:00.688Z",
+      "updatedAt": "2026-12-11T07:31:38Z",
+      "firstSeenAt": "2026-12-12T01:09:35.693Z",
       "isNew": true,
       "existing": false
     },
@@ -650,8 +689,8 @@
         "url": "https://github.com/yucezerey"
       },
       "createdAt": "2026-11-05T20:08:28Z",
-      "updatedAt": "2026-12-10T12:23:43Z",
-      "firstSeenAt": "2026-12-11T01:05:00.688Z",
+      "updatedAt": "2026-12-11T12:19:54Z",
+      "firstSeenAt": "2026-12-12T01:09:35.693Z",
       "isNew": true,
       "existing": false
     },
@@ -663,9 +702,9 @@
       "description": "See why a draft sounds like AI and rewrite it in one of five voices: 55 named patterns, a 0 to 100 score, a fact check.",
       "url": "https://github.com/Aboudjem/humanizer-skill",
       "homepage": "https://adam-boudjemaa.com/tools/humanizer-skill",
-      "stars": 345,
+      "stars": 346,
       "forks": 47,
-      "watchers": 345,
+      "watchers": 346,
       "language": "JavaScript",
       "topics": [
         "agent-skills",
@@ -690,8 +729,8 @@
         "url": "https://github.com/Aboudjem"
       },
       "createdAt": "2026-03-06T01:48:03Z",
-      "updatedAt": "2026-12-10T14:03:57Z",
-      "firstSeenAt": "2026-12-11T01:05:00.688Z",
+      "updatedAt": "2026-12-11T05:45:08Z",
+      "firstSeenAt": "2026-12-12T01:09:35.693Z",
       "isNew": true,
       "existing": false
     },
@@ -703,9 +742,9 @@
       "description": "🇰🇷 Korean language skills for AI agents",
       "url": "https://github.com/DaleSeo/korean-skills",
       "homepage": "https://skills.sh/daleseo/korean-skills",
-      "stars": 317,
+      "stars": 318,
       "forks": 30,
-      "watchers": 317,
+      "watchers": 318,
       "language": null,
       "topics": [
         "agent-skills",
@@ -718,8 +757,8 @@
         "url": "https://github.com/DaleSeo"
       },
       "createdAt": "2026-01-27T04:06:54Z",
-      "updatedAt": "2026-12-10T01:53:38Z",
-      "firstSeenAt": "2026-12-11T01:05:00.688Z",
+      "updatedAt": "2026-12-11T01:15:43Z",
+      "firstSeenAt": "2026-12-12T01:09:35.693Z",
       "isNew": true,
       "existing": false
     },
@@ -756,7 +795,7 @@
       },
       "createdAt": "2026-09-17T14:41:21Z",
       "updatedAt": "2026-12-11T00:10:15Z",
-      "firstSeenAt": "2026-12-11T01:05:00.688Z",
+      "firstSeenAt": "2026-12-12T01:09:35.693Z",
       "isNew": true,
       "existing": false
     },
@@ -768,9 +807,9 @@
       "description": "去除中文文本中 AI 写作痕迹的 Agent Skill（基于 blader/humanizer 与 op7418/humanizer-zh）",
       "url": "https://github.com/Hyacehila/humanizer-zh-next",
       "homepage": null,
-      "stars": 272,
+      "stars": 273,
       "forks": 11,
-      "watchers": 272,
+      "watchers": 273,
       "language": "Python",
       "topics": [
         "agent-skill",
@@ -786,8 +825,8 @@
         "url": "https://github.com/Hyacehila"
       },
       "createdAt": "2026-07-13T13:00:24Z",
-      "updatedAt": "2026-12-10T13:26:23Z",
-      "firstSeenAt": "2026-12-11T01:05:00.688Z",
+      "updatedAt": "2026-12-11T02:41:55Z",
+      "firstSeenAt": "2026-12-12T01:09:35.693Z",
       "isNew": true,
       "existing": false
     },
@@ -799,9 +838,9 @@
       "description": "Skill для AI-агентов (Claude Code, Codex, OpenClaw, Hermes): убирает 37 признаков AI-генерации из русского текста и проверяет, писала ли его нейросеть - канцелярит, штампы ChatGPT, артефакты копипаста | Russian AI-text humanizer & detector skill for coding agents",
       "url": "https://github.com/smixs/humanizer-ru",
       "homepage": null,
-      "stars": 242,
+      "stars": 241,
       "forks": 40,
-      "watchers": 242,
+      "watchers": 241,
       "language": "Python",
       "topics": [
         "agent-skills",
@@ -831,8 +870,8 @@
         "url": "https://github.com/smixs"
       },
       "createdAt": "2026-01-27T11:05:51Z",
-      "updatedAt": "2026-12-10T04:40:51Z",
-      "firstSeenAt": "2026-12-11T01:05:00.688Z",
+      "updatedAt": "2026-12-11T21:09:39Z",
+      "firstSeenAt": "2026-12-12T01:09:35.693Z",
       "isNew": true,
       "existing": false
     },
@@ -876,8 +915,8 @@
         "url": "https://github.com/marmbiz"
       },
       "createdAt": "2026-01-21T07:23:03Z",
-      "updatedAt": "2026-12-10T10:08:29Z",
-      "firstSeenAt": "2026-12-11T01:05:00.688Z",
+      "updatedAt": "2026-12-11T09:22:19Z",
+      "firstSeenAt": "2026-12-12T01:09:35.693Z",
       "isNew": true,
       "existing": false
     },
@@ -889,9 +928,9 @@
       "description": "Make AI output sound human. Strips AI-isms (sycophancy, stock vocab, hedging stacks, em-dash pileups), preserves code/URLs/headings. Plugin for Claude Code, Cursor, Windsurf, Codex, Cline, Copilot, Gemini.",
       "url": "https://github.com/MohamedAbdallah-14/unslop",
       "homepage": "https://mohamedabdallah-14.github.io/unslop/",
-      "stars": 208,
+      "stars": 209,
       "forks": 10,
-      "watchers": 208,
+      "watchers": 209,
       "language": "Python",
       "topics": [
         "ai-detection",
@@ -921,8 +960,8 @@
         "url": "https://github.com/MohamedAbdallah-14"
       },
       "createdAt": "2026-04-19T21:31:00Z",
-      "updatedAt": "2026-12-10T14:11:16Z",
-      "firstSeenAt": "2026-12-11T01:05:00.688Z",
+      "updatedAt": "2026-12-11T14:17:53Z",
+      "firstSeenAt": "2026-12-12T01:09:35.693Z",
       "isNew": true,
       "existing": false
     },
@@ -964,7 +1003,7 @@
       },
       "createdAt": "2026-01-21T15:02:29Z",
       "updatedAt": "2026-12-10T21:17:05Z",
-      "firstSeenAt": "2026-12-11T01:05:00.688Z",
+      "firstSeenAt": "2026-12-12T01:09:35.693Z",
       "isNew": true,
       "existing": false
     },
@@ -993,7 +1032,7 @@
       },
       "createdAt": "2026-01-27T17:24:53Z",
       "updatedAt": "2026-12-02T06:27:35Z",
-      "firstSeenAt": "2026-12-11T01:05:00.688Z",
+      "firstSeenAt": "2026-12-12T01:09:35.693Z",
       "isNew": true,
       "existing": false
     },
@@ -1005,9 +1044,9 @@
       "description": "AI 写小说 · 网文 Skill 精选：扫榜拆书、长篇连载、去 AI 味、短剧剧本、翻译出海、发布、下载书源 | Curated agent skills for novels & web fiction",
       "url": "https://github.com/UnderleveledBuilder/awesome-novel-skills",
       "homepage": null,
-      "stars": 156,
-      "forks": 19,
-      "watchers": 156,
+      "stars": 160,
+      "forks": 20,
+      "watchers": 160,
       "language": "Python",
       "topics": [
         "agent-skills",
@@ -1034,8 +1073,8 @@
         "url": "https://github.com/UnderleveledBuilder"
       },
       "createdAt": "2026-10-15T06:54:59Z",
-      "updatedAt": "2026-12-10T12:11:12Z",
-      "firstSeenAt": "2026-12-11T01:05:00.688Z",
+      "updatedAt": "2026-12-11T16:32:42Z",
+      "firstSeenAt": "2026-12-12T01:09:35.693Z",
       "isNew": true,
       "existing": false
     },
@@ -1068,7 +1107,7 @@
       },
       "createdAt": "2026-10-09T08:02:57Z",
       "updatedAt": "2026-12-10T05:42:17Z",
-      "firstSeenAt": "2026-12-11T01:05:00.688Z",
+      "firstSeenAt": "2026-12-12T01:09:35.693Z",
       "isNew": true,
       "existing": false
     },
@@ -1100,7 +1139,7 @@
       },
       "createdAt": "2024-02-15T14:39:13Z",
       "updatedAt": "2026-12-09T18:44:36Z",
-      "firstSeenAt": "2026-12-11T01:05:00.688Z",
+      "firstSeenAt": "2026-12-12T01:09:35.693Z",
       "isNew": true,
       "existing": false
     },
@@ -1143,7 +1182,7 @@
       },
       "createdAt": "2026-04-09T13:34:00Z",
       "updatedAt": "2026-12-08T23:27:03Z",
-      "firstSeenAt": "2026-12-11T01:05:00.688Z",
+      "firstSeenAt": "2026-12-12T01:09:35.693Z",
       "isNew": true,
       "existing": false
     },
@@ -1155,9 +1194,9 @@
       "description": "Transform AI-generated text into natural human-like content. 100% offline · 25 languages · Zero dependencies · PHANTOM™ · ASH™ · Python/PHP/TypeScript",
       "url": "https://github.com/ksanyok/TextHumanize",
       "homepage": "https://texthumanize.link/",
-      "stars": 117,
+      "stars": 120,
       "forks": 19,
-      "watchers": 117,
+      "watchers": 120,
       "language": "Python",
       "topics": [
         "ai-text",
@@ -1187,8 +1226,8 @@
         "url": "https://github.com/ksanyok"
       },
       "createdAt": "2026-02-16T20:59:05Z",
-      "updatedAt": "2026-12-10T23:05:14Z",
-      "firstSeenAt": "2026-12-11T01:05:00.688Z",
+      "updatedAt": "2026-12-11T19:36:43Z",
+      "firstSeenAt": "2026-12-12T01:09:35.693Z",
       "isNew": true,
       "existing": false
     },
@@ -1222,7 +1261,7 @@
       },
       "createdAt": "2026-08-08T11:33:42Z",
       "updatedAt": "2026-12-08T07:45:01Z",
-      "firstSeenAt": "2026-12-11T01:05:00.688Z",
+      "firstSeenAt": "2026-12-12T01:09:35.693Z",
       "isNew": true,
       "existing": false
     },
@@ -1265,7 +1304,7 @@
       },
       "createdAt": "2026-10-09T09:18:38Z",
       "updatedAt": "2026-12-09T18:40:12Z",
-      "firstSeenAt": "2026-12-11T01:05:00.688Z",
+      "firstSeenAt": "2026-12-12T01:09:35.693Z",
       "isNew": true,
       "existing": false
     },
@@ -1296,7 +1335,52 @@
       },
       "createdAt": "2026-07-14T15:04:26Z",
       "updatedAt": "2026-12-09T14:48:19Z",
-      "firstSeenAt": "2026-12-11T01:05:00.688Z",
+      "firstSeenAt": "2026-12-12T01:09:35.693Z",
+      "isNew": true,
+      "existing": false
+    },
+    {
+      "id": "gh-topic-1449531878",
+      "repoId": 1449531878,
+      "fullName": "anhnx000/viet-nhu-nguoi",
+      "name": "viet-nhu-nguoi",
+      "description": "Vietnamese humanizer skill for Claude Code, Codex and Cursor. Rewrites AI-sounding Vietnamese so it reads like a person wrote it, keeping names, numbers, dates and negations. Ships the Vietnamese Humanizer Benchmark (76 cases, run on Claude and GPT), no AI-detector tricks. MIT, copies keep the credit link. Viết tiếng Việt bớt giọng AI.",
+      "url": "https://github.com/anhnx000/viet-nhu-nguoi",
+      "homepage": "https://github.com/anhnx000/viet-nhu-nguoi#readme",
+      "stars": 94,
+      "forks": 20,
+      "watchers": 94,
+      "language": "Python",
+      "topics": [
+        "agent-skills",
+        "ai-humanizer",
+        "ai-writing",
+        "anti-slop",
+        "chatgpt",
+        "chong-giong-van-ai",
+        "claude",
+        "claude-code",
+        "claude-skills",
+        "copywriting",
+        "human-voice",
+        "humanize-ai-text",
+        "humanizer",
+        "llm",
+        "tieng-viet",
+        "viet-nhu-nguoi",
+        "vietnamese",
+        "vietnamese-humanizer",
+        "vietnamese-nlp",
+        "writing-assistant"
+      ],
+      "owner": {
+        "login": "anhnx000",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/54397779?v=4",
+        "url": "https://github.com/anhnx000"
+      },
+      "createdAt": "2026-11-07T16:25:21Z",
+      "updatedAt": "2026-12-11T14:40:45Z",
+      "firstSeenAt": "2026-12-12T01:09:35.693Z",
       "isNew": true,
       "existing": false
     },
@@ -1327,52 +1411,7 @@
       },
       "createdAt": "2026-08-09T09:42:04Z",
       "updatedAt": "2026-12-10T12:47:33Z",
-      "firstSeenAt": "2026-12-11T01:05:00.688Z",
-      "isNew": true,
-      "existing": false
-    },
-    {
-      "id": "gh-topic-1449531878",
-      "repoId": 1449531878,
-      "fullName": "anhnx000/viet-nhu-nguoi",
-      "name": "viet-nhu-nguoi",
-      "description": "Vietnamese humanizer skill for Claude Code, Codex and Cursor. Rewrites AI-sounding Vietnamese so it reads like a person wrote it, keeping names, numbers, dates and negations. Ships the Vietnamese Humanizer Benchmark (76 cases, run on Claude and GPT), no AI-detector tricks. MIT, copies keep the credit link. Viết tiếng Việt bớt giọng AI.",
-      "url": "https://github.com/anhnx000/viet-nhu-nguoi",
-      "homepage": "https://github.com/anhnx000/viet-nhu-nguoi#readme",
-      "stars": 91,
-      "forks": 20,
-      "watchers": 91,
-      "language": "Python",
-      "topics": [
-        "agent-skills",
-        "ai-humanizer",
-        "ai-writing",
-        "anti-slop",
-        "chatgpt",
-        "chong-giong-van-ai",
-        "claude",
-        "claude-code",
-        "claude-skills",
-        "copywriting",
-        "human-voice",
-        "humanize-ai-text",
-        "humanizer",
-        "llm",
-        "tieng-viet",
-        "viet-nhu-nguoi",
-        "vietnamese",
-        "vietnamese-humanizer",
-        "vietnamese-nlp",
-        "writing-assistant"
-      ],
-      "owner": {
-        "login": "anhnx000",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/54397779?v=4",
-        "url": "https://github.com/anhnx000"
-      },
-      "createdAt": "2026-11-07T16:25:21Z",
-      "updatedAt": "2026-12-10T14:02:08Z",
-      "firstSeenAt": "2026-12-11T01:05:00.688Z",
+      "firstSeenAt": "2026-12-12T01:09:35.693Z",
       "isNew": true,
       "existing": false
     },
@@ -1403,7 +1442,7 @@
       },
       "createdAt": "2026-07-19T16:53:52Z",
       "updatedAt": "2026-12-10T23:25:47Z",
-      "firstSeenAt": "2026-12-11T01:05:00.688Z",
+      "firstSeenAt": "2026-12-12T01:09:35.693Z",
       "isNew": true,
       "existing": false
     },
@@ -1434,7 +1473,7 @@
       },
       "createdAt": "2024-11-15T00:14:58Z",
       "updatedAt": "2026-12-07T10:50:56Z",
-      "firstSeenAt": "2026-12-11T01:05:00.688Z",
+      "firstSeenAt": "2026-12-12T01:09:35.693Z",
       "isNew": true,
       "existing": false
     },
@@ -1446,9 +1485,9 @@
       "description": "AI humanizer skill for Claude Code, Codex and Cursor. Humanize AI text: remove AI slop and the signs of AI writing, then measure the rewrite against human writing.",
       "url": "https://github.com/illien-dev/quiron",
       "homepage": "https://quiron.illien.dev",
-      "stars": 80,
-      "forks": 5,
-      "watchers": 80,
+      "stars": 81,
+      "forks": 6,
+      "watchers": 81,
       "language": "Python",
       "topics": [
         "agent-skills",
@@ -1478,8 +1517,39 @@
         "url": "https://github.com/illien-dev"
       },
       "createdAt": "2026-09-23T00:01:36Z",
-      "updatedAt": "2026-12-10T11:50:55Z",
-      "firstSeenAt": "2026-12-11T01:05:00.688Z",
+      "updatedAt": "2026-12-11T07:39:33Z",
+      "firstSeenAt": "2026-12-12T01:09:35.693Z",
+      "isNew": true,
+      "existing": false
+    },
+    {
+      "id": "gh-topic-1383379143",
+      "repoId": 1383379143,
+      "fullName": "baibanbao/qu-ai-wei",
+      "name": "qu-ai-wei",
+      "description": "去 AI 味：中文写作的 AI 痕迹清理 skill。合并三家规则（含语料实测），并裁决它们互相矛盾的七处。A Claude skill for stripping AI tells from Chinese drafts.",
+      "url": "https://github.com/baibanbao/qu-ai-wei",
+      "homepage": null,
+      "stars": 76,
+      "forks": 16,
+      "watchers": 76,
+      "language": null,
+      "topics": [
+        "ai-detection",
+        "chinese",
+        "claude-code",
+        "claude-skill",
+        "humanizer",
+        "writing"
+      ],
+      "owner": {
+        "login": "baibanbao",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/6613817?v=4",
+        "url": "https://github.com/baibanbao"
+      },
+      "createdAt": "2026-09-23T12:12:01Z",
+      "updatedAt": "2026-12-11T03:12:21Z",
+      "firstSeenAt": "2026-12-12T01:09:35.693Z",
       "isNew": true,
       "existing": false
     },
@@ -1511,38 +1581,7 @@
       },
       "createdAt": "2021-08-19T15:26:08Z",
       "updatedAt": "2026-06-08T11:12:00Z",
-      "firstSeenAt": "2026-12-11T01:05:00.688Z",
-      "isNew": true,
-      "existing": false
-    },
-    {
-      "id": "gh-topic-1383379143",
-      "repoId": 1383379143,
-      "fullName": "baibanbao/qu-ai-wei",
-      "name": "qu-ai-wei",
-      "description": "去 AI 味：中文写作的 AI 痕迹清理 skill。合并三家规则（含语料实测），并裁决它们互相矛盾的七处。A Claude skill for stripping AI tells from Chinese drafts.",
-      "url": "https://github.com/baibanbao/qu-ai-wei",
-      "homepage": null,
-      "stars": 75,
-      "forks": 16,
-      "watchers": 75,
-      "language": null,
-      "topics": [
-        "ai-detection",
-        "chinese",
-        "claude-code",
-        "claude-skill",
-        "humanizer",
-        "writing"
-      ],
-      "owner": {
-        "login": "baibanbao",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/6613817?v=4",
-        "url": "https://github.com/baibanbao"
-      },
-      "createdAt": "2026-09-23T12:12:01Z",
-      "updatedAt": "2026-11-30T20:27:34Z",
-      "firstSeenAt": "2026-12-11T01:05:00.688Z",
+      "firstSeenAt": "2026-12-12T01:09:35.693Z",
       "isNew": true,
       "existing": false
     },
@@ -1554,9 +1593,9 @@
       "description": "Скилл для ИИ-агентов и CLI на Python/uv: находит и убирает ИИ-стиль в русских текстах (канцелярит, кальки, штампы), проверяет сохранность правки и оценивает текст по фрагментам в духе «Антиплагиата» с калибровкой по вашим отчётам. Русская адаптация avoid-ai-writing.",
       "url": "https://github.com/ormeilu/avoid-ai-writing-russian",
       "homepage": "https://github.com/ormeilu/avoid-ai-writing-russian#readme",
-      "stars": 71,
+      "stars": 72,
       "forks": 6,
-      "watchers": 71,
+      "watchers": 72,
       "language": "Python",
       "topics": [
         "academic-writing",
@@ -1585,8 +1624,8 @@
         "url": "https://github.com/ormeilu"
       },
       "createdAt": "2026-09-23T13:35:46Z",
-      "updatedAt": "2026-12-10T20:09:37Z",
-      "firstSeenAt": "2026-12-11T01:05:00.688Z",
+      "updatedAt": "2026-12-11T21:13:06Z",
+      "firstSeenAt": "2026-12-12T01:09:35.693Z",
       "isNew": true,
       "existing": false
     },
@@ -1616,7 +1655,7 @@
       },
       "createdAt": "2014-06-19T01:29:38Z",
       "updatedAt": "2026-05-01T00:42:45Z",
-      "firstSeenAt": "2026-12-11T01:05:00.688Z",
+      "firstSeenAt": "2026-12-12T01:09:35.693Z",
       "isNew": true,
       "existing": false
     },
@@ -1660,7 +1699,7 @@
       },
       "createdAt": "2026-10-04T11:27:40Z",
       "updatedAt": "2026-12-08T10:39:40Z",
-      "firstSeenAt": "2026-12-11T01:05:00.688Z",
+      "firstSeenAt": "2026-12-12T01:09:35.693Z",
       "isNew": true,
       "existing": false
     },
@@ -1696,8 +1735,8 @@
         "url": "https://github.com/forjd"
       },
       "createdAt": "2026-05-27T09:28:26Z",
-      "updatedAt": "2026-12-10T07:25:35Z",
-      "firstSeenAt": "2026-12-11T01:05:00.688Z",
+      "updatedAt": "2026-12-11T08:59:45Z",
+      "firstSeenAt": "2026-12-12T01:09:35.693Z",
       "isNew": true,
       "existing": false
     },
@@ -1734,7 +1773,49 @@
       },
       "createdAt": "2026-07-12T20:35:53Z",
       "updatedAt": "2026-12-10T13:44:32Z",
-      "firstSeenAt": "2026-12-11T01:05:00.688Z",
+      "firstSeenAt": "2026-12-12T01:09:35.693Z",
+      "isNew": true,
+      "existing": false
+    },
+    {
+      "id": "gh-topic-1481755933",
+      "repoId": 1481755933,
+      "fullName": "9rain666/9rain",
+      "name": "9rain",
+      "description": "离线 .docx 论文清洗与自然化 · lite 纯规则 / full 本地模型 · Word 修订稿 · 中英文",
+      "url": "https://github.com/9rain666/9rain",
+      "homepage": "https://github.com/9rain666/9rain/releases",
+      "stars": 61,
+      "forks": 0,
+      "watchers": 61,
+      "language": "Python",
+      "topics": [
+        "academic-writing",
+        "ai-humanizer",
+        "ai-text",
+        "aigc",
+        "chinese-nlp",
+        "de-aigc",
+        "docx",
+        "humanizer",
+        "local-llm",
+        "offline",
+        "python",
+        "text-processing",
+        "text-rewriting",
+        "thesis",
+        "track-changes",
+        "word",
+        "writing-tools"
+      ],
+      "owner": {
+        "login": "9rain666",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/195664637?v=4",
+        "url": "https://github.com/9rain666"
+      },
+      "createdAt": "2026-12-03T06:46:42Z",
+      "updatedAt": "2026-12-11T10:48:13Z",
+      "firstSeenAt": "2026-12-12T01:09:35.693Z",
       "isNew": true,
       "existing": false
     },
@@ -1769,7 +1850,7 @@
       },
       "createdAt": "2026-01-30T16:15:48Z",
       "updatedAt": "2026-12-09T18:55:24Z",
-      "firstSeenAt": "2026-12-11T01:05:00.688Z",
+      "firstSeenAt": "2026-12-12T01:09:35.693Z",
       "isNew": true,
       "existing": false
     },
@@ -1806,92 +1887,7 @@
       },
       "createdAt": "2026-08-13T01:38:46Z",
       "updatedAt": "2026-12-10T01:58:33Z",
-      "firstSeenAt": "2026-12-11T01:05:00.688Z",
-      "isNew": true,
-      "existing": false
-    },
-    {
-      "id": "gh-topic-1481755933",
-      "repoId": 1481755933,
-      "fullName": "9rain666/9rain",
-      "name": "9rain",
-      "description": "离线 .docx 论文清洗与自然化 · lite 纯规则 / full 本地模型 · Word 修订稿 · 中英文",
-      "url": "https://github.com/9rain666/9rain",
-      "homepage": "https://github.com/9rain666/9rain/releases",
-      "stars": 60,
-      "forks": 0,
-      "watchers": 60,
-      "language": "Python",
-      "topics": [
-        "academic-writing",
-        "ai-humanizer",
-        "ai-text",
-        "aigc",
-        "chinese-nlp",
-        "de-aigc",
-        "docx",
-        "humanizer",
-        "local-llm",
-        "offline",
-        "python",
-        "text-processing",
-        "text-rewriting",
-        "thesis",
-        "track-changes",
-        "word",
-        "writing-tools"
-      ],
-      "owner": {
-        "login": "9rain666",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/195664637?v=4",
-        "url": "https://github.com/9rain666"
-      },
-      "createdAt": "2026-12-03T06:46:42Z",
-      "updatedAt": "2026-12-10T13:07:00Z",
-      "firstSeenAt": "2026-12-11T01:05:00.688Z",
-      "isNew": true,
-      "existing": false
-    },
-    {
-      "id": "gh-topic-1370863691",
-      "repoId": 1370863691,
-      "fullName": "gencharitaci/humanize-skills",
-      "name": "humanize-skills",
-      "description": "Humanize Skills: Transforming AI Text into Natural Writing | Prompt-only writing skill for 30+ AI agents: strip AI tells across 20 languages × 10 modes × 7 tones. Install: npx skills add gencharitaci/humanize-skills",
-      "url": "https://github.com/gencharitaci/humanize-skills",
-      "homepage": "https://github.com/gencharitaci/humanize-skills",
-      "stars": 57,
-      "forks": 10,
-      "watchers": 57,
-      "language": "PowerShell",
-      "topics": [
-        "humanize",
-        "humanize-ai",
-        "humanize-ai-content",
-        "humanize-ai-text",
-        "humanize-ai-writing",
-        "humanize-duration",
-        "humanize-text",
-        "humanized",
-        "humanized-values",
-        "humanizer",
-        "humanizer-ai",
-        "humanizer-de",
-        "humanizer-fr",
-        "humanizer-it",
-        "humanizer-pl",
-        "humanizer-prompt",
-        "humanizer-ru",
-        "humanizer-zh"
-      ],
-      "owner": {
-        "login": "gencharitaci",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/3070808?v=4",
-        "url": "https://github.com/gencharitaci"
-      },
-      "createdAt": "2026-09-15T04:02:37Z",
-      "updatedAt": "2026-12-09T17:49:16Z",
-      "firstSeenAt": "2026-12-11T01:05:00.688Z",
+      "firstSeenAt": "2026-12-12T01:09:35.693Z",
       "isNew": true,
       "existing": false
     }
