@@ -1,6 +1,6 @@
 {
   "topic": "anti-slop",
-  "fetchedAt": "2026-12-12T01:09:24.748Z",
+  "fetchedAt": "2026-12-12T23:41:52.684Z",
   "count": 50,
   "newCount": 48,
   "existingCount": 2,
@@ -13,9 +13,9 @@
       "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
       "url": "https://github.com/Leonxlnx/taste-skill",
       "homepage": "https://tasteskill.dev",
-      "stars": 128364,
-      "forks": 8719,
-      "watchers": 128364,
+      "stars": 128696,
+      "forks": 8727,
+      "watchers": 128696,
       "language": "JavaScript",
       "topics": [
         "agent-skills",
@@ -36,8 +36,8 @@
         "url": "https://github.com/Leonxlnx"
       },
       "createdAt": "2026-02-19T21:44:05Z",
-      "updatedAt": "2026-12-12T01:06:27Z",
-      "firstSeenAt": "2026-12-12T01:09:24.748Z",
+      "updatedAt": "2026-12-12T23:40:12Z",
+      "firstSeenAt": "2026-12-12T23:41:52.684Z",
       "isNew": true,
       "existing": true
     },
@@ -49,9 +49,9 @@
       "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
       "url": "https://github.com/pbakaus/impeccable",
       "homepage": "https://impeccable.style",
-      "stars": 125454,
-      "forks": 7647,
-      "watchers": 125454,
+      "stars": 125795,
+      "forks": 7663,
+      "watchers": 125795,
       "language": "Rust",
       "topics": [
         "agent-skills",
@@ -66,8 +66,8 @@
         "url": "https://github.com/pbakaus"
       },
       "createdAt": "2025-11-16T01:52:04Z",
-      "updatedAt": "2026-12-12T01:04:19Z",
-      "firstSeenAt": "2026-12-12T01:09:24.748Z",
+      "updatedAt": "2026-12-12T23:40:17Z",
+      "firstSeenAt": "2026-12-12T23:41:52.684Z",
       "isNew": true,
       "existing": true
     },
@@ -79,9 +79,9 @@
       "description": "Rules for an AI coding agent to filter out generic AI-generated UI designs, text, and code.",
       "url": "https://github.com/miqdadbadjuber/anti-slop",
       "homepage": "https://antislop.ai.id",
-      "stars": 11254,
+      "stars": 11296,
       "forks": 749,
-      "watchers": 11254,
+      "watchers": 11296,
       "language": "Python",
       "topics": [
         "accessibility",
@@ -101,8 +101,8 @@
         "url": "https://github.com/miqdadbadjuber"
       },
       "createdAt": "2026-08-07T10:29:56Z",
-      "updatedAt": "2026-12-12T00:27:59Z",
-      "firstSeenAt": "2026-12-12T01:09:24.748Z",
+      "updatedAt": "2026-12-12T22:15:32Z",
+      "firstSeenAt": "2026-12-12T23:41:52.684Z",
       "isNew": true,
       "existing": false
     },
@@ -114,9 +114,9 @@
       "description": "The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted.",
       "url": "https://github.com/mdiri-ai/SoduWork",
       "homepage": "https://www.soduwork.ai",
-      "stars": 10492,
+      "stars": 10510,
       "forks": 1048,
-      "watchers": 10492,
+      "watchers": 10510,
       "language": "JavaScript",
       "topics": [
         "agent-harness",
@@ -146,8 +146,8 @@
         "url": "https://github.com/mdiri-ai"
       },
       "createdAt": "2026-10-29T02:43:14Z",
-      "updatedAt": "2026-12-11T22:16:23Z",
-      "firstSeenAt": "2026-12-12T01:09:24.748Z",
+      "updatedAt": "2026-12-12T22:01:02Z",
+      "firstSeenAt": "2026-12-12T23:41:52.684Z",
       "isNew": true,
       "existing": false
     },
@@ -159,9 +159,9 @@
       "description": "说人话｜中文优先的去 AI 味改写 skill：保事实、分场景、改完可直接发。Chinese-first rewrite skill for Codex / Claude Code / Cursor / ChatGPT — removes AI tone, preserves facts.",
       "url": "https://github.com/MrGeDiao/shuorenhua",
       "homepage": "https://github.com/MrGeDiao/shuorenhua#readme",
-      "stars": 3055,
-      "forks": 112,
-      "watchers": 3055,
+      "stars": 3067,
+      "forks": 113,
+      "watchers": 3067,
       "language": "Python",
       "topics": [
         "agent-skill",
@@ -187,8 +187,8 @@
         "url": "https://github.com/MrGeDiao"
       },
       "createdAt": "2026-03-22T17:22:11Z",
-      "updatedAt": "2026-12-11T18:26:47Z",
-      "firstSeenAt": "2026-12-12T01:09:24.748Z",
+      "updatedAt": "2026-12-12T17:22:01Z",
+      "firstSeenAt": "2026-12-12T23:41:52.684Z",
       "isNew": true,
       "existing": false
     },
@@ -200,9 +200,9 @@
       "description": "Make your agents talk human. ADHD-friendly output styles for Claude Code, Codex, and others. So you can pay attention, not tokens.",
       "url": "https://github.com/alexgreensh/attention-span",
       "homepage": "https://alexgreenshpun.com",
-      "stars": 1652,
-      "forks": 64,
-      "watchers": 1652,
+      "stars": 1656,
+      "forks": 65,
+      "watchers": 1656,
       "language": "Python",
       "topics": [
         "adhd-friendly",
@@ -223,8 +223,8 @@
         "url": "https://github.com/alexgreensh"
       },
       "createdAt": "2026-08-04T23:20:01Z",
-      "updatedAt": "2026-12-10T22:04:41Z",
-      "firstSeenAt": "2026-12-12T01:09:24.748Z",
+      "updatedAt": "2026-12-12T17:57:59Z",
+      "firstSeenAt": "2026-12-12T23:41:52.684Z",
       "isNew": true,
       "existing": false
     },
@@ -236,9 +236,9 @@
       "description": "The skillbook for recursive self-improvement (RSI). NVIDIA's latest proof, unpacked with timeless engineering. Distilled from the OpenAI harness engineering hackathon winner's zero-touch method.",
       "url": "https://github.com/LilMGenius/paperthin",
       "homepage": "https://paperthin.ai",
-      "stars": 1498,
+      "stars": 1499,
       "forks": 125,
-      "watchers": 1498,
+      "watchers": 1499,
       "language": "JavaScript",
       "topics": [
         "agent-skills",
@@ -268,8 +268,8 @@
         "url": "https://github.com/LilMGenius"
       },
       "createdAt": "2026-06-19T02:03:18Z",
-      "updatedAt": "2026-12-11T19:54:19Z",
-      "firstSeenAt": "2026-12-12T01:09:24.748Z",
+      "updatedAt": "2026-12-12T12:50:00Z",
+      "firstSeenAt": "2026-12-12T23:41:52.684Z",
       "isNew": true,
       "existing": false
     },
@@ -281,9 +281,9 @@
       "description": "Open-source prompts & turn reminders that get a straight answer from GPT-6.2 — for Codex CLI, Cursor, Claude Code, Grok Build, Kiki, and 7 more coding tools.",
       "url": "https://github.com/NB-Corp/gpt-with-taste",
       "homepage": "https://nb-corp.github.io/gpt-with-taste/",
-      "stars": 1172,
+      "stars": 1173,
       "forks": 60,
-      "watchers": 1172,
+      "watchers": 1173,
       "language": "JavaScript",
       "topics": [
         "agent-harness",
@@ -313,8 +313,8 @@
         "url": "https://github.com/NB-Corp"
       },
       "createdAt": "2026-10-12T16:40:29Z",
-      "updatedAt": "2026-12-11T17:54:40Z",
-      "firstSeenAt": "2026-12-12T01:09:24.748Z",
+      "updatedAt": "2026-12-12T17:47:00Z",
+      "firstSeenAt": "2026-12-12T23:41:52.684Z",
       "isNew": true,
       "existing": false
     },
@@ -326,9 +326,9 @@
       "description": "Open-source design-method engine for Claude Code, Codex & Cursor. One agent skill with 22 internal workflows for fixed design judgment, multiple grammars, semantic palettes, reference compilation, and evidence-verified UI. MIT.",
       "url": "https://github.com/bitjaru/styleseed",
       "homepage": "https://styleseed-demo.vercel.app",
-      "stars": 1093,
+      "stars": 1095,
       "forks": 104,
-      "watchers": 1093,
+      "watchers": 1095,
       "language": "JavaScript",
       "topics": [
         "agent-skills",
@@ -358,8 +358,8 @@
         "url": "https://github.com/bitjaru"
       },
       "createdAt": "2026-04-07T02:32:20Z",
-      "updatedAt": "2026-12-11T19:54:59Z",
-      "firstSeenAt": "2026-12-12T01:09:24.748Z",
+      "updatedAt": "2026-12-12T08:53:56Z",
+      "firstSeenAt": "2026-12-12T23:41:52.684Z",
       "isNew": true,
       "existing": false
     },
@@ -371,9 +371,9 @@
       "description": "The Claude Code skill that directs a website like a film. Commit-sheet, generated assets, build, and an executable anti-slop linter that gates every ship.",
       "url": "https://github.com/agiwhitelist/auteur",
       "homepage": "https://agiwhitelist.github.io/auteur/",
-      "stars": 941,
+      "stars": 942,
       "forks": 20,
-      "watchers": 941,
+      "watchers": 942,
       "language": "JavaScript",
       "topics": [
         "agent-skills",
@@ -394,8 +394,8 @@
         "url": "https://github.com/agiwhitelist"
       },
       "createdAt": "2026-07-11T17:23:46Z",
-      "updatedAt": "2026-12-10T04:24:21Z",
-      "firstSeenAt": "2026-12-12T01:09:24.748Z",
+      "updatedAt": "2026-12-12T03:27:08Z",
+      "firstSeenAt": "2026-12-12T23:41:52.684Z",
       "isNew": true,
       "existing": false
     },
@@ -407,9 +407,9 @@
       "description": "A GitHub action that detects and automatically closes low-quality and AI slop PRs.",
       "url": "https://github.com/peakoss/anti-slop",
       "homepage": null,
-      "stars": 897,
+      "stars": 898,
       "forks": 27,
-      "watchers": 897,
+      "watchers": 898,
       "language": "TypeScript",
       "topics": [
         "ai",
@@ -438,8 +438,8 @@
         "url": "https://github.com/peakoss"
       },
       "createdAt": "2026-02-09T00:52:40Z",
-      "updatedAt": "2026-12-11T18:00:11Z",
-      "firstSeenAt": "2026-12-12T01:09:24.748Z",
+      "updatedAt": "2026-12-12T03:29:04Z",
+      "firstSeenAt": "2026-12-12T23:41:52.684Z",
       "isNew": true,
       "existing": false
     },
@@ -451,9 +451,9 @@
       "description": "Art-directed web design engine & anti-slop filter for AI coding agents: 7 WCAG-checked archetypes, Tailwind v4 & shadcn exporters, 67-check evidence gate + auto-fixer, and a 6-tool MCP server.",
       "url": "https://github.com/mocasus/unprompted",
       "homepage": "https://mocasus.github.io/unprompted/",
-      "stars": 726,
+      "stars": 729,
       "forks": 34,
-      "watchers": 726,
+      "watchers": 729,
       "language": "JavaScript",
       "topics": [
         "accessibility",
@@ -482,8 +482,8 @@
         "url": "https://github.com/mocasus"
       },
       "createdAt": "2026-11-29T15:09:21Z",
-      "updatedAt": "2026-12-11T23:50:46Z",
-      "firstSeenAt": "2026-12-12T01:09:24.748Z",
+      "updatedAt": "2026-12-12T15:57:44Z",
+      "firstSeenAt": "2026-12-12T23:41:52.684Z",
       "isNew": true,
       "existing": false
     },
@@ -495,9 +495,9 @@
       "description": "AI writing skill that eliminates detectable AI patterns. Works with Claude Code, Codex, Cursor, Gemini CLI, and 8+ other agents.",
       "url": "https://github.com/jalaalrd/anti-ai-slop-writing",
       "homepage": null,
-      "stars": 653,
-      "forks": 70,
-      "watchers": 653,
+      "stars": 656,
+      "forks": 72,
+      "watchers": 656,
       "language": null,
       "topics": [
         "ai-writing",
@@ -513,8 +513,8 @@
         "url": "https://github.com/jalaalrd"
       },
       "createdAt": "2026-03-27T15:59:07Z",
-      "updatedAt": "2026-12-11T21:18:11Z",
-      "firstSeenAt": "2026-12-12T01:09:24.748Z",
+      "updatedAt": "2026-12-12T19:31:22Z",
+      "firstSeenAt": "2026-12-12T23:41:52.684Z",
       "isNew": true,
       "existing": false
     },
@@ -526,9 +526,9 @@
       "description": "Design engineering system for AI coding agents — ship UI with craft-level quality. Install as an agent skill.",
       "url": "https://github.com/educlopez/ui-craft",
       "homepage": "https://ui-craft.smoothui.dev",
-      "stars": 516,
+      "stars": 518,
       "forks": 31,
-      "watchers": 516,
+      "watchers": 518,
       "language": "JavaScript",
       "topics": [
         "agent-skills",
@@ -549,8 +549,8 @@
         "url": "https://github.com/educlopez"
       },
       "createdAt": "2026-03-19T11:21:25Z",
-      "updatedAt": "2026-12-11T16:10:20Z",
-      "firstSeenAt": "2026-12-12T01:09:24.748Z",
+      "updatedAt": "2026-12-12T08:58:47Z",
+      "firstSeenAt": "2026-12-12T23:41:52.684Z",
       "isNew": true,
       "existing": false
     },
@@ -562,9 +562,9 @@
       "description": "A UI/UX skill for coding agents to build distinctive, usable interfaces.",
       "url": "https://github.com/smokeeaasd/flawless-ui-ux",
       "homepage": "https://flawless-ui-ux.vercel.app/",
-      "stars": 276,
+      "stars": 277,
       "forks": 11,
-      "watchers": 276,
+      "watchers": 277,
       "language": "JavaScript",
       "topics": [
         "accessibility",
@@ -584,8 +584,8 @@
         "url": "https://github.com/smokeeaasd"
       },
       "createdAt": "2026-11-03T14:36:42Z",
-      "updatedAt": "2026-12-11T23:50:45Z",
-      "firstSeenAt": "2026-12-12T01:09:24.748Z",
+      "updatedAt": "2026-12-12T03:27:25Z",
+      "firstSeenAt": "2026-12-12T23:41:52.684Z",
       "isNew": true,
       "existing": false
     },
@@ -597,9 +597,9 @@
       "description": "Make AI output sound human. Strips AI-isms (sycophancy, stock vocab, hedging stacks, em-dash pileups), preserves code/URLs/headings. Plugin for Claude Code, Cursor, Windsurf, Codex, Cline, Copilot, Gemini.",
       "url": "https://github.com/MohamedAbdallah-14/unslop",
       "homepage": "https://mohamedabdallah-14.github.io/unslop/",
-      "stars": 209,
+      "stars": 210,
       "forks": 10,
-      "watchers": 209,
+      "watchers": 210,
       "language": "Python",
       "topics": [
         "ai-detection",
@@ -629,8 +629,8 @@
         "url": "https://github.com/MohamedAbdallah-14"
       },
       "createdAt": "2026-04-19T21:31:00Z",
-      "updatedAt": "2026-12-11T14:17:53Z",
-      "firstSeenAt": "2026-12-12T01:09:24.748Z",
+      "updatedAt": "2026-12-12T03:27:27Z",
+      "firstSeenAt": "2026-12-12T23:41:52.684Z",
       "isNew": true,
       "existing": false
     },
@@ -675,7 +675,7 @@
       },
       "createdAt": "2026-08-03T18:55:48Z",
       "updatedAt": "2026-12-11T13:46:15Z",
-      "firstSeenAt": "2026-12-12T01:09:24.748Z",
+      "firstSeenAt": "2026-12-12T23:41:52.684Z",
       "isNew": true,
       "existing": false
     },
@@ -687,9 +687,9 @@
       "description": "Stop your AI from writing like AI. A universal system prompt eliminating every known LLM style tell — works with Claude Code, Gemini CLI, Codex CLI, Copilot, Cursor, and any web AI.",
       "url": "https://github.com/adenaufal/anti-slop-writing",
       "homepage": null,
-      "stars": 153,
+      "stars": 154,
       "forks": 12,
-      "watchers": 153,
+      "watchers": 154,
       "language": "Python",
       "topics": [
         "agent-skill",
@@ -714,8 +714,8 @@
         "url": "https://github.com/adenaufal"
       },
       "createdAt": "2026-02-28T19:45:28Z",
-      "updatedAt": "2026-10-19T00:22:13Z",
-      "firstSeenAt": "2026-12-12T01:09:24.748Z",
+      "updatedAt": "2026-12-12T19:09:41Z",
+      "firstSeenAt": "2026-12-12T23:41:52.684Z",
       "isNew": true,
       "existing": false
     },
@@ -742,7 +742,7 @@
       },
       "createdAt": "2026-09-02T04:27:46Z",
       "updatedAt": "2026-12-10T08:05:09Z",
-      "firstSeenAt": "2026-12-12T01:09:24.748Z",
+      "firstSeenAt": "2026-12-12T23:41:52.684Z",
       "isNew": true,
       "existing": false
     },
@@ -787,7 +787,41 @@
       },
       "createdAt": "2026-05-21T21:03:29Z",
       "updatedAt": "2026-12-10T14:14:07Z",
-      "firstSeenAt": "2026-12-12T01:09:24.748Z",
+      "firstSeenAt": "2026-12-12T23:41:52.684Z",
+      "isNew": true,
+      "existing": false
+    },
+    {
+      "id": "gh-topic-1254833122",
+      "repoId": 1254833122,
+      "fullName": "h3nryprod01/design-taste",
+      "name": "design-taste",
+      "description": "Elite frontend design taste for Claude Code / Cowork — a merged synthesis of emilkowalski/skill, pbakaus/impeccable, and leonxlnx/taste-skill. Typography, color, motion, components, anti-slop.",
+      "url": "https://github.com/h3nryprod01/design-taste",
+      "homepage": null,
+      "stars": 119,
+      "forks": 16,
+      "watchers": 119,
+      "language": "HTML",
+      "topics": [
+        "animations",
+        "anti-slop",
+        "claude-code",
+        "claude-skill",
+        "cowork",
+        "design",
+        "design-system",
+        "frontend",
+        "ui-ux"
+      ],
+      "owner": {
+        "login": "h3nryprod01",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/250794984?v=4",
+        "url": "https://github.com/h3nryprod01"
+      },
+      "createdAt": "2026-05-31T03:54:04Z",
+      "updatedAt": "2026-12-12T21:36:30Z",
+      "firstSeenAt": "2026-12-12T23:41:52.684Z",
       "isNew": true,
       "existing": false
     },
@@ -826,41 +860,7 @@
       },
       "createdAt": "2026-06-18T19:41:25Z",
       "updatedAt": "2026-12-04T00:06:33Z",
-      "firstSeenAt": "2026-12-12T01:09:24.748Z",
-      "isNew": true,
-      "existing": false
-    },
-    {
-      "id": "gh-topic-1254833122",
-      "repoId": 1254833122,
-      "fullName": "h3nryprod01/design-taste",
-      "name": "design-taste",
-      "description": "Elite frontend design taste for Claude Code / Cowork — a merged synthesis of emilkowalski/skill, pbakaus/impeccable, and leonxlnx/taste-skill. Typography, color, motion, components, anti-slop.",
-      "url": "https://github.com/h3nryprod01/design-taste",
-      "homepage": null,
-      "stars": 117,
-      "forks": 16,
-      "watchers": 117,
-      "language": "HTML",
-      "topics": [
-        "animations",
-        "anti-slop",
-        "claude-code",
-        "claude-skill",
-        "cowork",
-        "design",
-        "design-system",
-        "frontend",
-        "ui-ux"
-      ],
-      "owner": {
-        "login": "h3nryprod01",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/250794984?v=4",
-        "url": "https://github.com/h3nryprod01"
-      },
-      "createdAt": "2026-05-31T03:54:04Z",
-      "updatedAt": "2026-12-11T12:06:22Z",
-      "firstSeenAt": "2026-12-12T01:09:24.748Z",
+      "firstSeenAt": "2026-12-12T23:41:52.684Z",
       "isNew": true,
       "existing": false
     },
@@ -900,7 +900,7 @@
       },
       "createdAt": "2026-04-06T17:56:29Z",
       "updatedAt": "2026-11-15T14:59:38Z",
-      "firstSeenAt": "2026-12-12T01:09:24.748Z",
+      "firstSeenAt": "2026-12-12T23:41:52.684Z",
       "isNew": true,
       "existing": false
     },
@@ -945,7 +945,7 @@
       },
       "createdAt": "2026-11-07T16:25:21Z",
       "updatedAt": "2026-12-11T14:40:45Z",
-      "firstSeenAt": "2026-12-12T01:09:24.748Z",
+      "firstSeenAt": "2026-12-12T23:41:52.684Z",
       "isNew": true,
       "existing": false
     },
@@ -957,9 +957,9 @@
       "description": "AI humanizer skill for Claude Code, Codex and Cursor. Humanize AI text: remove AI slop and the signs of AI writing, then measure the rewrite against human writing.",
       "url": "https://github.com/illien-dev/quiron",
       "homepage": "https://quiron.illien.dev",
-      "stars": 81,
+      "stars": 83,
       "forks": 6,
-      "watchers": 81,
+      "watchers": 83,
       "language": "Python",
       "topics": [
         "agent-skills",
@@ -989,8 +989,8 @@
         "url": "https://github.com/illien-dev"
       },
       "createdAt": "2026-09-23T00:01:36Z",
-      "updatedAt": "2026-12-11T07:39:33Z",
-      "firstSeenAt": "2026-12-12T01:09:24.748Z",
+      "updatedAt": "2026-12-12T19:31:23Z",
+      "firstSeenAt": "2026-12-12T23:41:52.684Z",
       "isNew": true,
       "existing": false
     },
@@ -1027,7 +1027,7 @@
       },
       "createdAt": "2026-05-27T09:28:26Z",
       "updatedAt": "2026-12-11T08:59:45Z",
-      "firstSeenAt": "2026-12-12T01:09:24.748Z",
+      "firstSeenAt": "2026-12-12T23:41:52.684Z",
       "isNew": true,
       "existing": false
     },
@@ -1060,7 +1060,7 @@
       },
       "createdAt": "2026-05-01T04:57:25Z",
       "updatedAt": "2026-12-06T04:22:53Z",
-      "firstSeenAt": "2026-12-12T01:09:24.748Z",
+      "firstSeenAt": "2026-12-12T23:41:52.684Z",
       "isNew": true,
       "existing": false
     },
@@ -1105,7 +1105,7 @@
       },
       "createdAt": "2026-05-05T08:49:45Z",
       "updatedAt": "2026-12-05T04:37:28Z",
-      "firstSeenAt": "2026-12-12T01:09:24.748Z",
+      "firstSeenAt": "2026-12-12T23:41:52.684Z",
       "isNew": true,
       "existing": false
     },
@@ -1117,9 +1117,9 @@
       "description": "Anti-AI Slop UI/UX steering skills — filter, palette, and research tool for Kiro, Claude Code, Cursor, Windsurf, Copilot, and more. Build intentional, branded, accessible interfaces.",
       "url": "https://github.com/Vanszs/AntiSlopUI",
       "homepage": null,
-      "stars": 53,
+      "stars": 54,
       "forks": 11,
-      "watchers": 53,
+      "watchers": 54,
       "language": "Python",
       "topics": [
         "accessibility",
@@ -1149,8 +1149,8 @@
         "url": "https://github.com/Vanszs"
       },
       "createdAt": "2026-06-19T07:57:39Z",
-      "updatedAt": "2026-12-06T15:54:12Z",
-      "firstSeenAt": "2026-12-12T01:09:24.748Z",
+      "updatedAt": "2026-12-12T23:32:54Z",
+      "firstSeenAt": "2026-12-12T23:41:52.684Z",
       "isNew": true,
       "existing": false
     },
@@ -1194,7 +1194,7 @@
       },
       "createdAt": "2026-03-24T00:38:39Z",
       "updatedAt": "2026-12-08T06:38:14Z",
-      "firstSeenAt": "2026-12-12T01:09:24.748Z",
+      "firstSeenAt": "2026-12-12T23:41:52.684Z",
       "isNew": true,
       "existing": false
     },
@@ -1206,9 +1206,9 @@
       "description": "Skill para Claude Code, Codex e Cursor que tira a cara de IA de qualquer interface: método, tokens, DESIGN.md e verificação no navegador.",
       "url": "https://github.com/matheusmongarde/cara-propria",
       "homepage": "https://deidegraca.com.br",
-      "stars": 44,
-      "forks": 21,
-      "watchers": 44,
+      "stars": 46,
+      "forks": 23,
+      "watchers": 46,
       "language": "JavaScript",
       "topics": [
         "accessibility",
@@ -1238,8 +1238,8 @@
         "url": "https://github.com/matheusmongarde"
       },
       "createdAt": "2026-11-29T12:15:28Z",
-      "updatedAt": "2026-12-09T13:30:53Z",
-      "firstSeenAt": "2026-12-12T01:09:24.748Z",
+      "updatedAt": "2026-12-12T19:05:51Z",
+      "firstSeenAt": "2026-12-12T23:41:52.684Z",
       "isNew": true,
       "existing": false
     },
@@ -1274,7 +1274,7 @@
       },
       "createdAt": "2026-08-28T07:42:33Z",
       "updatedAt": "2026-11-02T20:25:40Z",
-      "firstSeenAt": "2026-12-12T01:09:24.748Z",
+      "firstSeenAt": "2026-12-12T23:41:52.684Z",
       "isNew": true,
       "existing": false
     },
@@ -1314,7 +1314,7 @@
       },
       "createdAt": "2026-04-16T10:37:34Z",
       "updatedAt": "2026-11-26T10:02:29Z",
-      "firstSeenAt": "2026-12-12T01:09:24.748Z",
+      "firstSeenAt": "2026-12-12T23:41:52.684Z",
       "isNew": true,
       "existing": false
     },
@@ -1344,7 +1344,7 @@
       },
       "createdAt": "2025-11-24T20:35:45Z",
       "updatedAt": "2026-09-05T05:26:11Z",
-      "firstSeenAt": "2026-12-12T01:09:24.748Z",
+      "firstSeenAt": "2026-12-12T23:41:52.684Z",
       "isNew": true,
       "existing": false
     },
@@ -1379,7 +1379,7 @@
       },
       "createdAt": "2026-06-02T01:38:05Z",
       "updatedAt": "2026-12-07T14:54:30Z",
-      "firstSeenAt": "2026-12-12T01:09:24.748Z",
+      "firstSeenAt": "2026-12-12T23:41:52.684Z",
       "isNew": true,
       "existing": false
     },
@@ -1422,7 +1422,7 @@
       },
       "createdAt": "2026-02-28T01:46:08Z",
       "updatedAt": "2026-11-24T12:27:18Z",
-      "firstSeenAt": "2026-12-12T01:09:24.748Z",
+      "firstSeenAt": "2026-12-12T23:41:52.684Z",
       "isNew": true,
       "existing": false
     },
@@ -1467,7 +1467,7 @@
       },
       "createdAt": "2026-11-29T22:06:49Z",
       "updatedAt": "2026-12-07T07:58:45Z",
-      "firstSeenAt": "2026-12-12T01:09:24.748Z",
+      "firstSeenAt": "2026-12-12T23:41:52.684Z",
       "isNew": true,
       "existing": false
     },
@@ -1499,7 +1499,7 @@
       },
       "createdAt": "2026-05-25T14:54:27Z",
       "updatedAt": "2026-12-07T12:08:44Z",
-      "firstSeenAt": "2026-12-12T01:09:24.748Z",
+      "firstSeenAt": "2026-12-12T23:41:52.684Z",
       "isNew": true,
       "existing": false
     },
@@ -1511,9 +1511,9 @@
       "description": "Anti-slop design skills for AI: stop AI slop in UIs, slide decks, and documents. Claude Code plugin + skills + agents (also works with Cursor or any LLM) that force premium design over generic AI-generated output.",
       "url": "https://github.com/jhuse25/anti-slop-design-skills",
       "homepage": null,
-      "stars": 16,
+      "stars": 17,
       "forks": 1,
-      "watchers": 16,
+      "watchers": 17,
       "language": "PowerShell",
       "topics": [
         "agent-skills",
@@ -1538,8 +1538,8 @@
         "url": "https://github.com/jhuse25"
       },
       "createdAt": "2026-08-23T19:03:49Z",
-      "updatedAt": "2026-12-11T10:29:59Z",
-      "firstSeenAt": "2026-12-12T01:09:24.748Z",
+      "updatedAt": "2026-12-12T08:42:06Z",
+      "firstSeenAt": "2026-12-12T23:41:52.684Z",
       "isNew": true,
       "existing": false
     },
@@ -1584,7 +1584,7 @@
       },
       "createdAt": "2026-11-23T09:55:28Z",
       "updatedAt": "2026-12-04T23:46:23Z",
-      "firstSeenAt": "2026-12-12T01:09:24.748Z",
+      "firstSeenAt": "2026-12-12T23:41:52.684Z",
       "isNew": true,
       "existing": false
     },
@@ -1624,7 +1624,7 @@
       },
       "createdAt": "2026-10-18T12:53:08Z",
       "updatedAt": "2026-12-09T16:13:03Z",
-      "firstSeenAt": "2026-12-12T01:09:24.748Z",
+      "firstSeenAt": "2026-12-12T23:41:52.684Z",
       "isNew": true,
       "existing": false
     },
@@ -1661,7 +1661,7 @@
       },
       "createdAt": "2026-06-01T15:01:12Z",
       "updatedAt": "2026-11-02T20:27:21Z",
-      "firstSeenAt": "2026-12-12T01:09:24.748Z",
+      "firstSeenAt": "2026-12-12T23:41:52.684Z",
       "isNew": true,
       "existing": false
     },
@@ -1691,7 +1691,7 @@
       },
       "createdAt": "2026-07-17T15:30:44Z",
       "updatedAt": "2026-12-05T18:58:31Z",
-      "firstSeenAt": "2026-12-12T01:09:24.748Z",
+      "firstSeenAt": "2026-12-12T23:41:52.684Z",
       "isNew": true,
       "existing": false
     },
@@ -1726,7 +1726,7 @@
       },
       "createdAt": "2026-11-22T17:40:04Z",
       "updatedAt": "2026-12-10T17:44:44Z",
-      "firstSeenAt": "2026-12-12T01:09:24.748Z",
+      "firstSeenAt": "2026-12-12T23:41:52.684Z",
       "isNew": true,
       "existing": false
     },
@@ -1771,7 +1771,7 @@
       },
       "createdAt": "2026-03-31T01:26:15Z",
       "updatedAt": "2026-11-08T15:35:59Z",
-      "firstSeenAt": "2026-12-12T01:09:24.748Z",
+      "firstSeenAt": "2026-12-12T23:41:52.684Z",
       "isNew": true,
       "existing": false
     },
@@ -1814,7 +1814,7 @@
       },
       "createdAt": "2026-07-01T06:25:15Z",
       "updatedAt": "2026-11-27T07:10:31Z",
-      "firstSeenAt": "2026-12-12T01:09:24.748Z",
+      "firstSeenAt": "2026-12-12T23:41:52.684Z",
       "isNew": true,
       "existing": false
     },
@@ -1855,7 +1855,48 @@
       },
       "createdAt": "2026-05-10T13:36:21Z",
       "updatedAt": "2026-10-21T01:15:30Z",
-      "firstSeenAt": "2026-12-12T01:09:24.748Z",
+      "firstSeenAt": "2026-12-12T23:41:52.684Z",
+      "isNew": true,
+      "existing": false
+    },
+    {
+      "id": "gh-topic-1493014990",
+      "repoId": 1493014990,
+      "fullName": "vibeeval/deslop",
+      "name": "deslop",
+      "description": "Two-pass AI text humanizer & anti-slop agent skill with 5 deterministic Python validation gates (facts, banned patterns, rhythm, drift/same-length, format lint). Built for Claude Code, Codex, Hermes, and Cursor.",
+      "url": "https://github.com/vibeeval/deslop",
+      "homepage": null,
+      "stars": 13,
+      "forks": 1,
+      "watchers": 13,
+      "language": "Python",
+      "topics": [
+        "agent-skills",
+        "ai-humanizer",
+        "ai-writing",
+        "anti-slop",
+        "claude-code",
+        "codex",
+        "cursor",
+        "hermes-agent",
+        "humanize-ai-text",
+        "humanizer",
+        "llm",
+        "prompt-engineering",
+        "python",
+        "skills",
+        "turkish-nlp",
+        "writing-tools"
+      ],
+      "owner": {
+        "login": "vibeeval",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/254187013?v=4",
+        "url": "https://github.com/vibeeval"
+      },
+      "createdAt": "2026-12-11T18:02:33Z",
+      "updatedAt": "2026-12-12T22:10:09Z",
+      "firstSeenAt": "2026-12-12T23:41:52.684Z",
       "isNew": true,
       "existing": false
     },
@@ -1900,7 +1941,7 @@
       },
       "createdAt": "2026-06-05T10:36:07Z",
       "updatedAt": "2026-11-19T17:25:38Z",
-      "firstSeenAt": "2026-12-12T01:09:24.748Z",
+      "firstSeenAt": "2026-12-12T23:41:52.684Z",
       "isNew": true,
       "existing": false
     },
@@ -1942,52 +1983,7 @@
       },
       "createdAt": "2026-04-10T15:27:45Z",
       "updatedAt": "2026-10-03T17:23:33Z",
-      "firstSeenAt": "2026-12-12T01:09:24.748Z",
-      "isNew": true,
-      "existing": false
-    },
-    {
-      "id": "gh-topic-1260033686",
-      "repoId": 1260033686,
-      "fullName": "KyaniteLabs/tastecheck",
-      "name": "tastecheck",
-      "description": "Frontend taste + ship-gate toolkit for AI coding agents — evidence-backed UI quality. v1.7.0 (measured FP/FN corpus, decision cards, gestalt-first).",
-      "url": "https://github.com/KyaniteLabs/tastecheck",
-      "homepage": "https://kyanitelabs.github.io/tastecheck/",
-      "stars": 12,
-      "forks": 8,
-      "watchers": 12,
-      "language": "JavaScript",
-      "topics": [
-        "accessibility",
-        "ai-coding-agents",
-        "ai-slop",
-        "anti-slop",
-        "claude-code",
-        "codex",
-        "cursor",
-        "design-system",
-        "design-tokens",
-        "deslop",
-        "frontend",
-        "gemini",
-        "generative-ai",
-        "llm",
-        "oklch",
-        "skills",
-        "ui-design",
-        "ux",
-        "wcag",
-        "web-typography"
-      ],
-      "owner": {
-        "login": "KyaniteLabs",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/272754061?v=4",
-        "url": "https://github.com/KyaniteLabs"
-      },
-      "createdAt": "2026-06-05T05:08:09Z",
-      "updatedAt": "2026-11-12T01:05:42Z",
-      "firstSeenAt": "2026-12-12T01:09:24.748Z",
+      "firstSeenAt": "2026-12-12T23:41:52.684Z",
       "isNew": true,
       "existing": false
     }
