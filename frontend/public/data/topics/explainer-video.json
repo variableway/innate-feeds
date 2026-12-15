@@ -1,6 +1,6 @@
 {
   "topic": "explainer-video",
-  "fetchedAt": "2026-12-13T23:30:57.339Z",
+  "fetchedAt": "2026-12-15T04:28:32.261Z",
   "count": 50,
   "newCount": 49,
   "existingCount": 1,
@@ -8,14 +8,14 @@
     {
       "id": "gh-topic-1321408165",
       "repoId": 1321408165,
-      "fullName": "kaomei/stickman-video-director",
+      "fullName": "doorlessai/stickman-video-director",
       "name": "stickman-video-director",
       "description": "AI Agent Skill (Claude Code, Codex & more): Turn any script into animated stickman videos for faceless YouTube, Shorts & TikTok. 20+ styles with voiceover, captions & SFX. Free & open-source (MIT).",
-      "url": "https://github.com/kaomei/stickman-video-director",
-      "homepage": "https://telegram.me/stickmanskill",
-      "stars": 11593,
-      "forks": 1926,
-      "watchers": 11593,
+      "url": "https://github.com/doorlessai/stickman-video-director",
+      "homepage": "https://doorlessai.github.io/stickman-video-director/",
+      "stars": 11804,
+      "forks": 1955,
+      "watchers": 11804,
       "language": "Python",
       "topics": [
         "agent-skills",
@@ -40,13 +40,13 @@
         "youtube-shorts"
       ],
       "owner": {
-        "login": "kaomei",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/307886151?v=4",
-        "url": "https://github.com/kaomei"
+        "login": "doorlessai",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/368850227?v=4",
+        "url": "https://github.com/doorlessai"
       },
       "createdAt": "2026-08-03T07:44:33Z",
-      "updatedAt": "2026-12-13T23:26:55Z",
-      "firstSeenAt": "2026-12-13T23:30:57.339Z",
+      "updatedAt": "2026-12-15T04:09:22Z",
+      "firstSeenAt": "2026-12-15T04:28:32.261Z",
       "isNew": true,
       "existing": false
     },
@@ -58,9 +58,9 @@
       "description": "艺术动画skill：35种艺术风格、9种解说语法，用代码让画动起来。",
       "url": "https://github.com/alchaincyf/huashu-art-motion",
       "homepage": "https://www.huasheng.ai/skills/huashu-art-motion/",
-      "stars": 8661,
-      "forks": 839,
-      "watchers": 8661,
+      "stars": 8712,
+      "forks": 847,
+      "watchers": 8712,
       "language": "JavaScript",
       "topics": [
         "agent-skills",
@@ -82,8 +82,8 @@
         "url": "https://github.com/alchaincyf"
       },
       "createdAt": "2026-10-06T04:49:37Z",
-      "updatedAt": "2026-12-13T23:11:02Z",
-      "firstSeenAt": "2026-12-13T23:30:57.339Z",
+      "updatedAt": "2026-12-15T03:52:01Z",
+      "firstSeenAt": "2026-12-15T04:28:32.261Z",
       "isNew": true,
       "existing": false
     },
@@ -95,9 +95,9 @@
       "description": "Topic in, narrated explainer video out. A Claude Code / Codex skill that turns any topic into a black-canvas motion-graphics explainer video with TTS voiceover, subtitles and a chapter progress bar. Chinese or English; every frame drawn in code with Remotion.",
       "url": "https://github.com/Vincentwei1021/anything2explainer",
       "homepage": null,
-      "stars": 4077,
-      "forks": 524,
-      "watchers": 4077,
+      "stars": 4094,
+      "forks": 523,
+      "watchers": 4094,
       "language": "TypeScript",
       "topics": [
         "agent-skills",
@@ -125,8 +125,8 @@
         "url": "https://github.com/Vincentwei1021"
       },
       "createdAt": "2026-09-08T17:19:54Z",
-      "updatedAt": "2026-12-13T22:26:20Z",
-      "firstSeenAt": "2026-12-13T23:30:57.339Z",
+      "updatedAt": "2026-12-15T04:00:20Z",
+      "firstSeenAt": "2026-12-15T04:28:32.261Z",
       "isNew": true,
       "existing": false
     },
@@ -138,9 +138,9 @@
       "description": "让你的agent一键直出商业级产品宣传片：会作曲，能指着画面改。Commercial-grade launch films by your coding agent — point at the frame to change it.",
       "url": "https://github.com/alchaincyf/huashu-motion",
       "homepage": "https://www.huasheng.ai/skills/huashu-motion/",
-      "stars": 3656,
-      "forks": 380,
-      "watchers": 3656,
+      "stars": 3690,
+      "forks": 384,
+      "watchers": 3690,
       "language": "JavaScript",
       "topics": [
         "agent-skills",
@@ -163,8 +163,8 @@
         "url": "https://github.com/alchaincyf"
       },
       "createdAt": "2026-10-18T12:19:27Z",
-      "updatedAt": "2026-12-13T23:03:53Z",
-      "firstSeenAt": "2026-12-13T23:30:57.339Z",
+      "updatedAt": "2026-12-15T03:47:27Z",
+      "firstSeenAt": "2026-12-15T04:28:32.261Z",
       "isNew": true,
       "existing": false
     },
@@ -176,9 +176,9 @@
       "description": "Turn one topic into a finished Vox-style paper-collage explainer/ad video — automated end to end on Atlas Cloud + ffmpeg. An agent skill.",
       "url": "https://github.com/Alisa0808/vox-director",
       "homepage": null,
-      "stars": 3572,
-      "forks": 457,
-      "watchers": 3572,
+      "stars": 3595,
+      "forks": 461,
+      "watchers": 3595,
       "language": "Python",
       "topics": [
         "ai",
@@ -205,8 +205,8 @@
         "url": "https://github.com/Alisa0808"
       },
       "createdAt": "2026-07-10T15:32:05Z",
-      "updatedAt": "2026-12-13T20:48:18Z",
-      "firstSeenAt": "2026-12-13T23:30:57.339Z",
+      "updatedAt": "2026-12-15T02:24:21Z",
+      "firstSeenAt": "2026-12-15T04:28:32.261Z",
       "isNew": true,
       "existing": false
     },
@@ -218,9 +218,9 @@
       "description": "56 open-source skills that teach your AI coding agent to make motion graphics, animation & video — kinetic typography, data-viz, explainers, TikTok/Reels, WebGL, Manim. 19 installable packs. By iart.ai, the AI motion agent.",
       "url": "https://github.com/iart-ai/motion-skills",
       "homepage": "https://www.iart.ai/skills",
-      "stars": 3047,
-      "forks": 351,
-      "watchers": 3047,
+      "stars": 3118,
+      "forks": 363,
+      "watchers": 3118,
       "language": "JavaScript",
       "topics": [
         "agent-skills",
@@ -250,8 +250,8 @@
         "url": "https://github.com/iart-ai"
       },
       "createdAt": "2026-06-22T12:40:08Z",
-      "updatedAt": "2026-12-13T23:21:26Z",
-      "firstSeenAt": "2026-12-13T23:30:57.339Z",
+      "updatedAt": "2026-12-15T04:15:15Z",
+      "firstSeenAt": "2026-12-15T04:28:32.261Z",
       "isNew": true,
       "existing": false
     },
@@ -263,9 +263,9 @@
       "description": "Procedural animation in any style for Claude Code: short single-file canvas videos with story, look and storyboard check-ins. 7 built-in styles or one matched from your references, your own music (beat-mapped), real product screenshots, every format from one piece.",
       "url": "https://github.com/cth9191/animate",
       "homepage": null,
-      "stars": 2957,
-      "forks": 360,
-      "watchers": 2957,
+      "stars": 2974,
+      "forks": 362,
+      "watchers": 2974,
       "language": "JavaScript",
       "topics": [
         "animation",
@@ -285,8 +285,8 @@
         "url": "https://github.com/cth9191"
       },
       "createdAt": "2026-10-04T00:05:25Z",
-      "updatedAt": "2026-12-13T23:06:07Z",
-      "firstSeenAt": "2026-12-13T23:30:57.339Z",
+      "updatedAt": "2026-12-15T02:59:33Z",
+      "firstSeenAt": "2026-12-15T04:28:32.261Z",
       "isNew": true,
       "existing": false
     },
@@ -298,9 +298,9 @@
       "description": "Agent skill that turns Claude Code / Codex into a motion-design studio for voiceover-driven explainer videos — word-level voiceover sync, 109 motion recipe cards, an anti-slideshow camera system, Remotion rendering.",
       "url": "https://github.com/Vincentwei1021/video-talkcraft",
       "homepage": "https://vincentwei1021.github.io/video-talkcraft/",
-      "stars": 2827,
+      "stars": 2838,
       "forks": 285,
-      "watchers": 2827,
+      "watchers": 2838,
       "language": "HTML",
       "topics": [
         "agent-skills",
@@ -322,8 +322,8 @@
         "url": "https://github.com/Vincentwei1021"
       },
       "createdAt": "2026-08-22T17:11:05Z",
-      "updatedAt": "2026-12-13T18:08:06Z",
-      "firstSeenAt": "2026-12-13T23:30:57.339Z",
+      "updatedAt": "2026-12-15T02:35:32Z",
+      "firstSeenAt": "2026-12-15T04:28:32.261Z",
       "isNew": true,
       "existing": false
     },
@@ -335,9 +335,9 @@
       "description": "抖音爆款Vibe知识大赏知识短片skill，深度拆解爆款视频，复刻画风，导演分镜表，自动配音效，一键出片",
       "url": "https://github.com/HeyChengC/vibe-knowledge-film",
       "homepage": null,
-      "stars": 1969,
+      "stars": 1982,
       "forks": 165,
-      "watchers": 1969,
+      "watchers": 1982,
       "language": "JavaScript",
       "topics": [
         "agent-skills",
@@ -361,8 +361,8 @@
         "url": "https://github.com/HeyChengC"
       },
       "createdAt": "2026-10-06T15:53:56Z",
-      "updatedAt": "2026-12-13T21:52:26Z",
-      "firstSeenAt": "2026-12-13T23:30:57.339Z",
+      "updatedAt": "2026-12-15T04:03:08Z",
+      "firstSeenAt": "2026-12-15T04:28:32.261Z",
       "isNew": true,
       "existing": false
     },
@@ -374,9 +374,9 @@
       "description": "Agent skill for narrated cinematic films built entirely from code.",
       "url": "https://github.com/Moh4696/cinematic-skill",
       "homepage": "https://x.com/exploraX_",
-      "stars": 1861,
-      "forks": 309,
-      "watchers": 1861,
+      "stars": 1905,
+      "forks": 322,
+      "watchers": 1905,
       "language": "Python",
       "topics": [
         "agent-skills",
@@ -394,8 +394,8 @@
         "url": "https://github.com/Moh4696"
       },
       "createdAt": "2026-11-09T07:58:11Z",
-      "updatedAt": "2026-12-13T19:59:36Z",
-      "firstSeenAt": "2026-12-13T23:30:57.339Z",
+      "updatedAt": "2026-12-15T03:52:30Z",
+      "firstSeenAt": "2026-12-15T04:28:32.261Z",
       "isNew": true,
       "existing": false
     },
@@ -407,9 +407,9 @@
       "description": "Agent skill that turns a topic into a narrated explainer video.",
       "url": "https://github.com/Agents365-ai/video-podcast-maker",
       "homepage": null,
-      "stars": 1752,
-      "forks": 184,
-      "watchers": 1752,
+      "stars": 1750,
+      "forks": 185,
+      "watchers": 1750,
       "language": "Python",
       "topics": [
         "agent-skills",
@@ -432,8 +432,8 @@
         "url": "https://github.com/Agents365-ai"
       },
       "createdAt": "2026-02-16T14:15:27Z",
-      "updatedAt": "2026-12-13T15:38:44Z",
-      "firstSeenAt": "2026-12-13T23:30:57.339Z",
+      "updatedAt": "2026-12-14T03:29:40Z",
+      "firstSeenAt": "2026-12-15T04:28:32.261Z",
       "isNew": true,
       "existing": false
     },
@@ -445,9 +445,9 @@
       "description": "Explainer videos and product demos made by your AI agent. Free and open source: a local voice (Kokoro), word timing (Whisper) and a canvas renderer turn a script into a narrated MP4.",
       "url": "https://github.com/vincentsch/explainroo",
       "homepage": "https://www.explainroo.com",
-      "stars": 1648,
-      "forks": 187,
-      "watchers": 1648,
+      "stars": 1659,
+      "forks": 189,
+      "watchers": 1659,
       "language": "JavaScript",
       "topics": [
         "ai-agents",
@@ -470,8 +470,8 @@
         "url": "https://github.com/vincentsch"
       },
       "createdAt": "2026-09-25T15:09:54Z",
-      "updatedAt": "2026-12-13T22:56:20Z",
-      "firstSeenAt": "2026-12-13T23:30:57.339Z",
+      "updatedAt": "2026-12-15T03:29:41Z",
+      "firstSeenAt": "2026-12-15T04:28:32.261Z",
       "isNew": true,
       "existing": false
     },
@@ -483,9 +483,9 @@
       "description": "华尔街式财经/科技解读短片 skill：设计思路、风格语言，以及找片、截图、配音、渲染和混音工具。",
       "url": "https://github.com/HeyChengC/wallstreet-explainer",
       "homepage": null,
-      "stars": 1552,
+      "stars": 1555,
       "forks": 250,
-      "watchers": 1552,
+      "watchers": 1555,
       "language": "JavaScript",
       "topics": [
         "agent-skills",
@@ -509,8 +509,8 @@
         "url": "https://github.com/HeyChengC"
       },
       "createdAt": "2026-10-18T09:33:56Z",
-      "updatedAt": "2026-12-13T14:49:27Z",
-      "firstSeenAt": "2026-12-13T23:30:57.339Z",
+      "updatedAt": "2026-12-14T23:03:59Z",
+      "firstSeenAt": "2026-12-15T04:28:32.261Z",
       "isNew": true,
       "existing": false
     },
@@ -522,9 +522,9 @@
       "description": "Vibe 知识大赏：一个知识点 → 一条有旁白、每句有出处的精品知识短片（Claude Code skill · 44 套风格 · 代码逐帧成片）",
       "url": "https://github.com/andyhuo520/vibe-knowledge",
       "homepage": null,
-      "stars": 1174,
-      "forks": 162,
-      "watchers": 1174,
+      "stars": 1187,
+      "forks": 164,
+      "watchers": 1187,
       "language": "JavaScript",
       "topics": [
         "chinese",
@@ -541,8 +541,53 @@
         "url": "https://github.com/andyhuo520"
       },
       "createdAt": "2026-10-28T09:37:45Z",
-      "updatedAt": "2026-12-13T17:01:47Z",
-      "firstSeenAt": "2026-12-13T23:30:57.339Z",
+      "updatedAt": "2026-12-15T03:13:04Z",
+      "firstSeenAt": "2026-12-15T04:28:32.261Z",
+      "isNew": true,
+      "existing": false
+    },
+    {
+      "id": "gh-topic-1485695793",
+      "repoId": 1485695793,
+      "fullName": "doorlessai/explainer-video",
+      "name": "explainer-video",
+      "description": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor.",
+      "url": "https://github.com/doorlessai/explainer-video",
+      "homepage": "https://doorlessai.github.io/explainer-video/",
+      "stars": 864,
+      "forks": 118,
+      "watchers": 864,
+      "language": "HTML",
+      "topics": [
+        "agent-skills",
+        "claude-code",
+        "claude-skills",
+        "code-animation",
+        "codex",
+        "codex-skill",
+        "cursor",
+        "data-visualization",
+        "explainer-video",
+        "faceless-youtube",
+        "google-antigravity",
+        "manim",
+        "mcp-server",
+        "motion-graphics",
+        "product-launch",
+        "remotion",
+        "threejs",
+        "video-generation",
+        "webgl",
+        "youtube-automation"
+      ],
+      "owner": {
+        "login": "doorlessai",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/368850227?v=4",
+        "url": "https://github.com/doorlessai"
+      },
+      "createdAt": "2026-12-06T11:32:02Z",
+      "updatedAt": "2026-12-15T04:26:59Z",
+      "firstSeenAt": "2026-12-15T04:28:32.261Z",
       "isNew": true,
       "existing": false
     },
@@ -554,9 +599,9 @@
       "description": "Turn any topic, doc, codebase, or URL into a crisp 1-minute explainer video in Motion, Illustrated, or 3D style",
       "url": "https://github.com/petergyang/video-explainer",
       "homepage": null,
-      "stars": 850,
+      "stars": 854,
       "forks": 99,
-      "watchers": 850,
+      "watchers": 854,
       "language": "Python",
       "topics": [
         "agent-skills",
@@ -573,8 +618,8 @@
         "url": "https://github.com/petergyang"
       },
       "createdAt": "2026-11-15T21:58:32Z",
-      "updatedAt": "2026-12-13T22:07:23Z",
-      "firstSeenAt": "2026-12-13T23:30:57.339Z",
+      "updatedAt": "2026-12-15T01:14:28Z",
+      "firstSeenAt": "2026-12-15T04:28:32.261Z",
       "isNew": true,
       "existing": false
     },
@@ -586,9 +631,9 @@
       "description": "AI video editor for coding agents: Claude Code, Codex or Cursor edits your footage, makes motion graphics, adds narration and captions, and renders a checked MP4. Open-source alternative to Claude Motion, CapCut and Higgsfield. Also built into the Orkas desktop app.",
       "url": "https://github.com/Orkas-AI/Orkas-VideoStudio",
       "homepage": "https://orkas.ai?source=github",
-      "stars": 599,
+      "stars": 625,
       "forks": 43,
-      "watchers": 599,
+      "watchers": 625,
       "language": "TypeScript",
       "topics": [
         "ai-agents",
@@ -618,8 +663,8 @@
         "url": "https://github.com/Orkas-AI"
       },
       "createdAt": "2026-06-30T14:34:58Z",
-      "updatedAt": "2026-12-13T23:15:52Z",
-      "firstSeenAt": "2026-12-13T23:30:57.339Z",
+      "updatedAt": "2026-12-15T04:25:33Z",
+      "firstSeenAt": "2026-12-15T04:28:32.261Z",
       "isNew": true,
       "existing": false
     },
@@ -631,9 +676,9 @@
       "description": "Frametell: turn your ideas and material into vivid explainer videos with an AI director agent. Local-first, any model.",
       "url": "https://github.com/sitor-ai/frametell",
       "homepage": "https://frametell.ai",
-      "stars": 576,
-      "forks": 118,
-      "watchers": 576,
+      "stars": 577,
+      "forks": 117,
+      "watchers": 577,
       "language": "TypeScript",
       "topics": [
         "ai-agent",
@@ -655,8 +700,8 @@
         "url": "https://github.com/sitor-ai"
       },
       "createdAt": "2026-10-10T10:02:14Z",
-      "updatedAt": "2026-12-13T09:11:41Z",
-      "firstSeenAt": "2026-12-13T23:30:57.339Z",
+      "updatedAt": "2026-12-14T04:13:24Z",
+      "firstSeenAt": "2026-12-15T04:28:32.261Z",
       "isNew": true,
       "existing": false
     },
@@ -668,9 +713,9 @@
       "description": "中文手绘知识讲解视频 Codex Skill：逐笔故事、双语义岛、让怪诞小黑动起来与程序动画",
       "url": "https://github.com/hi-nikola/hand-drawn-explainer-video-nikola",
       "homepage": null,
-      "stars": 539,
+      "stars": 540,
       "forks": 84,
-      "watchers": 539,
+      "watchers": 540,
       "language": "Python",
       "topics": [
         "chinese",
@@ -685,53 +730,8 @@
         "url": "https://github.com/hi-nikola"
       },
       "createdAt": "2026-09-02T07:20:10Z",
-      "updatedAt": "2026-12-12T14:12:14Z",
-      "firstSeenAt": "2026-12-13T23:30:57.339Z",
-      "isNew": true,
-      "existing": false
-    },
-    {
-      "id": "gh-topic-1485695793",
-      "repoId": 1485695793,
-      "fullName": "kaomei/explainer-video",
-      "name": "explainer-video",
-      "description": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor.",
-      "url": "https://github.com/kaomei/explainer-video",
-      "homepage": "https://kaomei.github.io/explainer-video/",
-      "stars": 420,
-      "forks": 63,
-      "watchers": 420,
-      "language": "HTML",
-      "topics": [
-        "agent-skills",
-        "claude-code",
-        "claude-skills",
-        "code-animation",
-        "codex",
-        "codex-skill",
-        "cursor",
-        "data-visualization",
-        "explainer-video",
-        "faceless-youtube",
-        "google-antigravity",
-        "manim",
-        "mcp-server",
-        "motion-graphics",
-        "product-launch",
-        "remotion",
-        "threejs",
-        "video-generation",
-        "webgl",
-        "youtube-automation"
-      ],
-      "owner": {
-        "login": "kaomei",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/307886151?v=4",
-        "url": "https://github.com/kaomei"
-      },
-      "createdAt": "2026-12-06T11:32:02Z",
-      "updatedAt": "2026-12-13T22:49:53Z",
-      "firstSeenAt": "2026-12-13T23:30:57.339Z",
+      "updatedAt": "2026-12-15T03:29:59Z",
+      "firstSeenAt": "2026-12-15T04:28:32.261Z",
       "isNew": true,
       "existing": false
     },
@@ -776,7 +776,7 @@
       },
       "createdAt": "2026-09-28T15:16:41Z",
       "updatedAt": "2026-12-12T10:08:45Z",
-      "firstSeenAt": "2026-12-13T23:30:57.339Z",
+      "firstSeenAt": "2026-12-15T04:28:32.261Z",
       "isNew": true,
       "existing": false
     },
@@ -788,9 +788,9 @@
       "description": "把一个主题做成有配音、字幕、封面的讲解分析类视频 —— 全本地、用 HTML 写画面，稳定音画同步。 面向 AI 编程智能体的确定性 HTML → MP4 渲染流水线。",
       "url": "https://github.com/OneMoh/html-explainer",
       "homepage": null,
-      "stars": 352,
+      "stars": 353,
       "forks": 54,
-      "watchers": 352,
+      "watchers": 353,
       "language": "Python",
       "topics": [
         "agent-skill",
@@ -817,8 +817,8 @@
         "url": "https://github.com/OneMoh"
       },
       "createdAt": "2026-09-21T04:42:31Z",
-      "updatedAt": "2026-12-13T01:18:11Z",
-      "firstSeenAt": "2026-12-13T23:30:57.339Z",
+      "updatedAt": "2026-12-14T07:19:01Z",
+      "firstSeenAt": "2026-12-15T04:28:32.261Z",
       "isNew": true,
       "existing": false
     },
@@ -849,7 +849,7 @@
       },
       "createdAt": "2026-10-10T13:34:45Z",
       "updatedAt": "2026-12-13T19:14:47Z",
-      "firstSeenAt": "2026-12-13T23:30:57.339Z",
+      "firstSeenAt": "2026-12-15T04:28:32.261Z",
       "isNew": true,
       "existing": false
     },
@@ -861,9 +861,9 @@
       "description": "AI motion graphics for YouTube explainer videos: 74 animated HTML explainer boards (charts, diagrams, Venn, timeline, heatmap) synced to your voice with Whisper, exported frame by frame with Chrome + FFmpeg. Every prompt + Claude skills. By TEIN AI.",
       "url": "https://github.com/sirioberati/YouTube-AI-Motion-Graphics",
       "homepage": "https://tein.ai",
-      "stars": 297,
+      "stars": 301,
       "forks": 59,
-      "watchers": 297,
+      "watchers": 301,
       "language": "HTML",
       "topics": [
         "ai-agents",
@@ -893,8 +893,8 @@
         "url": "https://github.com/sirioberati"
       },
       "createdAt": "2026-10-27T17:35:05Z",
-      "updatedAt": "2026-12-13T06:48:48Z",
-      "firstSeenAt": "2026-12-13T23:30:57.339Z",
+      "updatedAt": "2026-12-14T17:09:22Z",
+      "firstSeenAt": "2026-12-15T04:28:32.261Z",
       "isNew": true,
       "existing": false
     },
@@ -906,9 +906,9 @@
       "description": "An agent skill that makes videos in pure code — narrated explainers and product promos in 37 visual styles (whiteboard, ink-wash, shadow puppets, pixel art, isometric worlds, movie trailers, manga, animated maps, Swiss kinetic type, blueprints, paper collage, Bayeux tapestry, pencil tests, rubber-hose cartoons, footage supercuts…), 16:9 and 9:16.",
       "url": "https://github.com/BubbleBrainBB/BB-Video",
       "homepage": null,
-      "stars": 287,
+      "stars": 291,
       "forks": 51,
-      "watchers": 287,
+      "watchers": 291,
       "language": "JavaScript",
       "topics": [
         "agent-skills",
@@ -926,8 +926,8 @@
         "url": "https://github.com/BubbleBrainBB"
       },
       "createdAt": "2026-10-05T09:18:42Z",
-      "updatedAt": "2026-12-13T16:19:10Z",
-      "firstSeenAt": "2026-12-13T23:30:57.339Z",
+      "updatedAt": "2026-12-15T01:14:07Z",
+      "firstSeenAt": "2026-12-15T04:28:32.261Z",
       "isNew": true,
       "existing": false
     },
@@ -939,9 +939,9 @@
       "description": "Explainer video skills for Claude Code: script, storyboard, and render narrated explainers, year-in-review recaps, and animated diagrams.",
       "url": "https://github.com/iart-ai/explainer-video-skills",
       "homepage": "https://www.iart.ai/skills#explainer-video-skills",
-      "stars": 237,
+      "stars": 246,
       "forks": 37,
-      "watchers": 237,
+      "watchers": 246,
       "language": "HTML",
       "topics": [
         "agent-skills",
@@ -965,8 +965,8 @@
         "url": "https://github.com/iart-ai"
       },
       "createdAt": "2026-06-22T02:56:34Z",
-      "updatedAt": "2026-12-13T11:18:26Z",
-      "firstSeenAt": "2026-12-13T23:30:57.339Z",
+      "updatedAt": "2026-12-15T03:16:33Z",
+      "firstSeenAt": "2026-12-15T04:28:32.261Z",
       "isNew": true,
       "existing": false
     },
@@ -1003,7 +1003,7 @@
       },
       "createdAt": "2026-10-09T07:10:05Z",
       "updatedAt": "2026-12-12T16:45:00Z",
-      "firstSeenAt": "2026-12-13T23:30:57.339Z",
+      "firstSeenAt": "2026-12-15T04:28:32.261Z",
       "isNew": true,
       "existing": false
     },
@@ -1015,9 +1015,9 @@
       "description": "🎬 Turn any topic into a finished Zack D Films-style 3D animated short — curiosity-loop script, character sheets, 3D keyframes, Veo 3.1 motion, voiceover, captions & punchy edits, all automated. An agent skill for Claude Code, Codex & other coding agents. Powered by MuAPI + ffmpeg.",
       "url": "https://github.com/Anil-matcha/zack-d-films-ai-video-generator",
       "homepage": null,
-      "stars": 171,
-      "forks": 24,
-      "watchers": 171,
+      "stars": 176,
+      "forks": 25,
+      "watchers": 176,
       "language": "Python",
       "topics": [
         "3d-animation",
@@ -1047,8 +1047,8 @@
         "url": "https://github.com/Anil-matcha"
       },
       "createdAt": "2026-10-06T18:03:49Z",
-      "updatedAt": "2026-12-13T21:57:19Z",
-      "firstSeenAt": "2026-12-13T23:30:57.339Z",
+      "updatedAt": "2026-12-14T19:02:53Z",
+      "firstSeenAt": "2026-12-15T04:28:32.261Z",
       "isNew": true,
       "existing": false
     },
@@ -1060,9 +1060,9 @@
       "description": "Claude Code skill: faceless 9:16 explainer reels in a cut-paper style. Voice-timed scenes, word-by-word captions. Free, local, no API keys.",
       "url": "https://github.com/haiderfarooq3/paper-reel",
       "homepage": "https://haiderfarooq.dev/blog/paper-reel-explainer-reels-in-code",
-      "stars": 168,
+      "stars": 170,
       "forks": 26,
-      "watchers": 168,
+      "watchers": 170,
       "language": "JavaScript",
       "topics": [
         "agent-skills",
@@ -1090,8 +1090,8 @@
         "url": "https://github.com/haiderfarooq3"
       },
       "createdAt": "2026-10-23T15:46:29Z",
-      "updatedAt": "2026-12-12T01:54:09Z",
-      "firstSeenAt": "2026-12-13T23:30:57.339Z",
+      "updatedAt": "2026-12-14T23:38:47Z",
+      "firstSeenAt": "2026-12-15T04:28:32.261Z",
       "isNew": true,
       "existing": false
     },
@@ -1120,8 +1120,8 @@
         "url": "https://github.com/zeative"
       },
       "createdAt": "2026-11-14T15:13:03Z",
-      "updatedAt": "2026-12-13T18:14:05Z",
-      "firstSeenAt": "2026-12-13T23:30:57.339Z",
+      "updatedAt": "2026-12-15T03:46:26Z",
+      "firstSeenAt": "2026-12-15T04:28:32.261Z",
       "isNew": true,
       "existing": false
     },
@@ -1166,7 +1166,7 @@
       },
       "createdAt": "2026-10-11T02:19:12Z",
       "updatedAt": "2026-12-06T01:05:44Z",
-      "firstSeenAt": "2026-12-13T23:30:57.339Z",
+      "firstSeenAt": "2026-12-15T04:28:32.261Z",
       "isNew": true,
       "existing": false
     },
@@ -1178,9 +1178,9 @@
       "description": "InsightCut — AI 图片视频与可编辑剪映草稿工作台：文稿转分镜、图片、配音和字幕，支持 Jianying draft / CapCut draft、MP4 与素材包。",
       "url": "https://github.com/SkyNotSilent/insightcut-jianying-image-video",
       "homepage": "https://skynotsilent.github.io/insightcut-jianying-image-video/",
-      "stars": 126,
+      "stars": 125,
       "forks": 6,
-      "watchers": 126,
+      "watchers": 125,
       "language": "Python",
       "topics": [
         "ai-video",
@@ -1210,8 +1210,8 @@
         "url": "https://github.com/SkyNotSilent"
       },
       "createdAt": "2026-04-14T05:24:48Z",
-      "updatedAt": "2026-12-05T04:56:06Z",
-      "firstSeenAt": "2026-12-13T23:30:57.339Z",
+      "updatedAt": "2026-12-15T04:14:41Z",
+      "firstSeenAt": "2026-12-15T04:28:32.261Z",
       "isNew": true,
       "existing": false
     },
@@ -1244,7 +1244,7 @@
       },
       "createdAt": "2026-10-09T03:01:10Z",
       "updatedAt": "2026-12-11T07:34:34Z",
-      "firstSeenAt": "2026-12-13T23:30:57.339Z",
+      "firstSeenAt": "2026-12-15T04:28:32.261Z",
       "isNew": true,
       "existing": false
     },
@@ -1256,9 +1256,9 @@
       "description": "Claude Code and Codex skill: turn a written brief into a finished, checked MP4. Motion graphics, explainer videos and documentaries, YouTube Shorts, 3D and Blender animation, 82 art forms, talking characters. Also installs brief2motion for animated websites. Free, MIT.",
       "url": "https://github.com/qualixar/brief2mp4",
       "homepage": "https://qualixar.com/learn/guides/brief2mp4-guide",
-      "stars": 122,
-      "forks": 18,
-      "watchers": 122,
+      "stars": 123,
+      "forks": 19,
+      "watchers": 123,
       "language": "Python",
       "topics": [
         "3d",
@@ -1288,8 +1288,8 @@
         "url": "https://github.com/qualixar"
       },
       "createdAt": "2026-11-14T11:57:20Z",
-      "updatedAt": "2026-12-13T22:15:46Z",
-      "firstSeenAt": "2026-12-13T23:30:57.339Z",
+      "updatedAt": "2026-12-14T07:00:06Z",
+      "firstSeenAt": "2026-12-15T04:28:32.261Z",
       "isNew": true,
       "existing": false
     },
@@ -1301,9 +1301,9 @@
       "description": "5,001 animation, motion and image styles with AI prompts, negative prompts and video plans. Free gallery and Claude skill.",
       "url": "https://github.com/shihaanhussain/odysseus",
       "homepage": "https://shihaanhussain.github.io/odysseus/",
-      "stars": 95,
+      "stars": 98,
       "forks": 9,
-      "watchers": 95,
+      "watchers": 98,
       "language": "Python",
       "topics": [
         "ai-art",
@@ -1333,8 +1333,8 @@
         "url": "https://github.com/shihaanhussain"
       },
       "createdAt": "2026-12-03T03:53:33Z",
-      "updatedAt": "2026-12-13T16:02:39Z",
-      "firstSeenAt": "2026-12-13T23:30:57.339Z",
+      "updatedAt": "2026-12-14T20:32:28Z",
+      "firstSeenAt": "2026-12-15T04:28:32.261Z",
       "isNew": true,
       "existing": false
     },
@@ -1365,7 +1365,7 @@
       },
       "createdAt": "2026-11-02T07:19:33Z",
       "updatedAt": "2026-12-12T09:28:04Z",
-      "firstSeenAt": "2026-12-13T23:30:57.339Z",
+      "firstSeenAt": "2026-12-15T04:28:32.261Z",
       "isNew": true,
       "existing": false
     },
@@ -1377,9 +1377,9 @@
       "description": "Explainer reels drawn in code: every move lands on a spoken word, every render is checked. Free and open source, from tein.",
       "url": "https://github.com/sirioberati/showhow",
       "homepage": "https://tein.ai",
-      "stars": 83,
+      "stars": 84,
       "forks": 29,
-      "watchers": 83,
+      "watchers": 84,
       "language": "TypeScript",
       "topics": [
         "canvas",
@@ -1395,8 +1395,8 @@
         "url": "https://github.com/sirioberati"
       },
       "createdAt": "2026-10-29T17:07:14Z",
-      "updatedAt": "2026-12-06T05:25:25Z",
-      "firstSeenAt": "2026-12-13T23:30:57.339Z",
+      "updatedAt": "2026-12-14T23:31:16Z",
+      "firstSeenAt": "2026-12-15T04:28:32.261Z",
       "isNew": true,
       "existing": false
     },
@@ -1431,9 +1431,39 @@
       },
       "createdAt": "2026-02-18T14:44:38Z",
       "updatedAt": "2026-12-07T13:23:27Z",
-      "firstSeenAt": "2026-12-13T23:30:57.339Z",
+      "firstSeenAt": "2026-12-15T04:28:32.261Z",
       "isNew": true,
       "existing": true
+    },
+    {
+      "id": "gh-topic-1442719161",
+      "repoId": 1442719161,
+      "fullName": "howoneai/xiaolin-explainer-packaging",
+      "name": "xiaolin-explainer-packaging",
+      "description": "小Lin说风格讲解视频包装 skill：Remotion 版式组件、关键词计时分镜、混音、逐帧质检、资料检索（非官方）",
+      "url": "https://github.com/howoneai/xiaolin-explainer-packaging",
+      "homepage": null,
+      "stars": 79,
+      "forks": 22,
+      "watchers": 79,
+      "language": "TypeScript",
+      "topics": [
+        "agent-skill",
+        "explainer-video",
+        "manus",
+        "remotion",
+        "video-editing"
+      ],
+      "owner": {
+        "login": "howoneai",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/261429804?v=4",
+        "url": "https://github.com/howoneai"
+      },
+      "createdAt": "2026-11-02T08:47:55Z",
+      "updatedAt": "2026-12-14T09:13:34Z",
+      "firstSeenAt": "2026-12-15T04:28:32.261Z",
+      "isNew": true,
+      "existing": false
     },
     {
       "id": "gh-topic-1312949602",
@@ -1464,37 +1494,7 @@
       },
       "createdAt": "2026-07-26T16:10:45Z",
       "updatedAt": "2026-12-11T16:11:55Z",
-      "firstSeenAt": "2026-12-13T23:30:57.339Z",
-      "isNew": true,
-      "existing": false
-    },
-    {
-      "id": "gh-topic-1442719161",
-      "repoId": 1442719161,
-      "fullName": "howoneai/xiaolin-explainer-packaging",
-      "name": "xiaolin-explainer-packaging",
-      "description": "小Lin说风格讲解视频包装 skill：Remotion 版式组件、关键词计时分镜、混音、逐帧质检、资料检索（非官方）",
-      "url": "https://github.com/howoneai/xiaolin-explainer-packaging",
-      "homepage": null,
-      "stars": 78,
-      "forks": 22,
-      "watchers": 78,
-      "language": "TypeScript",
-      "topics": [
-        "agent-skill",
-        "explainer-video",
-        "manus",
-        "remotion",
-        "video-editing"
-      ],
-      "owner": {
-        "login": "howoneai",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/261429804?v=4",
-        "url": "https://github.com/howoneai"
-      },
-      "createdAt": "2026-11-02T08:47:55Z",
-      "updatedAt": "2026-12-12T07:37:17Z",
-      "firstSeenAt": "2026-12-13T23:30:57.339Z",
+      "firstSeenAt": "2026-12-15T04:28:32.261Z",
       "isNew": true,
       "existing": false
     },
@@ -1506,9 +1506,9 @@
       "description": "卡字 kazi：让 AI 做的讲解动画，画面卡在旁白的关键词上。A skill for AI coding assistants: explainer animations that land on the voice-over's keywords.",
       "url": "https://github.com/syydaniel/kazi",
       "homepage": null,
-      "stars": 73,
+      "stars": 74,
       "forks": 10,
-      "watchers": 73,
+      "watchers": 74,
       "language": "Python",
       "topics": [
         "animation",
@@ -1524,8 +1524,8 @@
         "url": "https://github.com/syydaniel"
       },
       "createdAt": "2026-11-06T05:48:18Z",
-      "updatedAt": "2026-12-13T08:27:35Z",
-      "firstSeenAt": "2026-12-13T23:30:57.339Z",
+      "updatedAt": "2026-12-14T13:57:42Z",
+      "firstSeenAt": "2026-12-15T04:28:32.261Z",
       "isNew": true,
       "existing": false
     },
@@ -1558,7 +1558,7 @@
       },
       "createdAt": "2026-11-03T09:24:43Z",
       "updatedAt": "2026-12-08T21:35:49Z",
-      "firstSeenAt": "2026-12-13T23:30:57.339Z",
+      "firstSeenAt": "2026-12-15T04:28:32.261Z",
       "isNew": true,
       "existing": false
     },
@@ -1592,7 +1592,7 @@
       },
       "createdAt": "2026-07-03T07:41:45Z",
       "updatedAt": "2026-12-06T01:47:45Z",
-      "firstSeenAt": "2026-12-13T23:30:57.339Z",
+      "firstSeenAt": "2026-12-15T04:28:32.261Z",
       "isNew": true,
       "existing": false
     },
@@ -1604,9 +1604,9 @@
       "description": "The open-source NotebookLM alternative with explainer videos. Turns your PDFs, notes, slides and links into drawn videos, guides, audio, quizzes and cited answers, on the AI plan you already have.",
       "url": "https://github.com/Mikiyas-Meles-Assefa/opensourcebook",
       "homepage": "https://opensourcebook.app",
-      "stars": 60,
+      "stars": 61,
       "forks": 16,
-      "watchers": 60,
+      "watchers": 61,
       "language": "TypeScript",
       "topics": [
         "ai",
@@ -1636,8 +1636,8 @@
         "url": "https://github.com/Mikiyas-Meles-Assefa"
       },
       "createdAt": "2026-11-24T07:28:53Z",
-      "updatedAt": "2026-12-12T21:01:09Z",
-      "firstSeenAt": "2026-12-13T23:30:57.339Z",
+      "updatedAt": "2026-12-14T11:34:49Z",
+      "firstSeenAt": "2026-12-15T04:28:32.261Z",
       "isNew": true,
       "existing": false
     },
@@ -1670,7 +1670,7 @@
       },
       "createdAt": "2026-11-08T06:10:20Z",
       "updatedAt": "2026-12-13T06:26:47Z",
-      "firstSeenAt": "2026-12-13T23:30:57.339Z",
+      "firstSeenAt": "2026-12-15T04:28:32.261Z",
       "isNew": true,
       "existing": false
     },
@@ -1715,7 +1715,52 @@
       },
       "createdAt": "2026-09-28T18:22:24Z",
       "updatedAt": "2026-12-12T10:12:04Z",
-      "firstSeenAt": "2026-12-13T23:30:57.339Z",
+      "firstSeenAt": "2026-12-15T04:28:32.261Z",
+      "isNew": true,
+      "existing": false
+    },
+    {
+      "id": "gh-topic-1451150839",
+      "repoId": 1451150839,
+      "fullName": "SyedBahjat/claude-stickman-shorts",
+      "name": "claude-stickman-shorts",
+      "description": "Claude Code skill that makes stick-figure 'You Decide' story shorts and clones ANY video format (explainers, top-10s, quizzes, stories, long-form) for YouTube Shorts, TikTok & Reels. Script, animation, AI voices, captions, copyright-free SFX. Remotion.",
+      "url": "https://github.com/SyedBahjat/claude-stickman-shorts",
+      "homepage": "https://www.youtube.com/@ForgottenEarthYT",
+      "stars": 54,
+      "forks": 7,
+      "watchers": 54,
+      "language": "TypeScript",
+      "topics": [
+        "ai-video",
+        "animation",
+        "anthropic",
+        "choose-your-own-adventure",
+        "claude-code",
+        "claude-code-plugin",
+        "claude-skill",
+        "explainer-video",
+        "faceless-youtube",
+        "instagram-reels",
+        "remotion",
+        "stick-figure",
+        "stickman",
+        "storytelling",
+        "text-to-video",
+        "tiktok",
+        "tts",
+        "video-cloning",
+        "video-generation",
+        "youtube-shorts"
+      ],
+      "owner": {
+        "login": "SyedBahjat",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/170649185?v=4",
+        "url": "https://github.com/SyedBahjat"
+      },
+      "createdAt": "2026-11-09T09:11:15Z",
+      "updatedAt": "2026-12-14T20:31:39Z",
+      "firstSeenAt": "2026-12-15T04:28:32.261Z",
       "isNew": true,
       "existing": false
     },
@@ -1748,53 +1793,8 @@
         "url": "https://github.com/heptameta"
       },
       "createdAt": "2026-10-14T11:28:04Z",
-      "updatedAt": "2026-12-13T13:57:22Z",
-      "firstSeenAt": "2026-12-13T23:30:57.339Z",
-      "isNew": true,
-      "existing": false
-    },
-    {
-      "id": "gh-topic-1451150839",
-      "repoId": 1451150839,
-      "fullName": "SyedBahjat/claude-stickman-shorts",
-      "name": "claude-stickman-shorts",
-      "description": "Claude Code skill that makes stick-figure 'You Decide' story shorts and clones ANY video format (explainers, top-10s, quizzes, stories, long-form) for YouTube Shorts, TikTok & Reels. Script, animation, AI voices, captions, copyright-free SFX. Remotion.",
-      "url": "https://github.com/SyedBahjat/claude-stickman-shorts",
-      "homepage": "https://www.youtube.com/@ForgottenEarthYT",
-      "stars": 52,
-      "forks": 7,
-      "watchers": 52,
-      "language": "TypeScript",
-      "topics": [
-        "ai-video",
-        "animation",
-        "anthropic",
-        "choose-your-own-adventure",
-        "claude-code",
-        "claude-code-plugin",
-        "claude-skill",
-        "explainer-video",
-        "faceless-youtube",
-        "instagram-reels",
-        "remotion",
-        "stick-figure",
-        "stickman",
-        "storytelling",
-        "text-to-video",
-        "tiktok",
-        "tts",
-        "video-cloning",
-        "video-generation",
-        "youtube-shorts"
-      ],
-      "owner": {
-        "login": "SyedBahjat",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/170649185?v=4",
-        "url": "https://github.com/SyedBahjat"
-      },
-      "createdAt": "2026-11-09T09:11:15Z",
-      "updatedAt": "2026-12-13T20:24:46Z",
-      "firstSeenAt": "2026-12-13T23:30:57.339Z",
+      "updatedAt": "2026-12-14T01:54:27Z",
+      "firstSeenAt": "2026-12-15T04:28:32.261Z",
       "isNew": true,
       "existing": false
     },
@@ -1806,9 +1806,9 @@
       "description": "Build Kurzgesagt-quality animated explainer videos as one self-contained HTML file — GSAP choreography patterns, YouTube-retention method, overlap auditor, ElevenLabs VO pipeline. Claude Code skills + standalone tools. MIT.",
       "url": "https://github.com/BusyBee3333/animated-explainer-skills",
       "homepage": null,
-      "stars": 49,
+      "stars": 50,
       "forks": 17,
-      "watchers": 49,
+      "watchers": 50,
       "language": "HTML",
       "topics": [
         "animated-explainer",
@@ -1826,8 +1826,8 @@
         "url": "https://github.com/BusyBee3333"
       },
       "createdAt": "2026-07-13T08:55:33Z",
-      "updatedAt": "2026-12-12T10:15:19Z",
-      "firstSeenAt": "2026-12-13T23:30:57.339Z",
+      "updatedAt": "2026-12-14T13:59:38Z",
+      "firstSeenAt": "2026-12-15T04:28:32.261Z",
       "isNew": true,
       "existing": false
     },
@@ -1839,9 +1839,9 @@
       "description": "Vibe 知识大赏（vibe knowledge）风格知识科普短片 Skill：Canvas 逐帧 + Playwright + ffmpeg，一键出 134 秒无旁白双语字幕视频。含互动式反常识开场模板、100 条爆款样本与 25 个选题。",
       "url": "https://github.com/wchhywizd/vibe-knowledge-interactive",
       "homepage": null,
-      "stars": 48,
+      "stars": 49,
       "forks": 9,
-      "watchers": 48,
+      "watchers": 49,
       "language": "HTML",
       "topics": [
         "agent-skill",
@@ -1864,8 +1864,8 @@
         "url": "https://github.com/wchhywizd"
       },
       "createdAt": "2026-10-21T03:12:55Z",
-      "updatedAt": "2026-12-11T12:49:16Z",
-      "firstSeenAt": "2026-12-13T23:30:57.339Z",
+      "updatedAt": "2026-12-14T08:12:43Z",
+      "firstSeenAt": "2026-12-15T04:28:32.261Z",
       "isNew": true,
       "existing": false
     },
@@ -1877,9 +1877,9 @@
       "description": "Animated map skills for AI coding agents — draw routes, zoom-to-location, and data-driven map animations rendered to video.",
       "url": "https://github.com/iart-ai/map-animation-skills",
       "homepage": "https://www.iart.ai/skills#map-animation-skills",
-      "stars": 42,
+      "stars": 44,
       "forks": 11,
-      "watchers": 42,
+      "watchers": 44,
       "language": "HTML",
       "topics": [
         "agent-skills",
@@ -1904,8 +1904,8 @@
         "url": "https://github.com/iart-ai"
       },
       "createdAt": "2026-06-22T07:40:10Z",
-      "updatedAt": "2026-12-13T19:15:40Z",
-      "firstSeenAt": "2026-12-13T23:30:57.339Z",
+      "updatedAt": "2026-12-14T21:03:38Z",
+      "firstSeenAt": "2026-12-15T04:28:32.261Z",
       "isNew": true,
       "existing": false
     }
