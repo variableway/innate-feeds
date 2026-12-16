@@ -1,6 +1,6 @@
 {
   "topic": "manim",
-  "fetchedAt": "2026-12-15T04:28:46.993Z",
+  "fetchedAt": "2026-12-16T03:29:49.339Z",
   "count": 50,
   "newCount": 47,
   "existingCount": 3,
@@ -13,9 +13,9 @@
       "description": "A community-maintained Python framework for creating mathematical animations. ",
       "url": "https://github.com/ManimCommunity/manim",
       "homepage": "https://www.manim.community",
-      "stars": 44136,
-      "forks": 3625,
-      "watchers": 44136,
+      "stars": 44210,
+      "forks": 3644,
+      "watchers": 44210,
       "language": "Python",
       "topics": [
         "animations",
@@ -30,8 +30,8 @@
         "url": "https://github.com/ManimCommunity"
       },
       "createdAt": "2020-05-19T02:37:13Z",
-      "updatedAt": "2026-12-15T04:09:21Z",
-      "firstSeenAt": "2026-12-15T04:28:46.993Z",
+      "updatedAt": "2026-12-16T03:15:47Z",
+      "firstSeenAt": "2026-12-16T03:29:49.339Z",
       "isNew": true,
       "existing": false
     },
@@ -43,9 +43,9 @@
       "description": "The visual layer for Git in your own repos: simulate, record, replay, audit, and share entire Git workflows, wherever you or your agents run them.",
       "url": "https://github.com/initialcommit-com/git-sim",
       "homepage": "https://initialcommit.com/tools/git-sim",
-      "stars": 4711,
+      "stars": 4713,
       "forks": 127,
-      "watchers": 4711,
+      "watchers": 4713,
       "language": "Python",
       "topics": [
         "developer-tools",
@@ -74,8 +74,8 @@
         "url": "https://github.com/initialcommit-com"
       },
       "createdAt": "2022-10-18T15:36:17Z",
-      "updatedAt": "2026-12-14T16:13:45Z",
-      "firstSeenAt": "2026-12-15T04:28:46.993Z",
+      "updatedAt": "2026-12-15T23:35:23Z",
+      "firstSeenAt": "2026-12-16T03:29:49.339Z",
       "isNew": true,
       "existing": false
     },
@@ -105,7 +105,7 @@
       },
       "createdAt": "2022-02-02T19:26:55Z",
       "updatedAt": "2026-12-13T08:47:31Z",
-      "firstSeenAt": "2026-12-15T04:28:46.993Z",
+      "firstSeenAt": "2026-12-16T03:29:49.339Z",
       "isNew": true,
       "existing": false
     },
@@ -117,9 +117,9 @@
       "description": "56 open-source skills that teach your AI coding agent to make motion graphics, animation & video — kinetic typography, data-viz, explainers, TikTok/Reels, WebGL, Manim. 19 installable packs. By iart.ai, the AI motion agent.",
       "url": "https://github.com/iart-ai/motion-skills",
       "homepage": "https://www.iart.ai/skills",
-      "stars": 3118,
-      "forks": 363,
-      "watchers": 3118,
+      "stars": 3178,
+      "forks": 368,
+      "watchers": 3178,
       "language": "JavaScript",
       "topics": [
         "agent-skills",
@@ -149,8 +149,53 @@
         "url": "https://github.com/iart-ai"
       },
       "createdAt": "2026-06-22T12:40:08Z",
-      "updatedAt": "2026-12-15T04:15:15Z",
-      "firstSeenAt": "2026-12-15T04:28:46.993Z",
+      "updatedAt": "2026-12-16T03:23:54Z",
+      "firstSeenAt": "2026-12-16T03:29:49.339Z",
+      "isNew": true,
+      "existing": false
+    },
+    {
+      "id": "gh-topic-1485695793",
+      "repoId": 1485695793,
+      "fullName": "doorlessai/explainer-video",
+      "name": "explainer-video",
+      "description": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor.",
+      "url": "https://github.com/doorlessai/explainer-video",
+      "homepage": "https://doorlessai.github.io/explainer-video/",
+      "stars": 1917,
+      "forks": 264,
+      "watchers": 1917,
+      "language": "HTML",
+      "topics": [
+        "agent-skills",
+        "claude-code",
+        "claude-skills",
+        "code-animation",
+        "codex",
+        "codex-skill",
+        "cursor",
+        "data-visualization",
+        "explainer-video",
+        "faceless-youtube",
+        "google-antigravity",
+        "manim",
+        "mcp-server",
+        "motion-graphics",
+        "product-launch",
+        "remotion",
+        "threejs",
+        "video-generation",
+        "webgl",
+        "youtube-automation"
+      ],
+      "owner": {
+        "login": "doorlessai",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/368850227?v=4",
+        "url": "https://github.com/doorlessai"
+      },
+      "createdAt": "2026-12-06T11:32:02Z",
+      "updatedAt": "2026-12-16T03:28:42Z",
+      "firstSeenAt": "2026-12-16T03:29:49.339Z",
       "isNew": true,
       "existing": false
     },
@@ -162,9 +207,9 @@
       "description": "Official Repo for \"TheoremExplainAgent: Towards Video-based Multimodal Explanations for LLM Theorem Understanding\" [ACL 2025 oral]",
       "url": "https://github.com/TIGER-AI-Lab/TheoremExplainAgent",
       "homepage": "https://tiger-ai-lab.github.io/TheoremExplainAgent/",
-      "stars": 1529,
+      "stars": 1530,
       "forks": 204,
-      "watchers": 1529,
+      "watchers": 1530,
       "language": "Python",
       "topics": [
         "llm-agents",
@@ -179,8 +224,8 @@
         "url": "https://github.com/TIGER-AI-Lab"
       },
       "createdAt": "2025-02-16T23:12:20Z",
-      "updatedAt": "2026-12-12T15:03:41Z",
-      "firstSeenAt": "2026-12-15T04:28:46.993Z",
+      "updatedAt": "2026-12-15T18:20:29Z",
+      "firstSeenAt": "2026-12-16T03:29:49.339Z",
       "isNew": true,
       "existing": true
     },
@@ -208,7 +253,7 @@
       },
       "createdAt": "2019-08-24T14:06:47Z",
       "updatedAt": "2026-12-12T13:17:06Z",
-      "firstSeenAt": "2026-12-15T04:28:46.993Z",
+      "firstSeenAt": "2026-12-16T03:29:49.339Z",
       "isNew": true,
       "existing": false
     },
@@ -239,7 +284,7 @@
       },
       "createdAt": "2022-07-12T06:56:38Z",
       "updatedAt": "2026-12-12T13:17:08Z",
-      "firstSeenAt": "2026-12-15T04:28:46.993Z",
+      "firstSeenAt": "2026-12-16T03:29:49.339Z",
       "isNew": true,
       "existing": false
     },
@@ -251,9 +296,9 @@
       "description": "🎨 GPT for video generation ⚡️",
       "url": "https://github.com/marcelo-earth/generative-manim",
       "homepage": "https://animo.video/",
-      "stars": 952,
+      "stars": 953,
       "forks": 141,
-      "watchers": 952,
+      "watchers": 953,
       "language": "Python",
       "topics": [
         "2d",
@@ -277,55 +322,10 @@
         "url": "https://github.com/marcelo-earth"
       },
       "createdAt": "2023-03-20T12:54:22Z",
-      "updatedAt": "2026-12-15T02:54:08Z",
-      "firstSeenAt": "2026-12-15T04:28:46.993Z",
+      "updatedAt": "2026-12-15T14:28:54Z",
+      "firstSeenAt": "2026-12-16T03:29:49.339Z",
       "isNew": true,
       "existing": true
-    },
-    {
-      "id": "gh-topic-1485695793",
-      "repoId": 1485695793,
-      "fullName": "doorlessai/explainer-video",
-      "name": "explainer-video",
-      "description": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor.",
-      "url": "https://github.com/doorlessai/explainer-video",
-      "homepage": "https://doorlessai.github.io/explainer-video/",
-      "stars": 864,
-      "forks": 118,
-      "watchers": 864,
-      "language": "HTML",
-      "topics": [
-        "agent-skills",
-        "claude-code",
-        "claude-skills",
-        "code-animation",
-        "codex",
-        "codex-skill",
-        "cursor",
-        "data-visualization",
-        "explainer-video",
-        "faceless-youtube",
-        "google-antigravity",
-        "manim",
-        "mcp-server",
-        "motion-graphics",
-        "product-launch",
-        "remotion",
-        "threejs",
-        "video-generation",
-        "webgl",
-        "youtube-automation"
-      ],
-      "owner": {
-        "login": "doorlessai",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/368850227?v=4",
-        "url": "https://github.com/doorlessai"
-      },
-      "createdAt": "2026-12-06T11:32:02Z",
-      "updatedAt": "2026-12-15T04:26:59Z",
-      "firstSeenAt": "2026-12-15T04:28:46.993Z",
-      "isNew": true,
-      "existing": false
     },
     {
       "id": "gh-topic-164268214",
@@ -335,9 +335,9 @@
       "description": "A tutorial for manim, a mathematical animation engine made by 3b1b",
       "url": "https://github.com/malhotra5/Manim-Tutorial",
       "homepage": null,
-      "stars": 833,
+      "stars": 834,
       "forks": 98,
-      "watchers": 833,
+      "watchers": 834,
       "language": "Python",
       "topics": [
         "3b1b",
@@ -354,8 +354,8 @@
         "url": "https://github.com/malhotra5"
       },
       "createdAt": "2019-01-06T02:20:51Z",
-      "updatedAt": "2026-12-13T12:40:06Z",
-      "firstSeenAt": "2026-12-15T04:28:46.993Z",
+      "updatedAt": "2026-12-15T21:08:04Z",
+      "firstSeenAt": "2026-12-16T03:29:49.339Z",
       "isNew": true,
       "existing": false
     },
@@ -384,7 +384,7 @@
       },
       "createdAt": "2024-11-13T07:23:29Z",
       "updatedAt": "2026-12-14T01:18:32Z",
-      "firstSeenAt": "2026-12-15T04:28:46.993Z",
+      "firstSeenAt": "2026-12-16T03:29:49.339Z",
       "isNew": true,
       "existing": false
     },
@@ -419,7 +419,7 @@
       },
       "createdAt": "2018-09-09T20:05:44Z",
       "updatedAt": "2026-12-13T15:06:13Z",
-      "firstSeenAt": "2026-12-15T04:28:46.993Z",
+      "firstSeenAt": "2026-12-16T03:29:49.339Z",
       "isNew": true,
       "existing": false
     },
@@ -450,7 +450,7 @@
       },
       "createdAt": "2021-11-26T19:50:51Z",
       "updatedAt": "2026-12-12T14:18:17Z",
-      "firstSeenAt": "2026-12-15T04:28:46.993Z",
+      "firstSeenAt": "2026-12-16T03:29:49.339Z",
       "isNew": true,
       "existing": false
     },
@@ -488,7 +488,7 @@
       },
       "createdAt": "2026-01-23T04:21:48Z",
       "updatedAt": "2026-12-14T17:21:39Z",
-      "firstSeenAt": "2026-12-15T04:28:46.993Z",
+      "firstSeenAt": "2026-12-16T03:29:49.339Z",
       "isNew": true,
       "existing": false
     },
@@ -501,7 +501,7 @@
       "url": "https://github.com/manim-kindergarten/manim_sandbox",
       "homepage": null,
       "stars": 514,
-      "forks": 84,
+      "forks": 83,
       "watchers": 514,
       "language": "Python",
       "topics": [
@@ -518,7 +518,7 @@
       },
       "createdAt": "2020-03-06T13:42:32Z",
       "updatedAt": "2026-11-25T07:31:47Z",
-      "firstSeenAt": "2026-12-15T04:28:46.993Z",
+      "firstSeenAt": "2026-12-16T03:29:49.339Z",
       "isNew": true,
       "existing": false
     },
@@ -544,7 +544,7 @@
       },
       "createdAt": "2021-06-29T07:09:15Z",
       "updatedAt": "2026-12-12T13:17:32Z",
-      "firstSeenAt": "2026-12-15T04:28:46.993Z",
+      "firstSeenAt": "2026-12-16T03:29:49.339Z",
       "isNew": true,
       "existing": false
     },
@@ -589,7 +589,7 @@
       },
       "createdAt": "2026-09-28T15:16:41Z",
       "updatedAt": "2026-12-12T10:08:45Z",
-      "firstSeenAt": "2026-12-15T04:28:46.993Z",
+      "firstSeenAt": "2026-12-16T03:29:49.339Z",
       "isNew": true,
       "existing": false
     },
@@ -622,7 +622,7 @@
       },
       "createdAt": "2022-10-13T09:50:48Z",
       "updatedAt": "2026-12-15T03:29:31Z",
-      "firstSeenAt": "2026-12-15T04:28:46.993Z",
+      "firstSeenAt": "2026-12-16T03:29:49.339Z",
       "isNew": true,
       "existing": false
     },
@@ -651,7 +651,7 @@
       },
       "createdAt": "2020-02-17T06:14:26Z",
       "updatedAt": "2026-12-12T13:17:44Z",
-      "firstSeenAt": "2026-12-15T04:28:46.993Z",
+      "firstSeenAt": "2026-12-16T03:29:49.339Z",
       "isNew": true,
       "existing": false
     },
@@ -663,9 +663,9 @@
       "description": "SKILL.md for creating animations with Manim. ",
       "url": "https://github.com/Yusuke710/manim-skill",
       "homepage": "https://manimate.ai",
-      "stars": 244,
+      "stars": 245,
       "forks": 27,
-      "watchers": 244,
+      "watchers": 245,
       "language": "HTML",
       "topics": [
         "3b1b",
@@ -686,8 +686,8 @@
         "url": "https://github.com/Yusuke710"
       },
       "createdAt": "2026-01-14T21:04:31Z",
-      "updatedAt": "2026-12-14T21:40:46Z",
-      "firstSeenAt": "2026-12-15T04:28:46.993Z",
+      "updatedAt": "2026-12-15T13:47:28Z",
+      "firstSeenAt": "2026-12-16T03:29:49.339Z",
       "isNew": true,
       "existing": false
     },
@@ -717,7 +717,7 @@
       },
       "createdAt": "2020-06-27T04:51:47Z",
       "updatedAt": "2026-12-02T15:32:54Z",
-      "firstSeenAt": "2026-12-15T04:28:46.993Z",
+      "firstSeenAt": "2026-12-16T03:29:49.339Z",
       "isNew": true,
       "existing": false
     },
@@ -729,9 +729,9 @@
       "description": "Claude Opus 5.5 video prompts for motion graphics, explainers, 3D scenes and interactive demos. Browse by use case, with previews, required inputs and tools.",
       "url": "https://github.com/LeaddeOpenLab/awesome-opus-5-5-video-prompts",
       "homepage": "https://leaddeopenlab.github.io/awesome-opus-5-5-video-prompts/",
-      "stars": 208,
+      "stars": 210,
       "forks": 28,
-      "watchers": 208,
+      "watchers": 210,
       "language": "JavaScript",
       "topics": [
         "ai-agents",
@@ -757,8 +757,8 @@
         "url": "https://github.com/LeaddeOpenLab"
       },
       "createdAt": "2026-09-28T03:34:01Z",
-      "updatedAt": "2026-12-14T12:19:26Z",
-      "firstSeenAt": "2026-12-15T04:28:46.993Z",
+      "updatedAt": "2026-12-15T10:58:34Z",
+      "firstSeenAt": "2026-12-16T03:29:49.339Z",
       "isNew": true,
       "existing": false
     },
@@ -787,7 +787,7 @@
       },
       "createdAt": "2024-12-22T09:22:06Z",
       "updatedAt": "2026-09-20T18:05:43Z",
-      "firstSeenAt": "2026-12-15T04:28:46.993Z",
+      "firstSeenAt": "2026-12-16T03:29:49.339Z",
       "isNew": true,
       "existing": false
     },
@@ -816,7 +816,7 @@
       },
       "createdAt": "2019-05-22T14:18:39Z",
       "updatedAt": "2026-10-17T08:59:20Z",
-      "firstSeenAt": "2026-12-15T04:28:46.993Z",
+      "firstSeenAt": "2026-12-16T03:29:49.339Z",
       "isNew": true,
       "existing": false
     },
@@ -846,7 +846,7 @@
       },
       "createdAt": "2018-11-25T01:18:00Z",
       "updatedAt": "2026-12-07T08:18:12Z",
-      "firstSeenAt": "2026-12-15T04:28:46.993Z",
+      "firstSeenAt": "2026-12-16T03:29:49.339Z",
       "isNew": true,
       "existing": false
     },
@@ -877,7 +877,7 @@
       },
       "createdAt": "2021-11-18T07:06:26Z",
       "updatedAt": "2026-12-13T09:02:28Z",
-      "firstSeenAt": "2026-12-15T04:28:46.993Z",
+      "firstSeenAt": "2026-12-16T03:29:49.339Z",
       "isNew": true,
       "existing": true
     },
@@ -907,7 +907,7 @@
       },
       "createdAt": "2020-01-04T08:07:25Z",
       "updatedAt": "2026-11-13T15:06:29Z",
-      "firstSeenAt": "2026-12-15T04:28:46.993Z",
+      "firstSeenAt": "2026-12-16T03:29:49.339Z",
       "isNew": true,
       "existing": false
     },
@@ -936,7 +936,7 @@
       },
       "createdAt": "2020-05-12T15:45:13Z",
       "updatedAt": "2026-12-06T04:02:44Z",
-      "firstSeenAt": "2026-12-15T04:28:46.993Z",
+      "firstSeenAt": "2026-12-16T03:29:49.339Z",
       "isNew": true,
       "existing": false
     },
@@ -967,7 +967,7 @@
       },
       "createdAt": "2021-02-14T11:40:15Z",
       "updatedAt": "2026-10-12T21:45:38Z",
-      "firstSeenAt": "2026-12-15T04:28:46.993Z",
+      "firstSeenAt": "2026-12-16T03:29:49.339Z",
       "isNew": true,
       "existing": false
     },
@@ -998,7 +998,7 @@
       },
       "createdAt": "2021-04-08T20:38:38Z",
       "updatedAt": "2026-10-15T08:32:57Z",
-      "firstSeenAt": "2026-12-15T04:28:46.993Z",
+      "firstSeenAt": "2026-12-16T03:29:49.339Z",
       "isNew": true,
       "existing": false
     },
@@ -1031,7 +1031,7 @@
       },
       "createdAt": "2026-11-01T14:58:12Z",
       "updatedAt": "2026-12-13T11:06:16Z",
-      "firstSeenAt": "2026-12-15T04:28:46.993Z",
+      "firstSeenAt": "2026-12-16T03:29:49.339Z",
       "isNew": true,
       "existing": false
     },
@@ -1066,7 +1066,7 @@
       },
       "createdAt": "2025-01-28T22:13:55Z",
       "updatedAt": "2026-12-09T12:21:28Z",
-      "firstSeenAt": "2026-12-15T04:28:46.993Z",
+      "firstSeenAt": "2026-12-16T03:29:49.339Z",
       "isNew": true,
       "existing": false
     },
@@ -1079,7 +1079,7 @@
       "url": "https://github.com/qualixar/brief2mp4",
       "homepage": "https://qualixar.com/learn/guides/brief2mp4-guide",
       "stars": 123,
-      "forks": 19,
+      "forks": 20,
       "watchers": 123,
       "language": "Python",
       "topics": [
@@ -1110,8 +1110,8 @@
         "url": "https://github.com/qualixar"
       },
       "createdAt": "2026-11-14T11:57:20Z",
-      "updatedAt": "2026-12-14T07:00:06Z",
-      "firstSeenAt": "2026-12-15T04:28:46.993Z",
+      "updatedAt": "2026-12-15T23:09:24Z",
+      "firstSeenAt": "2026-12-16T03:29:49.339Z",
       "isNew": true,
       "existing": false
     },
@@ -1140,7 +1140,7 @@
       },
       "createdAt": "2021-04-14T10:29:30Z",
       "updatedAt": "2026-11-02T01:47:31Z",
-      "firstSeenAt": "2026-12-15T04:28:46.993Z",
+      "firstSeenAt": "2026-12-16T03:29:49.339Z",
       "isNew": true,
       "existing": false
     },
@@ -1169,7 +1169,7 @@
       },
       "createdAt": "2019-01-27T04:55:28Z",
       "updatedAt": "2026-10-09T01:08:51Z",
-      "firstSeenAt": "2026-12-15T04:28:46.993Z",
+      "firstSeenAt": "2026-12-16T03:29:49.339Z",
       "isNew": true,
       "existing": false
     },
@@ -1199,7 +1199,7 @@
       },
       "createdAt": "2023-09-10T00:41:42Z",
       "updatedAt": "2026-10-20T12:47:12Z",
-      "firstSeenAt": "2026-12-15T04:28:46.993Z",
+      "firstSeenAt": "2026-12-16T03:29:49.339Z",
       "isNew": true,
       "existing": false
     },
@@ -1230,7 +1230,7 @@
       },
       "createdAt": "2024-08-30T19:24:53Z",
       "updatedAt": "2026-12-01T02:19:13Z",
-      "firstSeenAt": "2026-12-15T04:28:46.993Z",
+      "firstSeenAt": "2026-12-16T03:29:49.339Z",
       "isNew": true,
       "existing": false
     },
@@ -1258,7 +1258,7 @@
       },
       "createdAt": "2022-11-23T19:30:43Z",
       "updatedAt": "2026-11-10T09:31:06Z",
-      "firstSeenAt": "2026-12-15T04:28:46.993Z",
+      "firstSeenAt": "2026-12-16T03:29:49.339Z",
       "isNew": true,
       "existing": false
     },
@@ -1284,7 +1284,7 @@
       },
       "createdAt": "2024-07-27T15:52:32Z",
       "updatedAt": "2026-12-08T23:49:47Z",
-      "firstSeenAt": "2026-12-15T04:28:46.993Z",
+      "firstSeenAt": "2026-12-16T03:29:49.339Z",
       "isNew": true,
       "existing": false
     },
@@ -1319,7 +1319,7 @@
       },
       "createdAt": "2022-11-21T06:17:34Z",
       "updatedAt": "2026-12-08T07:23:39Z",
-      "firstSeenAt": "2026-12-15T04:28:46.993Z",
+      "firstSeenAt": "2026-12-16T03:29:49.339Z",
       "isNew": true,
       "existing": false
     },
@@ -1331,9 +1331,9 @@
       "description": "Transform research papers and mathematical concepts into stunning visual explanations (using the manim engine), powered by AI",
       "url": "https://github.com/HyperCluster-Tech/manimator",
       "homepage": null,
-      "stars": 77,
-      "forks": 16,
-      "watchers": 77,
+      "stars": 76,
+      "forks": 17,
+      "watchers": 76,
       "language": "Python",
       "topics": [
         "animation",
@@ -1346,8 +1346,8 @@
         "url": "https://github.com/HyperCluster-Tech"
       },
       "createdAt": "2025-01-05T06:45:38Z",
-      "updatedAt": "2026-12-14T19:01:23Z",
-      "firstSeenAt": "2026-12-15T04:28:46.993Z",
+      "updatedAt": "2026-12-15T10:08:48Z",
+      "firstSeenAt": "2026-12-16T03:29:49.339Z",
       "isNew": true,
       "existing": false
     },
@@ -1380,7 +1380,7 @@
       },
       "createdAt": "2021-03-01T01:06:46Z",
       "updatedAt": "2026-11-23T04:35:30Z",
-      "firstSeenAt": "2026-12-15T04:28:46.993Z",
+      "firstSeenAt": "2026-12-16T03:29:49.339Z",
       "isNew": true,
       "existing": false
     },
@@ -1412,7 +1412,7 @@
       },
       "createdAt": "2026-03-17T21:10:03Z",
       "updatedAt": "2026-12-14T17:52:31Z",
-      "firstSeenAt": "2026-12-15T04:28:46.993Z",
+      "firstSeenAt": "2026-12-16T03:29:49.339Z",
       "isNew": true,
       "existing": false
     },
@@ -1445,7 +1445,7 @@
       },
       "createdAt": "2025-03-13T15:10:16Z",
       "updatedAt": "2026-11-15T23:56:10Z",
-      "firstSeenAt": "2026-12-15T04:28:46.993Z",
+      "firstSeenAt": "2026-12-16T03:29:49.339Z",
       "isNew": true,
       "existing": false
     },
@@ -1490,7 +1490,7 @@
       },
       "createdAt": "2026-06-11T20:58:23Z",
       "updatedAt": "2026-12-12T22:52:33Z",
-      "firstSeenAt": "2026-12-15T04:28:46.993Z",
+      "firstSeenAt": "2026-12-16T03:29:49.339Z",
       "isNew": true,
       "existing": false
     },
@@ -1519,7 +1519,7 @@
       },
       "createdAt": "2025-08-29T15:14:22Z",
       "updatedAt": "2026-11-15T17:18:11Z",
-      "firstSeenAt": "2026-12-15T04:28:46.993Z",
+      "firstSeenAt": "2026-12-16T03:29:49.339Z",
       "isNew": true,
       "existing": false
     },
@@ -1564,7 +1564,7 @@
       },
       "createdAt": "2026-09-28T18:22:24Z",
       "updatedAt": "2026-12-12T10:12:04Z",
-      "firstSeenAt": "2026-12-15T04:28:46.993Z",
+      "firstSeenAt": "2026-12-16T03:29:49.339Z",
       "isNew": true,
       "existing": false
     },
@@ -1598,7 +1598,7 @@
       },
       "createdAt": "2020-12-13T19:49:25Z",
       "updatedAt": "2026-09-24T16:48:50Z",
-      "firstSeenAt": "2026-12-15T04:28:46.993Z",
+      "firstSeenAt": "2026-12-16T03:29:49.339Z",
       "isNew": true,
       "existing": false
     },
@@ -1624,7 +1624,7 @@
       },
       "createdAt": "2021-07-17T12:29:44Z",
       "updatedAt": "2026-12-07T21:15:58Z",
-      "firstSeenAt": "2026-12-15T04:28:46.993Z",
+      "firstSeenAt": "2026-12-16T03:29:49.339Z",
       "isNew": true,
       "existing": false
     },
@@ -1658,7 +1658,7 @@
       },
       "createdAt": "2026-10-14T11:28:04Z",
       "updatedAt": "2026-12-14T01:54:27Z",
-      "firstSeenAt": "2026-12-15T04:28:46.993Z",
+      "firstSeenAt": "2026-12-16T03:29:49.339Z",
       "isNew": true,
       "existing": false
     }
