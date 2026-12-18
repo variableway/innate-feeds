@@ -1,6 +1,6 @@
 {
   "topic": "code-review",
-  "fetchedAt": "2026-12-17T14:57:28.483Z",
+  "fetchedAt": "2026-12-18T14:46:06.341Z",
   "count": 50,
   "newCount": 38,
   "existingCount": 12,
@@ -13,9 +13,9 @@
       "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
       "url": "https://github.com/garrytan/gstack",
       "homepage": null,
-      "stars": 144569,
-      "forks": 21449,
-      "watchers": 144569,
+      "stars": 144778,
+      "forks": 21467,
+      "watchers": 144778,
       "language": "TypeScript",
       "topics": [
         "agent-skills",
@@ -30,8 +30,8 @@
         "url": "https://github.com/garrytan"
       },
       "createdAt": "2026-03-11T21:22:45Z",
-      "updatedAt": "2026-12-17T14:57:12Z",
-      "firstSeenAt": "2026-12-17T14:57:28.483Z",
+      "updatedAt": "2026-12-18T14:37:25Z",
+      "firstSeenAt": "2026-12-18T14:46:06.341Z",
       "isNew": true,
       "existing": true
     },
@@ -43,9 +43,9 @@
       "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
       "url": "https://github.com/alibaba/open-code-review",
       "homepage": "https://open-codereview.ai",
-      "stars": 59571,
-      "forks": 4719,
-      "watchers": 59571,
+      "stars": 59622,
+      "forks": 4718,
+      "watchers": 59622,
       "language": "Go",
       "topics": [
         "agent",
@@ -61,8 +61,8 @@
         "url": "https://github.com/alibaba"
       },
       "createdAt": "2026-05-18T02:16:36Z",
-      "updatedAt": "2026-12-17T14:40:22Z",
-      "firstSeenAt": "2026-12-17T14:57:28.483Z",
+      "updatedAt": "2026-12-18T13:54:46Z",
+      "firstSeenAt": "2026-12-18T14:46:06.341Z",
       "isNew": true,
       "existing": true
     },
@@ -74,9 +74,9 @@
       "description": "Local-first code intelligence graph for MCP and CLI. Builds a persistent map of your codebase so AI coding tools read only what matters, with benchmarked context reductions on reviews and large-repo workflows.",
       "url": "https://github.com/tirth8205/code-review-graph",
       "homepage": "https://code-review-graph.com",
-      "stars": 33194,
-      "forks": 3026,
-      "watchers": 33194,
+      "stars": 33207,
+      "forks": 3029,
+      "watchers": 33207,
       "language": "Python",
       "topics": [
         "ai-coding",
@@ -98,8 +98,8 @@
         "url": "https://github.com/tirth8205"
       },
       "createdAt": "2026-02-26T17:25:13Z",
-      "updatedAt": "2026-12-17T14:34:13Z",
-      "firstSeenAt": "2026-12-17T14:57:28.483Z",
+      "updatedAt": "2026-12-18T11:55:10Z",
+      "firstSeenAt": "2026-12-18T14:46:06.341Z",
       "isNew": true,
       "existing": true
     },
@@ -111,9 +111,9 @@
       "description": "GitHub on steroids",
       "url": "https://github.com/ovity/octotree",
       "homepage": "https://www.octotree.io/",
-      "stars": 23342,
+      "stars": 23343,
       "forks": 1780,
-      "watchers": 23342,
+      "watchers": 23343,
       "language": "JavaScript",
       "topics": [
         "browser-extension",
@@ -133,8 +133,8 @@
         "url": "https://github.com/ovity"
       },
       "createdAt": "2014-05-09T18:15:20Z",
-      "updatedAt": "2026-12-17T00:53:18Z",
-      "firstSeenAt": "2026-12-17T14:57:28.483Z",
+      "updatedAt": "2026-12-17T20:56:05Z",
+      "firstSeenAt": "2026-12-18T14:46:06.341Z",
       "isNew": true,
       "existing": false
     },
@@ -146,9 +146,9 @@
       "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click. ",
       "url": "https://github.com/backnotprop/plannotator",
       "homepage": "https://plannotator.ai",
-      "stars": 17510,
-      "forks": 1412,
-      "watchers": 17510,
+      "stars": 17564,
+      "forks": 1420,
+      "watchers": 17564,
       "language": "TypeScript",
       "topics": [
         "agents",
@@ -167,8 +167,8 @@
         "url": "https://github.com/backnotprop"
       },
       "createdAt": "2025-12-28T02:09:40Z",
-      "updatedAt": "2026-12-17T14:56:36Z",
-      "firstSeenAt": "2026-12-17T14:57:28.483Z",
+      "updatedAt": "2026-12-18T14:13:37Z",
+      "firstSeenAt": "2026-12-18T14:46:06.341Z",
       "isNew": true,
       "existing": true
     },
@@ -180,9 +180,9 @@
       "description": "🚀 PR Agent: The Original Open-Source PR Reviewer. This project is not the Qodo free tier.",
       "url": "https://github.com/The-PR-Agent/pr-agent",
       "homepage": "https://www.pr-agent.ai",
-      "stars": 17112,
-      "forks": 2305,
-      "watchers": 17112,
+      "stars": 17137,
+      "forks": 2309,
+      "watchers": 17137,
       "language": "Python",
       "topics": [
         "ai",
@@ -201,8 +201,8 @@
         "url": "https://github.com/The-PR-Agent"
       },
       "createdAt": "2023-07-05T21:02:15Z",
-      "updatedAt": "2026-12-17T14:20:58Z",
-      "firstSeenAt": "2026-12-17T14:57:28.483Z",
+      "updatedAt": "2026-12-18T14:29:40Z",
+      "firstSeenAt": "2026-12-18T14:46:06.341Z",
       "isNew": true,
       "existing": true
     },
@@ -214,9 +214,9 @@
       "description": "Your agent writes bad React. This catches it",
       "url": "https://github.com/millionco/react-doctor",
       "homepage": "https://react.doctor",
-      "stars": 15330,
+      "stars": 15333,
       "forks": 509,
-      "watchers": 15330,
+      "watchers": 15333,
       "language": "TypeScript",
       "topics": [
         "agents",
@@ -231,8 +231,8 @@
         "url": "https://github.com/millionco"
       },
       "createdAt": "2026-02-13T09:02:13Z",
-      "updatedAt": "2026-12-17T13:44:47Z",
-      "firstSeenAt": "2026-12-17T14:57:28.483Z",
+      "updatedAt": "2026-12-18T14:17:50Z",
+      "firstSeenAt": "2026-12-18T14:46:06.341Z",
       "isNew": true,
       "existing": true
     },
@@ -244,9 +244,9 @@
       "description": "The developer platform for on-demand cloud development environments to create software faster and more securely.",
       "url": "https://github.com/gitpod-io/gitpod",
       "homepage": "https://www.gitpod.io",
-      "stars": 13808,
+      "stars": 13807,
       "forks": 1384,
-      "watchers": 13808,
+      "watchers": 13807,
       "language": "TypeScript",
       "topics": [
         "cde",
@@ -275,8 +275,8 @@
         "url": "https://github.com/gitpod-io"
       },
       "createdAt": "2018-04-24T15:56:54Z",
-      "updatedAt": "2026-12-17T12:45:15Z",
-      "firstSeenAt": "2026-12-17T14:57:28.483Z",
+      "updatedAt": "2026-12-18T09:20:36Z",
+      "firstSeenAt": "2026-12-18T14:46:06.341Z",
       "isNew": true,
       "existing": false
     },
@@ -288,9 +288,9 @@
       "description": "Review-first terminal diff viewer for agentic coders",
       "url": "https://github.com/modem-dev/hunk",
       "homepage": "https://hunk.dev",
-      "stars": 10052,
-      "forks": 362,
-      "watchers": 10052,
+      "stars": 10058,
+      "forks": 364,
+      "watchers": 10058,
       "language": "TypeScript",
       "topics": [
         "agents",
@@ -310,8 +310,8 @@
         "url": "https://github.com/modem-dev"
       },
       "createdAt": "2026-03-17T19:16:15Z",
-      "updatedAt": "2026-12-17T10:49:39Z",
-      "firstSeenAt": "2026-12-17T14:57:28.483Z",
+      "updatedAt": "2026-12-18T08:53:14Z",
+      "firstSeenAt": "2026-12-18T14:46:06.341Z",
       "isNew": true,
       "existing": false
     },
@@ -323,9 +323,9 @@
       "description": "Gentle-AI configures the AI coding agents you already use: Claude Code, Cursor, OpenCode, Codex, Pi, and more. Choose persistent memory, Organic-Driven Development, curated skills, MCP servers, personas, and optional bounded review. Open source, no agent lock-in.",
       "url": "https://github.com/Gentleman-Programming/gentle-ai",
       "homepage": "https://gentlemanprogramming.com/gentle-ai/",
-      "stars": 10026,
-      "forks": 927,
-      "watchers": 10026,
+      "stars": 10038,
+      "forks": 928,
+      "watchers": 10038,
       "language": "Go",
       "topics": [
         "agent-skills",
@@ -352,8 +352,8 @@
         "url": "https://github.com/Gentleman-Programming"
       },
       "createdAt": "2026-02-27T23:28:01Z",
-      "updatedAt": "2026-12-17T14:33:11Z",
-      "firstSeenAt": "2026-12-17T14:57:28.483Z",
+      "updatedAt": "2026-12-18T13:48:13Z",
+      "firstSeenAt": "2026-12-18T14:46:06.341Z",
       "isNew": true,
       "existing": false
     },
@@ -365,9 +365,9 @@
       "description": "🐶 Automated code review tool integrated with any code analysis tools regardless of programming language",
       "url": "https://github.com/reviewdog/reviewdog",
       "homepage": "https://medium.com/@haya14busa/reviewdog-a-code-review-dog-who-keeps-your-codebase-healthy-d957c471938b#.8xctbaw5u",
-      "stars": 9805,
+      "stars": 9808,
       "forks": 521,
-      "watchers": 9805,
+      "watchers": 9808,
       "language": "Go",
       "topics": [
         "bitbucket",
@@ -390,8 +390,8 @@
         "url": "https://github.com/reviewdog"
       },
       "createdAt": "2016-10-17T11:58:34Z",
-      "updatedAt": "2026-12-17T14:21:11Z",
-      "firstSeenAt": "2026-12-17T14:57:28.483Z",
+      "updatedAt": "2026-12-18T09:53:19Z",
+      "firstSeenAt": "2026-12-18T14:46:06.341Z",
       "isNew": true,
       "existing": false
     },
@@ -403,9 +403,9 @@
       "description": "🦸 AI 编程超能力 · 中文增强版 — superpowers（250k+ ⭐）完整汉化 + 4 个中国原创 skills，让 Claude Code / Copilot CLI / Hermes Agent / Cursor / Windsurf / Kiro / Gemini CLI / Qoder 等 26 款 AI 编程工具真正会干活",
       "url": "https://github.com/jnMetaCode/superpowers-zh",
       "homepage": "https://sp.aiolaola.com",
-      "stars": 8737,
-      "forks": 812,
-      "watchers": 8737,
+      "stars": 8745,
+      "forks": 813,
+      "watchers": 8745,
       "language": "JavaScript",
       "topics": [
         "agent-skills",
@@ -431,8 +431,8 @@
         "url": "https://github.com/jnMetaCode"
       },
       "createdAt": "2026-03-20T00:12:39Z",
-      "updatedAt": "2026-12-17T10:05:47Z",
-      "firstSeenAt": "2026-12-17T14:57:28.483Z",
+      "updatedAt": "2026-12-18T12:11:41Z",
+      "firstSeenAt": "2026-12-18T14:46:06.341Z",
       "isNew": true,
       "existing": true
     },
@@ -444,9 +444,9 @@
       "description": "Open source index for coding agents. Up to 99% fewer files opened, plus the callers, tests, history, performance and production errors behind every function.",
       "url": "https://github.com/repowise-dev/repowise",
       "homepage": "https://repowise.dev",
-      "stars": 8634,
-      "forks": 1202,
-      "watchers": 8634,
+      "stars": 8639,
+      "forks": 1219,
+      "watchers": 8639,
       "language": "Python",
       "topics": [
         "agentic-coding",
@@ -476,8 +476,8 @@
         "url": "https://github.com/repowise-dev"
       },
       "createdAt": "2026-03-23T09:12:28Z",
-      "updatedAt": "2026-12-17T14:19:08Z",
-      "firstSeenAt": "2026-12-17T14:57:28.483Z",
+      "updatedAt": "2026-12-18T14:29:00Z",
+      "firstSeenAt": "2026-12-18T14:46:06.341Z",
       "isNew": true,
       "existing": false
     },
@@ -489,9 +489,9 @@
       "description": "DeepAudit：人人拥有的 AI 黑客战队，让漏洞挖掘触手可及。小白一键部署运行，自主协作审计 + 自动化沙箱 PoC 验证。支持 Ollama 私有部署 ，一键生成报告。支持中转站。​让安全不再昂贵，让审计不再复杂。Your AI hacker squad, putting vulnerability hunting within everyone's reach. One-click deployment for beginners, autonomous multi-agent auditing, and automated sandbox PoC verification. ",
       "url": "https://github.com/lintsinghua/DeepAudit",
       "homepage": null,
-      "stars": 7451,
-      "forks": 910,
-      "watchers": 7451,
+      "stars": 7455,
+      "forks": 911,
+      "watchers": 7455,
       "language": "Python",
       "topics": [
         "ai",
@@ -518,8 +518,8 @@
         "url": "https://github.com/lintsinghua"
       },
       "createdAt": "2025-09-19T15:53:48Z",
-      "updatedAt": "2026-12-17T14:39:32Z",
-      "firstSeenAt": "2026-12-17T14:57:28.483Z",
+      "updatedAt": "2026-12-18T06:28:27Z",
+      "firstSeenAt": "2026-12-18T14:46:06.341Z",
       "isNew": true,
       "existing": false
     },
@@ -531,9 +531,9 @@
       "description": "Self-hosted workflows for coding-agent delivery. Orchestrate CodeBuddy, Codex and Claude Code with scripts and human approval gates. Includes Local workflows for coding assistants.",
       "url": "https://github.com/Tencent/LoopForge",
       "homepage": "https://loopforge.cn",
-      "stars": 6853,
-      "forks": 975,
-      "watchers": 6853,
+      "stars": 6920,
+      "forks": 985,
+      "watchers": 6920,
       "language": "Go",
       "topics": [
         "agent-orchestration",
@@ -563,44 +563,10 @@
         "url": "https://github.com/Tencent"
       },
       "createdAt": "2026-07-28T03:51:01Z",
-      "updatedAt": "2026-12-17T14:13:53Z",
-      "firstSeenAt": "2026-12-17T14:57:28.483Z",
+      "updatedAt": "2026-12-18T13:16:52Z",
+      "firstSeenAt": "2026-12-18T14:46:06.341Z",
       "isNew": true,
       "existing": true
-    },
-    {
-      "id": "gh-topic-43347873",
-      "repoId": 43347873,
-      "fullName": "danger/danger",
-      "name": "danger",
-      "description": "🚫 Stop saying \"you forgot to …\" in code review (in Ruby)",
-      "url": "https://github.com/danger/danger",
-      "homepage": "https://danger.systems",
-      "stars": 5701,
-      "forks": 494,
-      "watchers": 5701,
-      "language": "Ruby",
-      "topics": [
-        "automation",
-        "bitbucket",
-        "ci",
-        "circle",
-        "code-review",
-        "danger",
-        "github",
-        "gitlab",
-        "travis"
-      ],
-      "owner": {
-        "login": "danger",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/17147106?v=4",
-        "url": "https://github.com/danger"
-      },
-      "createdAt": "2015-09-29T05:54:39Z",
-      "updatedAt": "2026-12-17T12:34:34Z",
-      "firstSeenAt": "2026-12-17T14:57:28.483Z",
-      "isNew": true,
-      "existing": false
     },
     {
       "id": "gh-topic-1250276806",
@@ -610,9 +576,9 @@
       "description": "Antigravity, Claude Code, Codex, Copilot, DeepSeek Harness, Gemini, Grok Build, Kimi Code, MiniMax Code, Muse, OMP, OpenCode, Pi, Prime Agent, etc versions of Poteto's pstack. Rigorous agent workflows with Cursor primitives translated for other harnesses.",
       "url": "https://github.com/michael-denyer/pstack-claude",
       "homepage": null,
-      "stars": 5694,
+      "stars": 5716,
       "forks": 543,
-      "watchers": 5694,
+      "watchers": 5716,
       "language": "JavaScript",
       "topics": [
         "agent-plugin",
@@ -642,10 +608,44 @@
         "url": "https://github.com/michael-denyer"
       },
       "createdAt": "2026-05-26T13:26:00Z",
-      "updatedAt": "2026-12-17T14:21:35Z",
-      "firstSeenAt": "2026-12-17T14:57:28.483Z",
+      "updatedAt": "2026-12-18T14:34:42Z",
+      "firstSeenAt": "2026-12-18T14:46:06.341Z",
       "isNew": true,
       "existing": true
+    },
+    {
+      "id": "gh-topic-43347873",
+      "repoId": 43347873,
+      "fullName": "danger/danger",
+      "name": "danger",
+      "description": "🚫 Stop saying \"you forgot to …\" in code review (in Ruby)",
+      "url": "https://github.com/danger/danger",
+      "homepage": "https://danger.systems",
+      "stars": 5702,
+      "forks": 494,
+      "watchers": 5702,
+      "language": "Ruby",
+      "topics": [
+        "automation",
+        "bitbucket",
+        "ci",
+        "circle",
+        "code-review",
+        "danger",
+        "github",
+        "gitlab",
+        "travis"
+      ],
+      "owner": {
+        "login": "danger",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/17147106?v=4",
+        "url": "https://github.com/danger"
+      },
+      "createdAt": "2015-09-29T05:54:39Z",
+      "updatedAt": "2026-12-18T09:54:39Z",
+      "firstSeenAt": "2026-12-18T14:46:06.341Z",
+      "isNew": true,
+      "existing": false
     },
     {
       "id": "gh-topic-66146807",
@@ -676,7 +676,7 @@
       },
       "createdAt": "2016-08-20T12:57:06Z",
       "updatedAt": "2026-12-17T08:52:46Z",
-      "firstSeenAt": "2026-12-17T14:57:28.483Z",
+      "firstSeenAt": "2026-12-18T14:46:06.341Z",
       "isNew": true,
       "existing": false
     },
@@ -688,9 +688,9 @@
       "description": "An \"Awesome\" list of code review resources - articles, papers, tools, etc",
       "url": "https://github.com/joho/awesome-code-review",
       "homepage": null,
-      "stars": 5216,
-      "forks": 425,
-      "watchers": 5216,
+      "stars": 5218,
+      "forks": 426,
+      "watchers": 5218,
       "language": null,
       "topics": [
         "awesome",
@@ -704,8 +704,8 @@
         "url": "https://github.com/joho"
       },
       "createdAt": "2018-01-31T22:57:24Z",
-      "updatedAt": "2026-12-17T08:04:48Z",
-      "firstSeenAt": "2026-12-17T14:57:28.483Z",
+      "updatedAt": "2026-12-18T04:47:54Z",
+      "firstSeenAt": "2026-12-18T14:46:06.341Z",
       "isNew": true,
       "existing": false
     },
@@ -717,9 +717,9 @@
       "description": "a code review TUI with vim keybindings",
       "url": "https://github.com/agavra/tuicr",
       "homepage": "https://tuicr.dev/",
-      "stars": 3797,
+      "stars": 3801,
       "forks": 375,
-      "watchers": 3797,
+      "watchers": 3801,
       "language": "Rust",
       "topics": [
         "ai-tools",
@@ -733,8 +733,8 @@
         "url": "https://github.com/agavra"
       },
       "createdAt": "2026-01-08T04:55:34Z",
-      "updatedAt": "2026-12-17T13:58:56Z",
-      "firstSeenAt": "2026-12-17T14:57:28.483Z",
+      "updatedAt": "2026-12-18T11:29:59Z",
+      "firstSeenAt": "2026-12-18T14:46:06.341Z",
       "isNew": true,
       "existing": true
     },
@@ -777,7 +777,7 @@
       },
       "createdAt": "2023-08-21T14:10:35Z",
       "updatedAt": "2026-12-17T12:28:52Z",
-      "firstSeenAt": "2026-12-17T14:57:28.483Z",
+      "firstSeenAt": "2026-12-18T14:46:06.341Z",
       "isNew": true,
       "existing": false
     },
@@ -789,9 +789,9 @@
       "description": "Gentle Shell is a Pi-native workspace for AI-assisted development, bringing parallel coding agents, live tasks, Git diffs, persistent memory, and permission controls into one terminal interface. Powered by Gentle AI and Organic Driven Development (ODD).",
       "url": "https://github.com/Gentleman-Programming/gentle-shell",
       "homepage": "https://gentlemanprogramming.com/gentle-shell/",
-      "stars": 3478,
-      "forks": 345,
-      "watchers": 3478,
+      "stars": 3490,
+      "forks": 346,
+      "watchers": 3490,
       "language": "TypeScript",
       "topics": [
         "agent-harness",
@@ -821,8 +821,8 @@
         "url": "https://github.com/Gentleman-Programming"
       },
       "createdAt": "2026-05-10T10:11:33Z",
-      "updatedAt": "2026-12-17T14:33:10Z",
-      "firstSeenAt": "2026-12-17T14:57:28.483Z",
+      "updatedAt": "2026-12-18T06:20:20Z",
+      "firstSeenAt": "2026-12-18T14:46:06.341Z",
       "isNew": true,
       "existing": false
     },
@@ -834,9 +834,9 @@
       "description": "A modular, stack-agnostic toolkit for AI coding agents to autonomously find, reproduce, and patch vulnerabilities.",
       "url": "https://github.com/google/mantis",
       "homepage": "https://cloud.google.com/",
-      "stars": 3005,
-      "forks": 278,
-      "watchers": 3005,
+      "stars": 3008,
+      "forks": 280,
+      "watchers": 3008,
       "language": "Python",
       "topics": [
         "adk",
@@ -866,8 +866,8 @@
         "url": "https://github.com/google"
       },
       "createdAt": "2026-06-15T20:58:00Z",
-      "updatedAt": "2026-12-17T10:13:53Z",
-      "firstSeenAt": "2026-12-17T14:57:28.483Z",
+      "updatedAt": "2026-12-18T14:25:42Z",
+      "firstSeenAt": "2026-12-18T14:46:06.341Z",
       "isNew": true,
       "existing": false
     },
@@ -879,9 +879,9 @@
       "description": "GitHub Pull Requests for Visual Studio Code",
       "url": "https://github.com/microsoft/vscode-pull-request-github",
       "homepage": "https://marketplace.visualstudio.com/items?itemName=GitHub.vscode-pull-request-github",
-      "stars": 2651,
-      "forks": 828,
-      "watchers": 2651,
+      "stars": 2650,
+      "forks": 831,
+      "watchers": 2650,
       "language": "TypeScript",
       "topics": [
         "code-review",
@@ -895,8 +895,8 @@
         "url": "https://github.com/microsoft"
       },
       "createdAt": "2018-05-24T23:05:02Z",
-      "updatedAt": "2026-12-16T02:56:27Z",
-      "firstSeenAt": "2026-12-17T14:57:28.483Z",
+      "updatedAt": "2026-12-18T02:17:03Z",
+      "firstSeenAt": "2026-12-18T14:46:06.341Z",
       "isNew": true,
       "existing": false
     },
@@ -941,7 +941,7 @@
       },
       "createdAt": "2013-12-13T15:31:43Z",
       "updatedAt": "2026-12-16T19:29:52Z",
-      "firstSeenAt": "2026-12-17T14:57:28.483Z",
+      "firstSeenAt": "2026-12-18T14:46:06.341Z",
       "isNew": true,
       "existing": false
     },
@@ -953,9 +953,9 @@
       "description": "The ripgrep of AI context: a zero-dependency C++23 CLI + MCP server for coding agents. Cut agent token costs by finding code without reading the repo, then keep large codebases off the complexity wall: blast radius, tests to run, quality deltas as you write. Every guess labelled, every loss published. Paddle out with a map.",
       "url": "https://github.com/redhat-et/ripwire",
       "homepage": null,
-      "stars": 2619,
+      "stars": 2622,
       "forks": 197,
-      "watchers": 2619,
+      "watchers": 2622,
       "language": "C++",
       "topics": [
         "agent-tools",
@@ -985,8 +985,8 @@
         "url": "https://github.com/redhat-et"
       },
       "createdAt": "2026-07-29T15:58:33Z",
-      "updatedAt": "2026-12-17T12:59:38Z",
-      "firstSeenAt": "2026-12-17T14:57:28.483Z",
+      "updatedAt": "2026-12-18T09:09:58Z",
+      "firstSeenAt": "2026-12-18T14:46:06.341Z",
       "isNew": true,
       "existing": false
     },
@@ -1024,7 +1024,7 @@
       },
       "createdAt": "2015-02-27T12:52:46Z",
       "updatedAt": "2026-12-16T22:02:44Z",
-      "firstSeenAt": "2026-12-17T14:57:28.483Z",
+      "firstSeenAt": "2026-12-18T14:46:06.341Z",
       "isNew": true,
       "existing": false
     },
@@ -1037,7 +1037,7 @@
       "url": "https://github.com/mattzcarey/shippie",
       "homepage": "https://shippie.dev",
       "stars": 2541,
-      "forks": 244,
+      "forks": 245,
       "watchers": 2541,
       "language": "TypeScript",
       "topics": [
@@ -1063,7 +1063,7 @@
       },
       "createdAt": "2023-07-06T22:15:26Z",
       "updatedAt": "2026-12-16T22:01:19Z",
-      "firstSeenAt": "2026-12-17T14:57:28.483Z",
+      "firstSeenAt": "2026-12-18T14:46:06.341Z",
       "isNew": true,
       "existing": true
     },
@@ -1072,12 +1072,12 @@
       "repoId": 1122859216,
       "fullName": "the-open-engine/zeroshot",
       "name": "zeroshot",
-      "description": "The meta factory. Build your own software factory for Claude Code, Codex and other coding agents, as a directed cyclic graph the engine enforces. Runs locally on your subscription.",
+      "description": "The meta factory. Build your own software factory as a directed cyclic graph the engine enforces. Runs locally on your subscription.",
       "url": "https://github.com/the-open-engine/zeroshot",
       "homepage": "https://zeroshot.sh",
-      "stars": 2397,
-      "forks": 226,
-      "watchers": 2397,
+      "stars": 2407,
+      "forks": 227,
+      "watchers": 2407,
       "language": "Rust",
       "topics": [
         "agent-harness",
@@ -1086,20 +1086,20 @@
         "agentic-workflow",
         "ai-agents",
         "ai-code-review",
-        "claude",
         "claude-code",
         "code-quality",
         "code-review",
         "codex",
         "coding-agents",
+        "dark-factory",
         "developer-tools",
         "github-copilot",
         "harness-engineering",
-        "loop-engineering",
-        "meta-harness",
         "multi-agent",
         "qa",
-        "software-factory"
+        "software-factories",
+        "software-factory",
+        "workflow-engine"
       ],
       "owner": {
         "login": "the-open-engine",
@@ -1107,8 +1107,43 @@
         "url": "https://github.com/the-open-engine"
       },
       "createdAt": "2025-12-25T17:12:45Z",
-      "updatedAt": "2026-12-17T13:33:14Z",
-      "firstSeenAt": "2026-12-17T14:57:28.483Z",
+      "updatedAt": "2026-12-18T12:25:26Z",
+      "firstSeenAt": "2026-12-18T14:46:06.341Z",
+      "isNew": true,
+      "existing": false
+    },
+    {
+      "id": "gh-topic-1430513158",
+      "repoId": 1430513158,
+      "fullName": "morganlinton/BeautifulRust",
+      "name": "BeautifulRust",
+      "description": "Agent Skills that teach coding agents to write, review, and port idiomatic Rust, plus a tested clippy config. Works with Claude Code, Codex, Copilot, Cursor, and Gemini CLI.",
+      "url": "https://github.com/morganlinton/BeautifulRust",
+      "homepage": "https://www.beautifulrust.dev",
+      "stars": 2353,
+      "forks": 117,
+      "watchers": 2353,
+      "language": "Python",
+      "topics": [
+        "agent-skills",
+        "claude-code",
+        "claude-plugin",
+        "claude-skills",
+        "clippy",
+        "code-review",
+        "coding-agent",
+        "cursor",
+        "rust",
+        "style-guide"
+      ],
+      "owner": {
+        "login": "morganlinton",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/41390763?v=4",
+        "url": "https://github.com/morganlinton"
+      },
+      "createdAt": "2026-10-23T03:01:11Z",
+      "updatedAt": "2026-12-18T14:31:02Z",
+      "firstSeenAt": "2026-12-18T14:46:06.341Z",
       "isNew": true,
       "existing": false
     },
@@ -1141,42 +1176,7 @@
       },
       "createdAt": "2018-08-22T03:37:24Z",
       "updatedAt": "2026-12-15T23:41:47Z",
-      "firstSeenAt": "2026-12-17T14:57:28.483Z",
-      "isNew": true,
-      "existing": false
-    },
-    {
-      "id": "gh-topic-1430513158",
-      "repoId": 1430513158,
-      "fullName": "morganlinton/BeautifulRust",
-      "name": "BeautifulRust",
-      "description": "Agent Skills that teach coding agents to write, review, and port idiomatic Rust, plus a tested clippy config. Works with Claude Code, Codex, Copilot, Cursor, and Gemini CLI.",
-      "url": "https://github.com/morganlinton/BeautifulRust",
-      "homepage": "https://www.beautifulrust.dev",
-      "stars": 2346,
-      "forks": 115,
-      "watchers": 2346,
-      "language": "Python",
-      "topics": [
-        "agent-skills",
-        "claude-code",
-        "claude-plugin",
-        "claude-skills",
-        "clippy",
-        "code-review",
-        "coding-agent",
-        "cursor",
-        "rust",
-        "style-guide"
-      ],
-      "owner": {
-        "login": "morganlinton",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/41390763?v=4",
-        "url": "https://github.com/morganlinton"
-      },
-      "createdAt": "2026-10-23T03:01:11Z",
-      "updatedAt": "2026-12-17T14:15:51Z",
-      "firstSeenAt": "2026-12-17T14:57:28.483Z",
+      "firstSeenAt": "2026-12-18T14:46:06.341Z",
       "isNew": true,
       "existing": false
     },
@@ -1188,9 +1188,9 @@
       "description": "Live messaging for coding agents",
       "url": "https://github.com/Get-Concord-AI/concord-mcp",
       "homepage": "https://getconcord.ai",
-      "stars": 2252,
-      "forks": 134,
-      "watchers": 2252,
+      "stars": 2271,
+      "forks": 136,
+      "watchers": 2271,
       "language": "TypeScript",
       "topics": [
         "agentic-coding",
@@ -1213,8 +1213,8 @@
         "url": "https://github.com/Get-Concord-AI"
       },
       "createdAt": "2026-07-14T16:30:00Z",
-      "updatedAt": "2026-12-17T12:40:06Z",
-      "firstSeenAt": "2026-12-17T14:57:28.483Z",
+      "updatedAt": "2026-12-18T14:42:51Z",
+      "firstSeenAt": "2026-12-18T14:46:06.341Z",
       "isNew": true,
       "existing": false
     },
@@ -1226,9 +1226,9 @@
       "description": "Mutation testing for Ruby. AI writes your code. AI writes your tests. But who tests the tests?",
       "url": "https://github.com/mbj/mutant",
       "homepage": null,
-      "stars": 2220,
+      "stars": 2221,
       "forks": 161,
-      "watchers": 2220,
+      "watchers": 2221,
       "language": "Ruby",
       "topics": [
         "code-quality-analyzer",
@@ -1248,8 +1248,8 @@
         "url": "https://github.com/mbj"
       },
       "createdAt": "2012-07-23T14:18:46Z",
-      "updatedAt": "2026-12-17T12:20:31Z",
-      "firstSeenAt": "2026-12-17T14:57:28.483Z",
+      "updatedAt": "2026-12-18T11:00:34Z",
+      "firstSeenAt": "2026-12-18T14:46:06.341Z",
       "isNew": true,
       "existing": false
     },
@@ -1294,7 +1294,7 @@
       },
       "createdAt": "2025-10-18T08:30:23Z",
       "updatedAt": "2026-12-17T01:59:55Z",
-      "firstSeenAt": "2026-12-17T14:57:28.483Z",
+      "firstSeenAt": "2026-12-18T14:46:06.341Z",
       "isNew": true,
       "existing": false
     },
@@ -1306,9 +1306,9 @@
       "description": "Open-source AI security for code, LLMs and dependencies. CLI, web console and CI integrations.",
       "url": "https://github.com/0sec-labs/0security",
       "homepage": "https://0.security",
-      "stars": 1977,
-      "forks": 296,
-      "watchers": 1977,
+      "stars": 1993,
+      "forks": 301,
+      "watchers": 1993,
       "language": "TypeScript",
       "topics": [
         "agent-security",
@@ -1335,8 +1335,8 @@
         "url": "https://github.com/0sec-labs"
       },
       "createdAt": "2026-08-19T07:54:37Z",
-      "updatedAt": "2026-12-17T14:21:51Z",
-      "firstSeenAt": "2026-12-17T14:57:28.483Z",
+      "updatedAt": "2026-12-18T13:09:42Z",
+      "firstSeenAt": "2026-12-18T14:46:06.341Z",
       "isNew": true,
       "existing": false
     },
@@ -1348,9 +1348,9 @@
       "description": "Static Code Analysis - 静态代码分析",
       "url": "https://github.com/Tencent/CodeAnalysis",
       "homepage": "https://tencent.github.io/CodeAnalysis/",
-      "stars": 1855,
+      "stars": 1857,
       "forks": 301,
-      "watchers": 1855,
+      "watchers": 1857,
       "language": "Python",
       "topics": [
         "code-analysis",
@@ -1366,8 +1366,8 @@
         "url": "https://github.com/Tencent"
       },
       "createdAt": "2021-12-28T10:49:20Z",
-      "updatedAt": "2026-12-16T04:51:05Z",
-      "firstSeenAt": "2026-12-17T14:57:28.483Z",
+      "updatedAt": "2026-12-18T12:37:47Z",
+      "firstSeenAt": "2026-12-18T14:46:06.341Z",
       "isNew": true,
       "existing": false
     },
@@ -1397,7 +1397,7 @@
       },
       "createdAt": "2009-08-22T21:39:49Z",
       "updatedAt": "2026-12-08T00:54:22Z",
-      "firstSeenAt": "2026-12-17T14:57:28.483Z",
+      "firstSeenAt": "2026-12-18T14:46:06.341Z",
       "isNew": true,
       "existing": false
     },
@@ -1409,9 +1409,9 @@
       "description": "Open source, self-hosted AI code review. Bring your own LLM.",
       "url": "https://github.com/kodustech/kodus-ai",
       "homepage": "https://kodus.io",
-      "stars": 1735,
-      "forks": 224,
-      "watchers": 1735,
+      "stars": 1739,
+      "forks": 223,
+      "watchers": 1739,
       "language": "TypeScript",
       "topics": [
         "ai",
@@ -1435,8 +1435,8 @@
         "url": "https://github.com/kodustech"
       },
       "createdAt": "2025-03-28T17:05:19Z",
-      "updatedAt": "2026-12-17T04:18:41Z",
-      "firstSeenAt": "2026-12-17T14:57:28.483Z",
+      "updatedAt": "2026-12-18T05:45:15Z",
+      "firstSeenAt": "2026-12-18T14:46:06.341Z",
       "isNew": true,
       "existing": false
     },
@@ -1445,7 +1445,7 @@
       "repoId": 1401219750,
       "fullName": "openqodex/openqodex",
       "name": "openqodex",
-      "description": "Open source AI code review. A separate reviewer checks your change before you push, in Claude Code, Codex, Cursor, Cline and Goose. Reviews pull requests in your own CI with the GitHub Action. Self-hostable, no server of its own. Apache 2.0.",
+      "description": "Open source AI code review (Apache 2.0), an alternative to CodeRabbit and Greptile. Choose your review model or use your ChatGPT subscription through Codex before pushing to GitHub, GitLab, Bitbucket or any Git host. Also reviews pull requests in GitHub Actions.",
       "url": "https://github.com/openqodex/openqodex",
       "homepage": "https://openqodex.com",
       "stars": 1658,
@@ -1465,9 +1465,9 @@
         "coding-agents",
         "cursor",
         "github-actions",
+        "greptile-alternative",
         "mcp",
         "open-source",
-        "pre-commit",
         "pull-request-review",
         "sast",
         "secret-scanning",
@@ -1480,8 +1480,8 @@
         "url": "https://github.com/openqodex"
       },
       "createdAt": "2026-10-02T06:19:06Z",
-      "updatedAt": "2026-12-17T13:59:20Z",
-      "firstSeenAt": "2026-12-17T14:57:28.483Z",
+      "updatedAt": "2026-12-18T06:40:38Z",
+      "firstSeenAt": "2026-12-18T14:46:06.341Z",
       "isNew": true,
       "existing": false
     },
@@ -1493,9 +1493,9 @@
       "description": "Agent skills and an AGENTS.md workflow template — isolate in worktrees, build to a service layer, prove with evidence, ship with before/after proof and Greptile review loops. For Claude Code, Cursor, and Codex.",
       "url": "https://github.com/michaelshimeles/rstack",
       "homepage": null,
-      "stars": 1639,
-      "forks": 273,
-      "watchers": 1639,
+      "stars": 1643,
+      "forks": 274,
+      "watchers": 1643,
       "language": "Python",
       "topics": [
         "agent-skills",
@@ -1513,8 +1513,8 @@
         "url": "https://github.com/michaelshimeles"
       },
       "createdAt": "2026-03-05T17:40:23Z",
-      "updatedAt": "2026-12-17T14:44:50Z",
-      "firstSeenAt": "2026-12-17T14:57:28.483Z",
+      "updatedAt": "2026-12-18T08:16:02Z",
+      "firstSeenAt": "2026-12-18T14:46:06.341Z",
       "isNew": true,
       "existing": false
     },
@@ -1527,7 +1527,7 @@
       "url": "https://github.com/hyhmrright/brooks-lint",
       "homepage": "https://hyhmrright.github.io/brooks-lint/",
       "stars": 1622,
-      "forks": 78,
+      "forks": 77,
       "watchers": 1622,
       "language": "JavaScript",
       "topics": [
@@ -1559,7 +1559,7 @@
       },
       "createdAt": "2026-03-26T11:40:33Z",
       "updatedAt": "2026-12-17T07:07:48Z",
-      "firstSeenAt": "2026-12-17T14:57:28.483Z",
+      "firstSeenAt": "2026-12-18T14:46:06.341Z",
       "isNew": true,
       "existing": false
     },
@@ -1571,9 +1571,9 @@
       "description": "Fast, robust, accurate diffing ",
       "url": "https://github.com/ivankovic/omnidiff",
       "homepage": "https://ivankovic.github.io/omnidiff/showcase/",
-      "stars": 1619,
-      "forks": 38,
-      "watchers": 1619,
+      "stars": 1622,
+      "forks": 39,
+      "watchers": 1622,
       "language": "Rust",
       "topics": [
         "ast-diff",
@@ -1598,8 +1598,8 @@
         "url": "https://github.com/ivankovic"
       },
       "createdAt": "2025-10-17T11:25:02Z",
-      "updatedAt": "2026-12-17T09:46:20Z",
-      "firstSeenAt": "2026-12-17T14:57:28.483Z",
+      "updatedAt": "2026-12-18T11:44:35Z",
+      "firstSeenAt": "2026-12-18T14:46:06.341Z",
       "isNew": true,
       "existing": false
     },
@@ -1636,7 +1636,7 @@
       },
       "createdAt": "2026-07-02T10:24:16Z",
       "updatedAt": "2026-12-17T12:43:48Z",
-      "firstSeenAt": "2026-12-17T14:57:28.483Z",
+      "firstSeenAt": "2026-12-18T14:46:06.341Z",
       "isNew": true,
       "existing": false
     },
@@ -1667,7 +1667,7 @@
       },
       "createdAt": "2017-08-19T18:19:14Z",
       "updatedAt": "2026-12-16T22:06:06Z",
-      "firstSeenAt": "2026-12-17T14:57:28.483Z",
+      "firstSeenAt": "2026-12-18T14:46:06.341Z",
       "isNew": true,
       "existing": false
     },
@@ -1705,7 +1705,7 @@
       },
       "createdAt": "2026-02-08T05:44:39Z",
       "updatedAt": "2026-12-16T13:51:23Z",
-      "firstSeenAt": "2026-12-17T14:57:28.483Z",
+      "firstSeenAt": "2026-12-18T14:46:06.341Z",
       "isNew": true,
       "existing": true
     },
@@ -1717,9 +1717,9 @@
       "description": "Review AI coding agents' plans, diffs and running apps in the browser. Local-first, works with any agent.",
       "url": "https://github.com/tomasz-tomczyk/crit",
       "homepage": "https://crit.md",
-      "stars": 1420,
-      "forks": 149,
-      "watchers": 1420,
+      "stars": 1424,
+      "forks": 150,
+      "watchers": 1424,
       "language": "Go",
       "topics": [
         "agentic-coding",
@@ -1737,8 +1737,8 @@
         "url": "https://github.com/tomasz-tomczyk"
       },
       "createdAt": "2026-02-16T15:39:33Z",
-      "updatedAt": "2026-12-17T13:31:25Z",
-      "firstSeenAt": "2026-12-17T14:57:28.483Z",
+      "updatedAt": "2026-12-18T14:38:24Z",
+      "firstSeenAt": "2026-12-18T14:46:06.341Z",
       "isNew": true,
       "existing": false
     },
@@ -1750,9 +1750,9 @@
       "description": "Professional slash commands for Claude Code that provide   structured workflows for software development tasks including   code review, feature creation, security auditing, and architectural analysis.",
       "url": "https://github.com/qdhenry/Claude-Command-Suite",
       "homepage": "https://docs.anthropic.com/en/docs/claude-code",
-      "stars": 1368,
+      "stars": 1369,
       "forks": 158,
-      "watchers": 1368,
+      "watchers": 1369,
       "language": "Shell",
       "topics": [
         "ai-tools",
@@ -1773,8 +1773,8 @@
         "url": "https://github.com/qdhenry"
       },
       "createdAt": "2025-06-13T01:49:01Z",
-      "updatedAt": "2026-12-15T19:34:35Z",
-      "firstSeenAt": "2026-12-17T14:57:28.483Z",
+      "updatedAt": "2026-12-18T02:57:34Z",
+      "firstSeenAt": "2026-12-18T14:46:06.341Z",
       "isNew": true,
       "existing": false
     },
@@ -1806,7 +1806,7 @@
       },
       "createdAt": "2019-03-08T19:47:01Z",
       "updatedAt": "2026-12-08T08:54:59Z",
-      "firstSeenAt": "2026-12-17T14:57:28.483Z",
+      "firstSeenAt": "2026-12-18T14:46:06.341Z",
       "isNew": true,
       "existing": false
     },
@@ -1838,41 +1838,39 @@
       },
       "createdAt": "2017-10-12T10:20:00Z",
       "updatedAt": "2026-12-13T13:18:46Z",
-      "firstSeenAt": "2026-12-17T14:57:28.483Z",
+      "firstSeenAt": "2026-12-18T14:46:06.341Z",
       "isNew": true,
       "existing": false
     },
     {
-      "id": "gh-topic-1261422007",
-      "repoId": 1261422007,
-      "fullName": "amElnagdy/guard-skills",
-      "name": "guard-skills",
-      "description": "Guard skills for coding agents, quality gates that catch AI-generated failure modes in code, tests, and docs",
-      "url": "https://github.com/amElnagdy/guard-skills",
-      "homepage": "https://skills.sh/amElnagdy/guard-skills",
-      "stars": 1346,
-      "forks": 143,
-      "watchers": 1346,
-      "language": null,
+      "id": "gh-topic-1457238537",
+      "repoId": 1457238537,
+      "fullName": "githubnext/projections",
+      "name": "projections",
+      "description": "Review code changes (without reviewing code)",
+      "url": "https://github.com/githubnext/projections",
+      "homepage": "https://projections.githubnext.com",
+      "stars": 1349,
+      "forks": 40,
+      "watchers": 1349,
+      "language": "Rust",
       "topics": [
-        "agent-skills",
-        "ai",
-        "claude",
-        "claude-code",
+        "architecture",
         "code-review",
-        "codex",
-        "skills-sh",
-        "woocommerce",
-        "wordpress"
+        "code-visualization",
+        "developer-tools",
+        "diagrams",
+        "github-actions",
+        "vscode-extension"
       ],
       "owner": {
-        "login": "amElnagdy",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/7650147?v=4",
-        "url": "https://github.com/amElnagdy"
+        "login": "githubnext",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/89615882?v=4",
+        "url": "https://github.com/githubnext"
       },
-      "createdAt": "2026-06-06T16:59:27Z",
-      "updatedAt": "2026-12-17T12:11:44Z",
-      "firstSeenAt": "2026-12-17T14:57:28.483Z",
+      "createdAt": "2026-11-14T00:28:16Z",
+      "updatedAt": "2026-12-18T12:24:14Z",
+      "firstSeenAt": "2026-12-18T14:46:06.341Z",
       "isNew": true,
       "existing": false
     }
