@@ -1,6 +1,6 @@
 {
   "topic": "user-research",
-  "fetchedAt": "2026-12-20T14:08:28.464Z",
+  "fetchedAt": "2026-12-21T17:38:37.471Z",
   "count": 50,
   "newCount": 50,
   "existingCount": 0,
@@ -38,7 +38,7 @@
       },
       "createdAt": "2026-04-10T13:29:47Z",
       "updatedAt": "2026-12-20T07:17:10Z",
-      "firstSeenAt": "2026-12-20T14:08:28.464Z",
+      "firstSeenAt": "2026-12-21T17:38:37.471Z",
       "isNew": true,
       "existing": false
     },
@@ -74,7 +74,7 @@
       },
       "createdAt": "2026-06-15T06:55:04Z",
       "updatedAt": "2026-12-14T08:35:21Z",
-      "firstSeenAt": "2026-12-20T14:08:28.464Z",
+      "firstSeenAt": "2026-12-21T17:38:37.471Z",
       "isNew": true,
       "existing": false
     },
@@ -109,7 +109,7 @@
       },
       "createdAt": "2017-05-29T10:07:03Z",
       "updatedAt": "2026-12-14T08:34:22Z",
-      "firstSeenAt": "2026-12-20T14:08:28.464Z",
+      "firstSeenAt": "2026-12-21T17:38:37.471Z",
       "isNew": true,
       "existing": false
     },
@@ -141,7 +141,7 @@
       },
       "createdAt": "2026-10-26T13:52:04Z",
       "updatedAt": "2026-12-16T03:44:00Z",
-      "firstSeenAt": "2026-12-20T14:08:28.464Z",
+      "firstSeenAt": "2026-12-21T17:38:37.471Z",
       "isNew": true,
       "existing": false
     },
@@ -186,7 +186,7 @@
       },
       "createdAt": "2026-04-22T00:41:37Z",
       "updatedAt": "2026-12-14T08:33:54Z",
-      "firstSeenAt": "2026-12-20T14:08:28.464Z",
+      "firstSeenAt": "2026-12-21T17:38:37.471Z",
       "isNew": true,
       "existing": false
     },
@@ -215,7 +215,7 @@
       },
       "createdAt": "2022-05-13T08:51:07Z",
       "updatedAt": "2026-12-14T08:34:49Z",
-      "firstSeenAt": "2026-12-20T14:08:28.464Z",
+      "firstSeenAt": "2026-12-21T17:38:37.471Z",
       "isNew": true,
       "existing": false
     },
@@ -251,7 +251,49 @@
       },
       "createdAt": "2026-06-01T03:10:18Z",
       "updatedAt": "2026-12-07T16:30:27Z",
-      "firstSeenAt": "2026-12-20T14:08:28.464Z",
+      "firstSeenAt": "2026-12-21T17:38:37.471Z",
+      "isNew": true,
+      "existing": false
+    },
+    {
+      "id": "gh-topic-1466291552",
+      "repoId": 1466291552,
+      "fullName": "ejct/loom-foo",
+      "name": "loom-foo",
+      "description": "Kung fu for your agents. Methodological skill system that makes them see wider, think deeper, and do better across research, engineering, planning, writing, and design.",
+      "url": "https://github.com/ejct/loom-foo",
+      "homepage": null,
+      "stars": 21,
+      "forks": 4,
+      "watchers": 21,
+      "language": "Python",
+      "topics": [
+        "agent-skills",
+        "agent-skills-tools",
+        "agentic-coding",
+        "agentic-workflow",
+        "agentic-workflows",
+        "ai-agent-skills",
+        "ai-agents",
+        "ai-engineering",
+        "design-systems",
+        "developer-tools",
+        "product-design",
+        "research",
+        "user-research",
+        "ux-design",
+        "ux-writing",
+        "verification",
+        "writing"
+      ],
+      "owner": {
+        "login": "ejct",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/1274162?v=4",
+        "url": "https://github.com/ejct"
+      },
+      "createdAt": "2026-11-21T07:21:53Z",
+      "updatedAt": "2026-12-21T12:28:59Z",
+      "firstSeenAt": "2026-12-21T17:38:37.471Z",
       "isNew": true,
       "existing": false
     },
@@ -286,49 +328,7 @@
       },
       "createdAt": "2025-08-05T08:01:27Z",
       "updatedAt": "2026-11-11T21:56:36Z",
-      "firstSeenAt": "2026-12-20T14:08:28.464Z",
-      "isNew": true,
-      "existing": false
-    },
-    {
-      "id": "gh-topic-1466291552",
-      "repoId": 1466291552,
-      "fullName": "ejct/loom-foo",
-      "name": "loom-foo",
-      "description": "Kung fu for your agents. Professional skill system that makes them see wider, think deeper, and do better across research, engineering, planning, writing, and design.",
-      "url": "https://github.com/ejct/loom-foo",
-      "homepage": null,
-      "stars": 18,
-      "forks": 3,
-      "watchers": 18,
-      "language": "Python",
-      "topics": [
-        "agent-skills",
-        "agent-skills-tools",
-        "agentic-coding",
-        "agentic-workflow",
-        "agentic-workflows",
-        "ai-agent-skills",
-        "ai-agents",
-        "ai-engineering",
-        "design-systems",
-        "developer-tools",
-        "product-design",
-        "research",
-        "user-research",
-        "ux-design",
-        "ux-writing",
-        "verification",
-        "writing"
-      ],
-      "owner": {
-        "login": "ejct",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/1274162?v=4",
-        "url": "https://github.com/ejct"
-      },
-      "createdAt": "2026-11-21T07:21:53Z",
-      "updatedAt": "2026-12-19T22:26:21Z",
-      "firstSeenAt": "2026-12-20T14:08:28.464Z",
+      "firstSeenAt": "2026-12-21T17:38:37.471Z",
       "isNew": true,
       "existing": false
     },
@@ -360,7 +360,7 @@
       },
       "createdAt": "2020-06-02T21:49:05Z",
       "updatedAt": "2026-12-14T08:34:39Z",
-      "firstSeenAt": "2026-12-20T14:08:28.464Z",
+      "firstSeenAt": "2026-12-21T17:38:37.471Z",
       "isNew": true,
       "existing": false
     },
@@ -389,7 +389,7 @@
       },
       "createdAt": "2017-07-18T12:48:20Z",
       "updatedAt": "2026-12-14T08:34:33Z",
-      "firstSeenAt": "2026-12-20T14:08:28.464Z",
+      "firstSeenAt": "2026-12-21T17:38:37.471Z",
       "isNew": true,
       "existing": false
     },
@@ -419,7 +419,7 @@
       },
       "createdAt": "2026-03-26T02:47:28Z",
       "updatedAt": "2026-05-26T16:51:16Z",
-      "firstSeenAt": "2026-12-20T14:08:28.464Z",
+      "firstSeenAt": "2026-12-21T17:38:37.471Z",
       "isNew": true,
       "existing": false
     },
@@ -464,7 +464,7 @@
       },
       "createdAt": "2026-04-26T21:45:32Z",
       "updatedAt": "2026-12-12T00:29:34Z",
-      "firstSeenAt": "2026-12-20T14:08:28.464Z",
+      "firstSeenAt": "2026-12-21T17:38:37.471Z",
       "isNew": true,
       "existing": false
     },
@@ -502,7 +502,7 @@
       },
       "createdAt": "2026-04-20T08:25:05Z",
       "updatedAt": "2026-10-26T03:42:56Z",
-      "firstSeenAt": "2026-12-20T14:08:28.464Z",
+      "firstSeenAt": "2026-12-21T17:38:37.471Z",
       "isNew": true,
       "existing": false
     },
@@ -541,7 +541,7 @@
       },
       "createdAt": "2019-07-07T19:44:31Z",
       "updatedAt": "2026-12-14T08:34:13Z",
-      "firstSeenAt": "2026-12-20T14:08:28.464Z",
+      "firstSeenAt": "2026-12-21T17:38:37.471Z",
       "isNew": true,
       "existing": false
     },
@@ -571,7 +571,7 @@
       },
       "createdAt": "2017-07-05T15:51:51Z",
       "updatedAt": "2025-08-27T12:13:19Z",
-      "firstSeenAt": "2026-12-20T14:08:28.464Z",
+      "firstSeenAt": "2026-12-21T17:38:37.471Z",
       "isNew": true,
       "existing": false
     },
@@ -606,7 +606,7 @@
       },
       "createdAt": "2026-04-17T02:58:51Z",
       "updatedAt": "2026-12-14T08:35:15Z",
-      "firstSeenAt": "2026-12-20T14:08:28.464Z",
+      "firstSeenAt": "2026-12-21T17:38:37.471Z",
       "isNew": true,
       "existing": false
     },
@@ -638,7 +638,7 @@
       },
       "createdAt": "2026-08-17T05:58:46Z",
       "updatedAt": "2026-09-02T14:32:30Z",
-      "firstSeenAt": "2026-12-20T14:08:28.464Z",
+      "firstSeenAt": "2026-12-21T17:38:37.471Z",
       "isNew": true,
       "existing": false
     },
@@ -683,7 +683,7 @@
       },
       "createdAt": "2026-04-09T15:07:14Z",
       "updatedAt": "2026-10-13T15:16:34Z",
-      "firstSeenAt": "2026-12-20T14:08:28.464Z",
+      "firstSeenAt": "2026-12-21T17:38:37.471Z",
       "isNew": true,
       "existing": false
     },
@@ -714,7 +714,7 @@
       },
       "createdAt": "2022-02-16T11:09:38Z",
       "updatedAt": "2025-07-08T09:32:47Z",
-      "firstSeenAt": "2026-12-20T14:08:28.464Z",
+      "firstSeenAt": "2026-12-21T17:38:37.471Z",
       "isNew": true,
       "existing": false
     },
@@ -757,7 +757,7 @@
       },
       "createdAt": "2020-12-24T15:47:39Z",
       "updatedAt": "2026-10-09T14:43:35Z",
-      "firstSeenAt": "2026-12-20T14:08:28.464Z",
+      "firstSeenAt": "2026-12-21T17:38:37.471Z",
       "isNew": true,
       "existing": false
     },
@@ -789,7 +789,7 @@
       },
       "createdAt": "2019-12-04T18:55:53Z",
       "updatedAt": "2025-07-03T08:22:09Z",
-      "firstSeenAt": "2026-12-20T14:08:28.464Z",
+      "firstSeenAt": "2026-12-21T17:38:37.471Z",
       "isNew": true,
       "existing": false
     },
@@ -823,7 +823,7 @@
       },
       "createdAt": "2026-08-26T12:30:52Z",
       "updatedAt": "2026-09-02T17:49:52Z",
-      "firstSeenAt": "2026-12-20T14:08:28.464Z",
+      "firstSeenAt": "2026-12-21T17:38:37.471Z",
       "isNew": true,
       "existing": false
     },
@@ -856,7 +856,7 @@
       },
       "createdAt": "2026-03-19T16:06:21Z",
       "updatedAt": "2026-04-23T03:33:54Z",
-      "firstSeenAt": "2026-12-20T14:08:28.464Z",
+      "firstSeenAt": "2026-12-21T17:38:37.471Z",
       "isNew": true,
       "existing": false
     },
@@ -887,7 +887,7 @@
       },
       "createdAt": "2019-12-20T22:12:02Z",
       "updatedAt": "2026-10-28T17:32:26Z",
-      "firstSeenAt": "2026-12-20T14:08:28.464Z",
+      "firstSeenAt": "2026-12-21T17:38:37.471Z",
       "isNew": true,
       "existing": false
     },
@@ -917,7 +917,7 @@
       },
       "createdAt": "2026-06-15T20:31:48Z",
       "updatedAt": "2026-12-20T12:58:04Z",
-      "firstSeenAt": "2026-12-20T14:08:28.464Z",
+      "firstSeenAt": "2026-12-21T17:38:37.471Z",
       "isNew": true,
       "existing": false
     },
@@ -950,7 +950,7 @@
       },
       "createdAt": "2026-06-15T06:52:44Z",
       "updatedAt": "2026-07-19T13:46:32Z",
-      "firstSeenAt": "2026-12-20T14:08:28.464Z",
+      "firstSeenAt": "2026-12-21T17:38:37.471Z",
       "isNew": true,
       "existing": false
     },
@@ -981,7 +981,7 @@
       },
       "createdAt": "2021-02-14T21:45:05Z",
       "updatedAt": "2026-10-28T17:31:27Z",
-      "firstSeenAt": "2026-12-20T14:08:28.464Z",
+      "firstSeenAt": "2026-12-21T17:38:37.471Z",
       "isNew": true,
       "existing": false
     },
@@ -1014,7 +1014,7 @@
       },
       "createdAt": "2021-07-13T20:09:38Z",
       "updatedAt": "2025-01-15T06:25:42Z",
-      "firstSeenAt": "2026-12-20T14:08:28.464Z",
+      "firstSeenAt": "2026-12-21T17:38:37.471Z",
       "isNew": true,
       "existing": false
     },
@@ -1042,7 +1042,7 @@
       },
       "createdAt": "2018-01-31T09:50:05Z",
       "updatedAt": "2024-10-02T11:54:40Z",
-      "firstSeenAt": "2026-12-20T14:08:28.464Z",
+      "firstSeenAt": "2026-12-21T17:38:37.471Z",
       "isNew": true,
       "existing": false
     },
@@ -1087,7 +1087,7 @@
       },
       "createdAt": "2026-09-01T20:55:37Z",
       "updatedAt": "2026-11-13T08:16:51Z",
-      "firstSeenAt": "2026-12-20T14:08:28.464Z",
+      "firstSeenAt": "2026-12-21T17:38:37.471Z",
       "isNew": true,
       "existing": false
     },
@@ -1130,7 +1130,7 @@
       },
       "createdAt": "2026-12-07T17:41:15Z",
       "updatedAt": "2026-12-18T14:30:11Z",
-      "firstSeenAt": "2026-12-20T14:08:28.464Z",
+      "firstSeenAt": "2026-12-21T17:38:37.471Z",
       "isNew": true,
       "existing": false
     },
@@ -1159,7 +1159,7 @@
       },
       "createdAt": "2024-06-12T16:38:27Z",
       "updatedAt": "2026-01-08T11:34:11Z",
-      "firstSeenAt": "2026-12-20T14:08:28.464Z",
+      "firstSeenAt": "2026-12-21T17:38:37.471Z",
       "isNew": true,
       "existing": false
     },
@@ -1200,7 +1200,7 @@
       },
       "createdAt": "2026-08-24T12:53:24Z",
       "updatedAt": "2026-09-16T07:56:39Z",
-      "firstSeenAt": "2026-12-20T14:08:28.464Z",
+      "firstSeenAt": "2026-12-21T17:38:37.471Z",
       "isNew": true,
       "existing": false
     },
@@ -1235,7 +1235,7 @@
       },
       "createdAt": "2026-03-05T07:37:39Z",
       "updatedAt": "2026-10-22T08:11:29Z",
-      "firstSeenAt": "2026-12-20T14:08:28.464Z",
+      "firstSeenAt": "2026-12-21T17:38:37.471Z",
       "isNew": true,
       "existing": false
     },
@@ -1280,7 +1280,7 @@
       },
       "createdAt": "2026-09-14T16:32:44Z",
       "updatedAt": "2026-12-11T07:55:59Z",
-      "firstSeenAt": "2026-12-20T14:08:28.464Z",
+      "firstSeenAt": "2026-12-21T17:38:37.471Z",
       "isNew": true,
       "existing": false
     },
@@ -1312,40 +1312,7 @@
       },
       "createdAt": "2026-11-22T21:31:28Z",
       "updatedAt": "2026-12-11T16:03:52Z",
-      "firstSeenAt": "2026-12-20T14:08:28.464Z",
-      "isNew": true,
-      "existing": false
-    },
-    {
-      "id": "gh-topic-1212579337",
-      "repoId": 1212579337,
-      "fullName": "chuxin-wenxiang/virtual_user_skill",
-      "name": "virtual_user_skill",
-      "description": "AI virtual users powered by 54k+ real, anonymized user-research scenarios. Stop interviewing prompt-engineered personas.",
-      "url": "https://github.com/chuxin-wenxiang/virtual_user_skill",
-      "homepage": null,
-      "stars": 4,
-      "forks": 0,
-      "watchers": 4,
-      "language": "Python",
-      "topics": [
-        "ai-agent",
-        "llm",
-        "persona",
-        "qoder-skill",
-        "user-interview",
-        "user-research",
-        "ux-research",
-        "vector-search"
-      ],
-      "owner": {
-        "login": "chuxin-wenxiang",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/275667741?v=4",
-        "url": "https://github.com/chuxin-wenxiang"
-      },
-      "createdAt": "2026-04-16T14:16:34Z",
-      "updatedAt": "2026-10-31T04:28:08Z",
-      "firstSeenAt": "2026-12-20T14:08:28.464Z",
+      "firstSeenAt": "2026-12-21T17:38:37.471Z",
       "isNew": true,
       "existing": false
     },
@@ -1390,7 +1357,7 @@
       },
       "createdAt": "2026-12-07T11:13:38Z",
       "updatedAt": "2026-12-15T01:53:40Z",
-      "firstSeenAt": "2026-12-20T14:08:28.464Z",
+      "firstSeenAt": "2026-12-21T17:38:37.471Z",
       "isNew": true,
       "existing": false
     },
@@ -1420,7 +1387,40 @@
       },
       "createdAt": "2026-02-27T01:56:03Z",
       "updatedAt": "2026-11-28T16:08:49Z",
-      "firstSeenAt": "2026-12-20T14:08:28.464Z",
+      "firstSeenAt": "2026-12-21T17:38:37.471Z",
+      "isNew": true,
+      "existing": false
+    },
+    {
+      "id": "gh-topic-1212579337",
+      "repoId": 1212579337,
+      "fullName": "chuxin-wenxiang/virtual_user_skill",
+      "name": "virtual_user_skill",
+      "description": "AI virtual users powered by 54k+ real, anonymized user-research scenarios. Stop interviewing prompt-engineered personas.",
+      "url": "https://github.com/chuxin-wenxiang/virtual_user_skill",
+      "homepage": null,
+      "stars": 4,
+      "forks": 0,
+      "watchers": 4,
+      "language": "Python",
+      "topics": [
+        "ai-agent",
+        "llm",
+        "persona",
+        "qoder-skill",
+        "user-interview",
+        "user-research",
+        "ux-research",
+        "vector-search"
+      ],
+      "owner": {
+        "login": "chuxin-wenxiang",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/275667741?v=4",
+        "url": "https://github.com/chuxin-wenxiang"
+      },
+      "createdAt": "2026-04-16T14:16:34Z",
+      "updatedAt": "2026-10-31T04:28:08Z",
+      "firstSeenAt": "2026-12-21T17:38:37.471Z",
       "isNew": true,
       "existing": false
     },
@@ -1462,7 +1462,7 @@
       },
       "createdAt": "2026-06-14T12:50:59Z",
       "updatedAt": "2026-11-09T11:33:49Z",
-      "firstSeenAt": "2026-12-20T14:08:28.464Z",
+      "firstSeenAt": "2026-12-21T17:38:37.471Z",
       "isNew": true,
       "existing": false
     },
@@ -1491,7 +1491,7 @@
       },
       "createdAt": "2020-07-03T21:49:17Z",
       "updatedAt": "2025-08-25T16:53:20Z",
-      "firstSeenAt": "2026-12-20T14:08:28.464Z",
+      "firstSeenAt": "2026-12-21T17:38:37.471Z",
       "isNew": true,
       "existing": false
     },
@@ -1521,7 +1521,7 @@
       },
       "createdAt": "2026-10-02T13:41:35Z",
       "updatedAt": "2026-11-27T17:07:45Z",
-      "firstSeenAt": "2026-12-20T14:08:28.464Z",
+      "firstSeenAt": "2026-12-21T17:38:37.471Z",
       "isNew": true,
       "existing": false
     },
@@ -1555,7 +1555,7 @@
       },
       "createdAt": "2026-06-07T18:13:13Z",
       "updatedAt": "2026-11-12T10:34:59Z",
-      "firstSeenAt": "2026-12-20T14:08:28.464Z",
+      "firstSeenAt": "2026-12-21T17:38:37.471Z",
       "isNew": true,
       "existing": false
     },
@@ -1592,7 +1592,7 @@
       },
       "createdAt": "2026-03-30T08:00:55Z",
       "updatedAt": "2026-09-21T08:44:10Z",
-      "firstSeenAt": "2026-12-20T14:08:28.464Z",
+      "firstSeenAt": "2026-12-21T17:38:37.471Z",
       "isNew": true,
       "existing": false
     },
@@ -1626,7 +1626,7 @@
       },
       "createdAt": "2026-11-12T16:40:47Z",
       "updatedAt": "2026-11-12T22:06:24Z",
-      "firstSeenAt": "2026-12-20T14:08:28.464Z",
+      "firstSeenAt": "2026-12-21T17:38:37.471Z",
       "isNew": true,
       "existing": false
     },
@@ -1658,7 +1658,76 @@
       },
       "createdAt": "2022-11-02T17:02:53Z",
       "updatedAt": "2026-07-02T17:40:57Z",
-      "firstSeenAt": "2026-12-20T14:08:28.464Z",
+      "firstSeenAt": "2026-12-21T17:38:37.471Z",
+      "isNew": true,
+      "existing": false
+    },
+    {
+      "id": "gh-topic-976397198",
+      "repoId": 976397198,
+      "fullName": "xhandlr/vocacion360-uxd",
+      "name": "vocacion360-uxd",
+      "description": "🎓 UX/UI case study for Vocación360, a vocational guidance platform for Chilean high school students. Includes user research, personas, wireframes, and high-fidelity prototype in Figma.",
+      "url": "https://github.com/xhandlr/vocacion360-uxd",
+      "homepage": "https://www.figma.com/proto/4I57N9A64JHSH1Dtd84zdq/Vocaci%C3%B3n360-Oficial",
+      "stars": 3,
+      "forks": 2,
+      "watchers": 3,
+      "language": null,
+      "topics": [
+        "figma",
+        "student-project",
+        "user-research",
+        "ux-design"
+      ],
+      "owner": {
+        "login": "xhandlr",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/142446228?v=4",
+        "url": "https://github.com/xhandlr"
+      },
+      "createdAt": "2025-05-02T03:26:09Z",
+      "updatedAt": "2026-05-12T07:38:42Z",
+      "firstSeenAt": "2026-12-21T17:38:37.471Z",
+      "isNew": true,
+      "existing": false
+    },
+    {
+      "id": "gh-topic-1255518414",
+      "repoId": 1255518414,
+      "fullName": "Jessmatth/ai-product-building",
+      "name": "ai-product-building",
+      "description": "Prompts + Claude Code skills for building AI products.   Phase-organized: strategy → discovery → build → launch. Three skills   included.",
+      "url": "https://github.com/Jessmatth/ai-product-building",
+      "homepage": null,
+      "stars": 3,
+      "forks": 0,
+      "watchers": 3,
+      "language": "HTML",
+      "topics": [
+        "ab-testing",
+        "ai-product-development",
+        "claude-code",
+        "claude-code-skills",
+        "founder-tools",
+        "landing-page",
+        "llm-prompts",
+        "mvp",
+        "prd",
+        "product-discovery",
+        "product-management",
+        "prompt-engineering",
+        "prompt-library",
+        "startup-tools",
+        "user-research"
+      ],
+      "owner": {
+        "login": "Jessmatth",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/69221216?v=4",
+        "url": "https://github.com/Jessmatth"
+      },
+      "createdAt": "2026-05-31T23:25:54Z",
+      "updatedAt": "2026-07-31T19:57:43Z",
+      "firstSeenAt": "2026-12-21T17:38:37.471Z",
       "isNew": true,
       "existing": false
     },
@@ -1703,76 +1772,7 @@
       },
       "createdAt": "2026-08-05T07:58:56Z",
       "updatedAt": "2026-12-05T12:38:23Z",
-      "firstSeenAt": "2026-12-20T14:08:28.464Z",
-      "isNew": true,
-      "existing": false
-    },
-    {
-      "id": "gh-topic-976397198",
-      "repoId": 976397198,
-      "fullName": "xhandlr/vocacion360-uxd",
-      "name": "vocacion360-uxd",
-      "description": "🎓 UX/UI case study for Vocación360, a vocational guidance platform for Chilean high school students. Includes user research, personas, wireframes, and high-fidelity prototype in Figma.",
-      "url": "https://github.com/xhandlr/vocacion360-uxd",
-      "homepage": "https://www.figma.com/proto/4I57N9A64JHSH1Dtd84zdq/Vocaci%C3%B3n360-Oficial",
-      "stars": 3,
-      "forks": 2,
-      "watchers": 3,
-      "language": null,
-      "topics": [
-        "figma",
-        "student-project",
-        "user-research",
-        "ux-design"
-      ],
-      "owner": {
-        "login": "xhandlr",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/142446228?v=4",
-        "url": "https://github.com/xhandlr"
-      },
-      "createdAt": "2025-05-02T03:26:09Z",
-      "updatedAt": "2026-05-12T07:38:42Z",
-      "firstSeenAt": "2026-12-20T14:08:28.464Z",
-      "isNew": true,
-      "existing": false
-    },
-    {
-      "id": "gh-topic-1255518414",
-      "repoId": 1255518414,
-      "fullName": "Jessmatth/ai-product-building",
-      "name": "ai-product-building",
-      "description": "Prompts + Claude Code skills for building AI products.   Phase-organized: strategy → discovery → build → launch. Three skills   included.",
-      "url": "https://github.com/Jessmatth/ai-product-building",
-      "homepage": null,
-      "stars": 3,
-      "forks": 0,
-      "watchers": 3,
-      "language": "HTML",
-      "topics": [
-        "ab-testing",
-        "ai-product-development",
-        "claude-code",
-        "claude-code-skills",
-        "founder-tools",
-        "landing-page",
-        "llm-prompts",
-        "mvp",
-        "prd",
-        "product-discovery",
-        "product-management",
-        "prompt-engineering",
-        "prompt-library",
-        "startup-tools",
-        "user-research"
-      ],
-      "owner": {
-        "login": "Jessmatth",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/69221216?v=4",
-        "url": "https://github.com/Jessmatth"
-      },
-      "createdAt": "2026-05-31T23:25:54Z",
-      "updatedAt": "2026-07-31T19:57:43Z",
-      "firstSeenAt": "2026-12-20T14:08:28.464Z",
+      "firstSeenAt": "2026-12-21T17:38:37.471Z",
       "isNew": true,
       "existing": false
     }

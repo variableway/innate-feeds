@@ -1,6 +1,6 @@
 {
   "topic": "rag",
-  "fetchedAt": "2026-12-20T14:03:22.094Z",
+  "fetchedAt": "2026-12-21T17:32:40.055Z",
   "count": 50,
   "newCount": 20,
   "existingCount": 30,
@@ -13,9 +13,9 @@
       "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
       "url": "https://github.com/Graphify-Labs/graphify",
       "homepage": "graphify.com",
-      "stars": 163039,
-      "forks": 15772,
-      "watchers": 163039,
+      "stars": 163519,
+      "forks": 15814,
+      "watchers": 163519,
       "language": "Python",
       "topics": [
         "ai-agents",
@@ -45,8 +45,8 @@
         "url": "https://github.com/Graphify-Labs"
       },
       "createdAt": "2026-04-03T15:49:07Z",
-      "updatedAt": "2026-12-20T13:49:14Z",
-      "firstSeenAt": "2026-12-20T14:03:22.094Z",
+      "updatedAt": "2026-12-21T17:31:35Z",
+      "firstSeenAt": "2026-12-21T17:32:40.055Z",
       "isNew": true,
       "existing": true
     },
@@ -58,9 +58,9 @@
       "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
       "url": "https://github.com/open-webui/open-webui",
       "homepage": "https://openwebui.com",
-      "stars": 161574,
-      "forks": 23430,
-      "watchers": 161574,
+      "stars": 161664,
+      "forks": 23447,
+      "watchers": 161664,
       "language": "Svelte",
       "topics": [
         "ai",
@@ -85,8 +85,8 @@
         "url": "https://github.com/open-webui"
       },
       "createdAt": "2023-10-06T22:08:27Z",
-      "updatedAt": "2026-12-20T14:02:40Z",
-      "firstSeenAt": "2026-12-20T14:03:22.094Z",
+      "updatedAt": "2026-12-21T17:28:54Z",
+      "firstSeenAt": "2026-12-21T17:32:40.055Z",
       "isNew": true,
       "existing": true
     },
@@ -98,9 +98,9 @@
       "description": "The agent engineering platform.",
       "url": "https://github.com/langchain-ai/langchain",
       "homepage": "https://docs.langchain.com/langchain/",
-      "stars": 150988,
-      "forks": 25346,
-      "watchers": 150988,
+      "stars": 151032,
+      "forks": 25356,
+      "watchers": 151032,
       "language": "Python",
       "topics": [
         "agents",
@@ -130,8 +130,8 @@
         "url": "https://github.com/langchain-ai"
       },
       "createdAt": "2022-10-17T02:58:36Z",
-      "updatedAt": "2026-12-20T13:54:30Z",
-      "firstSeenAt": "2026-12-20T14:03:22.094Z",
+      "updatedAt": "2026-12-21T17:22:48Z",
+      "firstSeenAt": "2026-12-21T17:32:40.055Z",
       "isNew": true,
       "existing": false
     },
@@ -143,9 +143,9 @@
       "description": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
       "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "homepage": "https://www.theunwindai.com",
-      "stars": 148643,
-      "forks": 21939,
-      "watchers": 148643,
+      "stars": 148783,
+      "forks": 21961,
+      "watchers": 148783,
       "language": "Python",
       "topics": [
         "agents",
@@ -159,8 +159,8 @@
         "url": "https://github.com/Shubhamsaboo"
       },
       "createdAt": "2024-04-29T05:30:25Z",
-      "updatedAt": "2026-12-20T13:36:00Z",
-      "firstSeenAt": "2026-12-20T14:03:22.094Z",
+      "updatedAt": "2026-12-21T17:11:52Z",
+      "firstSeenAt": "2026-12-21T17:32:40.055Z",
       "isNew": true,
       "existing": true
     },
@@ -172,9 +172,9 @@
       "description": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More",
       "url": "https://github.com/thedotmack/claude-mem",
       "homepage": "https://claude-mem.ai",
-      "stars": 123540,
-      "forks": 10874,
-      "watchers": 123540,
+      "stars": 123700,
+      "forks": 10900,
+      "watchers": 123700,
       "language": "TypeScript",
       "topics": [
         "ai",
@@ -204,8 +204,8 @@
         "url": "https://github.com/thedotmack"
       },
       "createdAt": "2025-08-31T20:50:03Z",
-      "updatedAt": "2026-12-20T14:00:12Z",
-      "firstSeenAt": "2026-12-20T14:03:22.094Z",
+      "updatedAt": "2026-12-21T17:31:17Z",
+      "firstSeenAt": "2026-12-21T17:32:40.055Z",
       "isNew": true,
       "existing": true
     },
@@ -217,9 +217,9 @@
       "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
       "url": "https://github.com/infiniflow/ragflow",
       "homepage": "https://ragflow.io",
-      "stars": 95722,
-      "forks": 11657,
-      "watchers": 95722,
+      "stars": 95764,
+      "forks": 11664,
+      "watchers": 95764,
       "language": "Go",
       "topics": [
         "agent-harness",
@@ -245,8 +245,8 @@
         "url": "https://github.com/infiniflow"
       },
       "createdAt": "2023-12-12T06:13:13Z",
-      "updatedAt": "2026-12-20T14:02:28Z",
-      "firstSeenAt": "2026-12-20T14:03:22.094Z",
+      "updatedAt": "2026-12-21T17:19:03Z",
+      "firstSeenAt": "2026-12-21T17:32:40.055Z",
       "isNew": true,
       "existing": true
     },
@@ -258,9 +258,9 @@
       "description": "Turn any PDF or image document into structured data for your AI. A powerful, lightweight OCR toolkit that bridges the gap between images/PDFs and LLMs. Supports 100+ languages.",
       "url": "https://github.com/PaddlePaddle/PaddleOCR",
       "homepage": "https://www.paddleocr.com",
-      "stars": 94724,
-      "forks": 11839,
-      "watchers": 94724,
+      "stars": 94791,
+      "forks": 11846,
+      "watchers": 94791,
       "language": "Python",
       "topics": [
         "ai4science",
@@ -283,8 +283,8 @@
         "url": "https://github.com/PaddlePaddle"
       },
       "createdAt": "2020-05-08T10:38:16Z",
-      "updatedAt": "2026-12-20T14:03:00Z",
-      "firstSeenAt": "2026-12-20T14:03:22.094Z",
+      "updatedAt": "2026-12-21T16:14:34Z",
+      "firstSeenAt": "2026-12-21T17:32:40.055Z",
       "isNew": true,
       "existing": true
     },
@@ -296,9 +296,9 @@
       "description": "📚 《从零开始构建智能体》——从零开始的智能体原理与实践教程",
       "url": "https://github.com/datawhalechina/hello-agents",
       "homepage": "https://hello-agents.datawhale.cc",
-      "stars": 90258,
-      "forks": 11267,
-      "watchers": 90258,
+      "stars": 90490,
+      "forks": 11289,
+      "watchers": 90490,
       "language": "Python",
       "topics": [
         "agent",
@@ -312,8 +312,8 @@
         "url": "https://github.com/datawhalechina"
       },
       "createdAt": "2025-09-07T09:50:24Z",
-      "updatedAt": "2026-12-20T13:55:35Z",
-      "firstSeenAt": "2026-12-20T14:03:22.094Z",
+      "updatedAt": "2026-12-21T17:20:39Z",
+      "firstSeenAt": "2026-12-21T17:32:40.055Z",
       "isNew": true,
       "existing": true
     },
@@ -325,9 +325,9 @@
       "description": "Official Crawl4AI Cloud: a hosted web scraping, extraction, and search API for AI agents. Free API key, 1,000 credits a month, no card. Fully open source: this repo is the Apache-2.0 crawler that powers it, and you can self-host it.",
       "url": "https://github.com/unclecode/crawl4ai",
       "homepage": "https://crawl4ai.com/signin/?ref=github-about",
-      "stars": 89219,
-      "forks": 9345,
-      "watchers": 89219,
+      "stars": 89263,
+      "forks": 9355,
+      "watchers": 89263,
       "language": "Python",
       "topics": [
         "ai",
@@ -353,8 +353,8 @@
         "url": "https://github.com/unclecode"
       },
       "createdAt": "2024-05-09T09:48:50Z",
-      "updatedAt": "2026-12-20T14:02:09Z",
-      "firstSeenAt": "2026-12-20T14:03:22.094Z",
+      "updatedAt": "2026-12-21T17:29:09Z",
+      "firstSeenAt": "2026-12-21T17:32:40.055Z",
       "isNew": true,
       "existing": true
     },
@@ -366,9 +366,9 @@
       "description": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.",
       "url": "https://github.com/headroomlabs-ai/headroom",
       "homepage": "https://docs.headroomlabs.ai/docs",
-      "stars": 82366,
-      "forks": 6542,
-      "watchers": 82366,
+      "stars": 82425,
+      "forks": 6552,
+      "watchers": 82425,
       "language": "Python",
       "topics": [
         "agent",
@@ -398,8 +398,8 @@
         "url": "https://github.com/headroomlabs-ai"
       },
       "createdAt": "2026-01-07T19:58:51Z",
-      "updatedAt": "2026-12-20T13:52:04Z",
-      "firstSeenAt": "2026-12-20T14:03:22.094Z",
+      "updatedAt": "2026-12-21T16:53:20Z",
+      "firstSeenAt": "2026-12-21T17:32:40.055Z",
       "isNew": true,
       "existing": true
     },
@@ -411,9 +411,9 @@
       "description": "🐙 Guides, papers, lessons, notebooks and resources for prompt engineering, context engineering, RAG, and AI Agents.",
       "url": "https://github.com/dair-ai/Prompt-Engineering-Guide",
       "homepage": "https://www.promptingguide.ai/",
-      "stars": 80934,
-      "forks": 8841,
-      "watchers": 80934,
+      "stars": 80957,
+      "forks": 8847,
+      "watchers": 80957,
       "language": "MDX",
       "topics": [
         "agent",
@@ -434,8 +434,8 @@
         "url": "https://github.com/dair-ai"
       },
       "createdAt": "2022-12-16T16:04:50Z",
-      "updatedAt": "2026-12-20T13:18:29Z",
-      "firstSeenAt": "2026-12-20T14:03:22.094Z",
+      "updatedAt": "2026-12-21T17:27:17Z",
+      "firstSeenAt": "2026-12-21T17:32:40.055Z",
       "isNew": true,
       "existing": false
     },
@@ -447,9 +447,9 @@
       "description": "The Memory Layer for AI Agents - Drop-in memory infrastructure for AI agents and apps. Context that persists. Built for production.",
       "url": "https://github.com/mem0ai/mem0",
       "homepage": "https://mem0.ai",
-      "stars": 70747,
-      "forks": 8478,
-      "watchers": 70747,
+      "stars": 70795,
+      "forks": 8486,
+      "watchers": 70795,
       "language": "Python",
       "topics": [
         "agentic-memory",
@@ -473,8 +473,8 @@
         "url": "https://github.com/mem0ai"
       },
       "createdAt": "2023-06-20T08:58:36Z",
-      "updatedAt": "2026-12-20T13:47:29Z",
-      "firstSeenAt": "2026-12-20T14:03:22.094Z",
+      "updatedAt": "2026-12-21T17:23:05Z",
+      "firstSeenAt": "2026-12-21T17:32:40.055Z",
       "isNew": true,
       "existing": false
     },
@@ -486,9 +486,9 @@
       "description": "Stop renting your intelligence. Own it with AnythingLLM. Everything you need for a powerful local-first agent experience ",
       "url": "https://github.com/Mintplex-Labs/anything-llm",
       "homepage": "https://anythingllm.com",
-      "stars": 69440,
-      "forks": 7896,
-      "watchers": 69440,
+      "stars": 69471,
+      "forks": 7901,
+      "watchers": 69471,
       "language": "JavaScript",
       "topics": [
         "agent-computer",
@@ -513,8 +513,8 @@
         "url": "https://github.com/Mintplex-Labs"
       },
       "createdAt": "2023-06-04T02:29:14Z",
-      "updatedAt": "2026-12-20T13:50:00Z",
-      "firstSeenAt": "2026-12-20T14:03:22.094Z",
+      "updatedAt": "2026-12-21T17:15:36Z",
+      "firstSeenAt": "2026-12-21T17:32:40.055Z",
       "isNew": true,
       "existing": false
     },
@@ -526,9 +526,9 @@
       "description": "DeepTutor: Lifelong Personalized Tutoring. Open-Source Docs: https://deeptutor.info",
       "url": "https://github.com/HKUDS/DeepTutor",
       "homepage": "http://arxiv.org/abs/2604.26962",
-      "stars": 68377,
-      "forks": 8287,
-      "watchers": 68377,
+      "stars": 68587,
+      "forks": 8310,
+      "watchers": 68587,
       "language": "Python",
       "topics": [
         "ai-agents",
@@ -547,8 +547,8 @@
         "url": "https://github.com/HKUDS"
       },
       "createdAt": "2025-12-28T15:35:54Z",
-      "updatedAt": "2026-12-20T13:57:59Z",
-      "firstSeenAt": "2026-12-20T14:03:22.094Z",
+      "updatedAt": "2026-12-21T17:21:53Z",
+      "firstSeenAt": "2026-12-21T17:32:40.055Z",
       "isNew": true,
       "existing": true
     },
@@ -560,9 +560,9 @@
       "description": "《深入理解 AI Agent：设计原理与工程实践》（李博杰 著）开源主仓库：全书正文、编译版 PDF 与按章配套代码",
       "url": "https://github.com/bojieli/ai-agent-book",
       "homepage": null,
-      "stars": 61818,
-      "forks": 7306,
-      "watchers": 61818,
+      "stars": 61886,
+      "forks": 7318,
+      "watchers": 61886,
       "language": "Python",
       "topics": [
         "agent",
@@ -585,8 +585,8 @@
         "url": "https://github.com/bojieli"
       },
       "createdAt": "2025-09-09T02:41:44Z",
-      "updatedAt": "2026-12-20T13:58:01Z",
-      "firstSeenAt": "2026-12-20T14:03:22.094Z",
+      "updatedAt": "2026-12-21T17:16:32Z",
+      "firstSeenAt": "2026-12-21T17:32:40.055Z",
       "isNew": true,
       "existing": true
     },
@@ -598,9 +598,9 @@
       "description": "A no-code RAG server that keeps answers in sync with your documents. Works with 8 vector databases. Built on Pathway.",
       "url": "https://github.com/pathwaycom/serviette",
       "homepage": "https://github.com/pathwaycom/serviette/blob/main/docs/README.md",
-      "stars": 58567,
-      "forks": 1534,
-      "watchers": 58567,
+      "stars": 58565,
+      "forks": 1536,
+      "watchers": 58565,
       "language": "Python",
       "topics": [
         "chromadb",
@@ -630,8 +630,8 @@
         "url": "https://github.com/pathwaycom"
       },
       "createdAt": "2023-07-19T08:43:37Z",
-      "updatedAt": "2026-12-20T13:11:28Z",
-      "firstSeenAt": "2026-12-20T14:03:22.094Z",
+      "updatedAt": "2026-12-21T16:46:30Z",
+      "firstSeenAt": "2026-12-21T17:32:40.055Z",
       "isNew": true,
       "existing": false
     },
@@ -644,7 +644,7 @@
       "url": "https://github.com/FlowiseAI/Flowise",
       "homepage": "https://flowiseai.com",
       "stars": 55626,
-      "forks": 25075,
+      "forks": 25067,
       "watchers": 55626,
       "language": "TypeScript",
       "topics": [
@@ -672,8 +672,8 @@
         "url": "https://github.com/FlowiseAI"
       },
       "createdAt": "2023-03-31T12:23:09Z",
-      "updatedAt": "2026-12-20T13:15:20Z",
-      "firstSeenAt": "2026-12-20T14:03:22.094Z",
+      "updatedAt": "2026-12-21T09:54:24Z",
+      "firstSeenAt": "2026-12-21T17:32:40.055Z",
       "isNew": true,
       "existing": false
     },
@@ -685,9 +685,9 @@
       "description": "Your AI workspace for models, agents, and productivity.",
       "url": "https://github.com/CherryHQ/cherry-studio",
       "homepage": "https://cherryai.com",
-      "stars": 54609,
-      "forks": 5419,
-      "watchers": 54609,
+      "stars": 54670,
+      "forks": 5426,
+      "watchers": 54670,
       "language": "TypeScript",
       "topics": [
         "agent-skills",
@@ -710,8 +710,8 @@
         "url": "https://github.com/CherryHQ"
       },
       "createdAt": "2024-05-24T01:56:26Z",
-      "updatedAt": "2026-12-20T13:55:18Z",
-      "firstSeenAt": "2026-12-20T14:03:22.094Z",
+      "updatedAt": "2026-12-21T17:31:51Z",
+      "firstSeenAt": "2026-12-21T17:32:40.055Z",
       "isNew": true,
       "existing": true
     },
@@ -723,9 +723,9 @@
       "description": "LlamaIndex is the document processing platform for AI",
       "url": "https://github.com/run-llama/llama_index",
       "homepage": "https://developers.llamaindex.ai",
-      "stars": 53309,
-      "forks": 8861,
-      "watchers": 53309,
+      "stars": 53323,
+      "forks": 8876,
+      "watchers": 53323,
       "language": "Python",
       "topics": [
         "agents",
@@ -745,8 +745,8 @@
         "url": "https://github.com/run-llama"
       },
       "createdAt": "2022-11-02T04:24:54Z",
-      "updatedAt": "2026-12-20T12:25:00Z",
-      "firstSeenAt": "2026-12-20T14:03:22.094Z",
+      "updatedAt": "2026-12-21T17:16:40Z",
+      "firstSeenAt": "2026-12-21T17:32:40.055Z",
       "isNew": true,
       "existing": false
     },
@@ -758,9 +758,9 @@
       "description": "一款免费开源的 AI 低代码平台，也是 AI 时代构建复杂业务系统的开源基座！权限、多租户、工作流、报表、大屏、AI 知识库等通用能力开箱即用，AI 只需生成业务差异部分。AI Skills 一句话生成完整系统——建表、前后端代码、菜单权限、BPM 流程、表单、报表、大屏全自动。内置 AI 应用平台（聊天、知识库、流程编排、MCP），兼容主流大模型",
       "url": "https://github.com/jeecgboot/JeecgBoot",
       "homepage": "https://jeecg.com",
-      "stars": 48849,
+      "stars": 48855,
       "forks": 16211,
-      "watchers": 48849,
+      "watchers": 48855,
       "language": "Java",
       "topics": [
         "activiti",
@@ -790,8 +790,8 @@
         "url": "https://github.com/jeecgboot"
       },
       "createdAt": "2018-11-26T10:40:00Z",
-      "updatedAt": "2026-12-20T12:47:39Z",
-      "firstSeenAt": "2026-12-20T14:03:22.094Z",
+      "updatedAt": "2026-12-21T12:48:02Z",
+      "firstSeenAt": "2026-12-21T17:32:40.055Z",
       "isNew": true,
       "existing": false
     },
@@ -803,9 +803,9 @@
       "description": "The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Features Agents, Subagents, MCP, Skills, Artifacts, Code Interpreter, Web Search, Memory, Projects, Scheduled Chats, Agent Channels, multimodal chat, Voice & Image Generation, and secure multi-user access. Every AI for Everyone.",
       "url": "https://github.com/LibreChat-AI/LibreChat",
       "homepage": "https://librechat.ai/",
-      "stars": 48401,
-      "forks": 9989,
-      "watchers": 48401,
+      "stars": 48436,
+      "forks": 9991,
+      "watchers": 48436,
       "language": "TypeScript",
       "topics": [
         "agentic-ai",
@@ -835,8 +835,8 @@
         "url": "https://github.com/LibreChat-AI"
       },
       "createdAt": "2023-02-12T01:06:52Z",
-      "updatedAt": "2026-12-20T13:32:19Z",
-      "firstSeenAt": "2026-12-20T14:03:22.094Z",
+      "updatedAt": "2026-12-21T16:33:39Z",
+      "firstSeenAt": "2026-12-21T17:32:40.055Z",
       "isNew": true,
       "existing": true
     },
@@ -848,9 +848,9 @@
       "description": "Milvus is a high-performance, cloud-native vector database built for scalable vector ANN search",
       "url": "https://github.com/milvus-io/milvus",
       "homepage": "https://milvus.io",
-      "stars": 46915,
+      "stars": 46923,
       "forks": 4381,
-      "watchers": 46915,
+      "watchers": 46923,
       "language": "Go",
       "topics": [
         "anns",
@@ -878,8 +878,8 @@
         "url": "https://github.com/milvus-io"
       },
       "createdAt": "2019-09-16T06:43:43Z",
-      "updatedAt": "2026-12-20T12:05:42Z",
-      "firstSeenAt": "2026-12-20T14:03:22.094Z",
+      "updatedAt": "2026-12-21T15:52:18Z",
+      "firstSeenAt": "2026-12-21T17:32:40.055Z",
       "isNew": true,
       "existing": false
     },
@@ -891,9 +891,9 @@
       "description": "Build resilient agents.",
       "url": "https://github.com/langchain-ai/langgraph",
       "homepage": "https://docs.langchain.com/oss/python/langgraph/",
-      "stars": 46545,
-      "forks": 8114,
-      "watchers": 46545,
+      "stars": 46602,
+      "forks": 8135,
+      "watchers": 46602,
       "language": "Python",
       "topics": [
         "agents",
@@ -921,8 +921,8 @@
         "url": "https://github.com/langchain-ai"
       },
       "createdAt": "2023-08-09T18:33:12Z",
-      "updatedAt": "2026-12-20T14:01:00Z",
-      "firstSeenAt": "2026-12-20T14:03:22.094Z",
+      "updatedAt": "2026-12-21T17:30:38Z",
+      "firstSeenAt": "2026-12-21T17:32:40.055Z",
       "isNew": true,
       "existing": true
     },
@@ -934,9 +934,9 @@
       "description": "In-depth tutorials on LLMs, RAGs and real-world AI agent applications.",
       "url": "https://github.com/patchy631/ai-engineering-hub",
       "homepage": "https://join.dailydoseofds.com",
-      "stars": 42472,
-      "forks": 6782,
-      "watchers": 42472,
+      "stars": 42481,
+      "forks": 6781,
+      "watchers": 42481,
       "language": "Jupyter Notebook",
       "topics": [
         "agents",
@@ -952,8 +952,8 @@
         "url": "https://github.com/patchy631"
       },
       "createdAt": "2024-10-21T10:43:24Z",
-      "updatedAt": "2026-12-20T13:34:00Z",
-      "firstSeenAt": "2026-12-20T14:03:22.094Z",
+      "updatedAt": "2026-12-21T14:10:23Z",
+      "firstSeenAt": "2026-12-21T17:32:40.055Z",
       "isNew": true,
       "existing": true
     },
@@ -965,9 +965,9 @@
       "description": "📑 PageIndex: Document Index for Vectorless, Reasoning-based RAG",
       "url": "https://github.com/VectifyAI/PageIndex",
       "homepage": "https://pageindex.ai",
-      "stars": 41403,
-      "forks": 3554,
-      "watchers": 41403,
+      "stars": 41411,
+      "forks": 3557,
+      "watchers": 41411,
       "language": "Python",
       "topics": [
         "agentic-ai",
@@ -989,8 +989,8 @@
         "url": "https://github.com/VectifyAI"
       },
       "createdAt": "2025-04-01T10:53:54Z",
-      "updatedAt": "2026-12-20T14:00:25Z",
-      "firstSeenAt": "2026-12-20T14:03:22.094Z",
+      "updatedAt": "2026-12-21T13:57:57Z",
+      "firstSeenAt": "2026-12-21T17:32:40.055Z",
       "isNew": true,
       "existing": true
     },
@@ -1002,9 +1002,9 @@
       "description": "[EMNLP2025] LightRAG: Simple and Fast Retrieval-Augmented Generation",
       "url": "https://github.com/HKUDS/LightRAG",
       "homepage": "https://arxiv.org/abs/2410.05779",
-      "stars": 41239,
-      "forks": 5935,
-      "watchers": 41239,
+      "stars": 41255,
+      "forks": 5941,
+      "watchers": 41255,
       "language": "Python",
       "topics": [
         "docling",
@@ -1025,8 +1025,8 @@
         "url": "https://github.com/HKUDS"
       },
       "createdAt": "2024-10-02T11:57:54Z",
-      "updatedAt": "2026-12-20T11:59:43Z",
-      "firstSeenAt": "2026-12-20T14:03:22.094Z",
+      "updatedAt": "2026-12-21T17:08:45Z",
+      "firstSeenAt": "2026-12-21T17:32:40.055Z",
       "isNew": true,
       "existing": true
     },
@@ -1038,9 +1038,9 @@
       "description": "Turn books and documents into structured, on-demand Agent Skills — ready to study, reference, and apply knowledge across AI agents.",
       "url": "https://github.com/virgiliojr94/book-to-skill",
       "homepage": null,
-      "stars": 40615,
-      "forks": 4371,
-      "watchers": 40615,
+      "stars": 40672,
+      "forks": 4377,
+      "watchers": 40672,
       "language": "Python",
       "topics": [
         "agent-skills",
@@ -1063,8 +1063,8 @@
         "url": "https://github.com/virgiliojr94"
       },
       "createdAt": "2026-05-01T02:09:39Z",
-      "updatedAt": "2026-12-20T13:54:14Z",
-      "firstSeenAt": "2026-12-20T14:03:22.094Z",
+      "updatedAt": "2026-12-21T17:30:57Z",
+      "firstSeenAt": "2026-12-21T17:32:40.055Z",
       "isNew": true,
       "existing": true
     },
@@ -1076,9 +1076,9 @@
       "description": "Open-source LLM knowledge platform: turn raw documents into a queryable RAG, an autonomous reasoning agent, and a self-maintaining Wiki.",
       "url": "https://github.com/Tencent/WeKnora",
       "homepage": "https://weknora.weixin.qq.com",
-      "stars": 39721,
-      "forks": 5699,
-      "watchers": 39721,
+      "stars": 39787,
+      "forks": 5713,
+      "watchers": 39787,
       "language": "Go",
       "topics": [
         "agent",
@@ -1108,8 +1108,8 @@
         "url": "https://github.com/Tencent"
       },
       "createdAt": "2025-07-22T08:01:23Z",
-      "updatedAt": "2026-12-20T13:43:37Z",
-      "firstSeenAt": "2026-12-20T14:03:22.094Z",
+      "updatedAt": "2026-12-21T17:26:04Z",
+      "firstSeenAt": "2026-12-21T17:32:40.055Z",
       "isNew": true,
       "existing": true
     },
@@ -1121,9 +1121,9 @@
       "description": "An open-source engine that turns continuous content streams into search and monitoring. Durable ingestion, hybrid search, alerts, and plugins for formats, models and business rules.",
       "url": "https://github.com/The-Vibe-Company/quivr",
       "homepage": "https://www.thevibecompany.co/en/portfolio/quivr",
-      "stars": 39708,
-      "forks": 3724,
-      "watchers": 39708,
+      "stars": 39713,
+      "forks": 3723,
+      "watchers": 39713,
       "language": "Go",
       "topics": [
         "ai",
@@ -1153,8 +1153,8 @@
         "url": "https://github.com/The-Vibe-Company"
       },
       "createdAt": "2023-05-12T23:53:30Z",
-      "updatedAt": "2026-12-20T13:47:28Z",
-      "firstSeenAt": "2026-12-20T14:03:22.094Z",
+      "updatedAt": "2026-12-21T14:18:22Z",
+      "firstSeenAt": "2026-12-21T17:32:40.055Z",
       "isNew": true,
       "existing": false
     },
@@ -1167,7 +1167,7 @@
       "url": "https://github.com/chatchat-space/Langchain-Chatchat",
       "homepage": null,
       "stars": 38718,
-      "forks": 6237,
+      "forks": 6238,
       "watchers": 38718,
       "language": "Python",
       "topics": [
@@ -1198,8 +1198,8 @@
         "url": "https://github.com/chatchat-space"
       },
       "createdAt": "2023-03-31T12:12:45Z",
-      "updatedAt": "2026-12-20T13:32:13Z",
-      "firstSeenAt": "2026-12-20T14:03:22.094Z",
+      "updatedAt": "2026-12-21T14:48:35Z",
+      "firstSeenAt": "2026-12-21T17:32:40.055Z",
       "isNew": true,
       "existing": false
     },
@@ -1211,9 +1211,9 @@
       "description": "Vane is an AI-powered answering engine.",
       "url": "https://github.com/ItzCrazyKns/Vane",
       "homepage": null,
-      "stars": 38603,
-      "forks": 4349,
-      "watchers": 38603,
+      "stars": 38623,
+      "forks": 4351,
+      "watchers": 38623,
       "language": "TypeScript",
       "topics": [
         "ai-agents",
@@ -1237,8 +1237,8 @@
         "url": "https://github.com/ItzCrazyKns"
       },
       "createdAt": "2024-04-09T10:51:32Z",
-      "updatedAt": "2026-12-20T13:56:32Z",
-      "firstSeenAt": "2026-12-20T14:03:22.094Z",
+      "updatedAt": "2026-12-21T15:26:50Z",
+      "firstSeenAt": "2026-12-21T17:32:40.055Z",
       "isNew": true,
       "existing": false
     },
@@ -1250,9 +1250,9 @@
       "description": "Your private AI second brain. Get answers from the web and your docs. Build custom agents, schedule automations, do deep research. Turn any online or local LLM into your personal AI (gpt, claude, gemini, deepseek, kimi)",
       "url": "https://github.com/khoj-ai/khoj",
       "homepage": "https://khoj.dev",
-      "stars": 38501,
-      "forks": 2608,
-      "watchers": 38501,
+      "stars": 38514,
+      "forks": 2609,
+      "watchers": 38514,
       "language": "Python",
       "topics": [
         "agent",
@@ -1278,8 +1278,8 @@
         "url": "https://github.com/khoj-ai"
       },
       "createdAt": "2021-08-16T01:48:44Z",
-      "updatedAt": "2026-12-20T11:19:46Z",
-      "firstSeenAt": "2026-12-20T14:03:22.094Z",
+      "updatedAt": "2026-12-21T17:15:48Z",
+      "firstSeenAt": "2026-12-21T17:32:40.055Z",
       "isNew": true,
       "existing": false
     },
@@ -1291,9 +1291,9 @@
       "description": "A modular graph-based Retrieval-Augmented Generation (RAG) system",
       "url": "https://github.com/microsoft/graphrag",
       "homepage": "https://microsoft.github.io/graphrag/",
-      "stars": 37153,
-      "forks": 3950,
-      "watchers": 37153,
+      "stars": 37172,
+      "forks": 3954,
+      "watchers": 37172,
       "language": "Python",
       "topics": [
         "gpt",
@@ -1310,8 +1310,8 @@
         "url": "https://github.com/microsoft"
       },
       "createdAt": "2024-03-27T17:57:52Z",
-      "updatedAt": "2026-12-20T11:55:31Z",
-      "firstSeenAt": "2026-12-20T14:03:22.094Z",
+      "updatedAt": "2026-12-21T17:08:58Z",
+      "firstSeenAt": "2026-12-21T17:32:40.055Z",
       "isNew": true,
       "existing": true
     },
@@ -1323,9 +1323,9 @@
       "description": "📚 从零开始构建大模型",
       "url": "https://github.com/datawhalechina/happy-llm",
       "homepage": "https://datawhalechina.github.io/happy-llm/",
-      "stars": 35378,
-      "forks": 3373,
-      "watchers": 35378,
+      "stars": 35408,
+      "forks": 3376,
+      "watchers": 35408,
       "language": "Jupyter Notebook",
       "topics": [
         "agent",
@@ -1338,8 +1338,8 @@
         "url": "https://github.com/datawhalechina"
       },
       "createdAt": "2024-05-28T03:22:50Z",
-      "updatedAt": "2026-12-20T12:54:44Z",
-      "firstSeenAt": "2026-12-20T14:03:22.094Z",
+      "updatedAt": "2026-12-21T16:44:41Z",
+      "firstSeenAt": "2026-12-21T17:32:40.055Z",
       "isNew": true,
       "existing": true
     },
@@ -1351,9 +1351,9 @@
       "description": "Open Source AI Platform - AI Chat with advanced features that works with every LLM",
       "url": "https://github.com/onyx-dot-app/onyx",
       "homepage": "https://onyx.app",
-      "stars": 33866,
+      "stars": 33880,
       "forks": 4838,
-      "watchers": 33866,
+      "watchers": 33880,
       "language": "Python",
       "topics": [
         "ai",
@@ -1377,8 +1377,8 @@
         "url": "https://github.com/onyx-dot-app"
       },
       "createdAt": "2023-04-27T06:04:01Z",
-      "updatedAt": "2026-12-20T10:22:14Z",
-      "firstSeenAt": "2026-12-20T14:03:22.094Z",
+      "updatedAt": "2026-12-21T17:09:31Z",
+      "firstSeenAt": "2026-12-21T17:32:40.055Z",
       "isNew": true,
       "existing": false
     },
@@ -1390,9 +1390,9 @@
       "description": "Build Real-Time Knowledge Graphs for AI Agents",
       "url": "https://github.com/getzep/graphiti",
       "homepage": "https://help.getzep.com/graphiti",
-      "stars": 33690,
-      "forks": 3498,
-      "watchers": 33690,
+      "stars": 33729,
+      "forks": 3499,
+      "watchers": 33729,
       "language": "Python",
       "topics": [
         "agents",
@@ -1406,8 +1406,8 @@
         "url": "https://github.com/getzep"
       },
       "createdAt": "2024-08-08T22:08:30Z",
-      "updatedAt": "2026-12-20T13:45:32Z",
-      "firstSeenAt": "2026-12-20T14:03:22.094Z",
+      "updatedAt": "2026-12-21T17:10:04Z",
+      "firstSeenAt": "2026-12-21T17:32:40.055Z",
       "isNew": true,
       "existing": true
     },
@@ -1419,9 +1419,9 @@
       "description": "Python scraper based on AI",
       "url": "https://github.com/ScrapeGraphAI/Scrapegraph-ai",
       "homepage": "https://scrapegraphai.com",
-      "stars": 33181,
-      "forks": 3398,
-      "watchers": 33181,
+      "stars": 33197,
+      "forks": 3400,
+      "watchers": 33197,
       "language": "Python",
       "topics": [
         "ai-crawler",
@@ -1451,8 +1451,8 @@
         "url": "https://github.com/ScrapeGraphAI"
       },
       "createdAt": "2024-01-27T16:54:38Z",
-      "updatedAt": "2026-12-20T12:05:02Z",
-      "firstSeenAt": "2026-12-20T14:03:22.094Z",
+      "updatedAt": "2026-12-21T16:39:26Z",
+      "firstSeenAt": "2026-12-21T17:32:40.055Z",
       "isNew": true,
       "existing": false
     },
@@ -1464,9 +1464,9 @@
       "description": "This repository showcases various advanced techniques for Retrieval-Augmented Generation (RAG) systems. Each technique has a detailed notebook tutorial.",
       "url": "https://github.com/NirDiamant/RAG_Techniques",
       "homepage": "https://diamant-ai.com",
-      "stars": 30783,
-      "forks": 3750,
-      "watchers": 30783,
+      "stars": 30810,
+      "forks": 3751,
+      "watchers": 30810,
       "language": "Jupyter Notebook",
       "topics": [
         "agentic-rag",
@@ -1494,8 +1494,8 @@
         "url": "https://github.com/NirDiamant"
       },
       "createdAt": "2024-07-13T16:08:36Z",
-      "updatedAt": "2026-12-20T12:05:22Z",
-      "firstSeenAt": "2026-12-20T14:03:22.094Z",
+      "updatedAt": "2026-12-21T17:19:48Z",
+      "firstSeenAt": "2026-12-21T17:32:40.055Z",
       "isNew": true,
       "existing": false
     },
@@ -1507,9 +1507,9 @@
       "description": "PDF Parser for AI-ready data. Open-source.",
       "url": "https://github.com/opendataloader-project/opendataloader-pdf",
       "homepage": "https://opendataloader.org/dataloader",
-      "stars": 30677,
-      "forks": 2927,
-      "watchers": 30677,
+      "stars": 30739,
+      "forks": 2935,
+      "watchers": 30739,
       "language": "Java",
       "topics": [
         "ai",
@@ -1536,8 +1536,8 @@
         "url": "https://github.com/opendataloader-project"
       },
       "createdAt": "2025-05-13T05:48:02Z",
-      "updatedAt": "2026-12-20T13:59:23Z",
-      "firstSeenAt": "2026-12-20T14:03:22.094Z",
+      "updatedAt": "2026-12-21T17:08:01Z",
+      "firstSeenAt": "2026-12-21T17:32:40.055Z",
       "isNew": true,
       "existing": true
     },
@@ -1549,9 +1549,9 @@
       "description": "Translate company workflows into background agents. 280+ integrations, durable execution, and observability.",
       "url": "https://github.com/simstudioai/sim",
       "homepage": "https://www.sim.ai",
-      "stars": 30334,
-      "forks": 3960,
-      "watchers": 30334,
+      "stars": 30339,
+      "forks": 3963,
+      "watchers": 30339,
       "language": "TypeScript",
       "topics": [
         "agent-workflow",
@@ -1580,8 +1580,8 @@
         "url": "https://github.com/simstudioai"
       },
       "createdAt": "2025-01-05T22:47:49Z",
-      "updatedAt": "2026-12-20T13:40:17Z",
-      "firstSeenAt": "2026-12-20T14:03:22.094Z",
+      "updatedAt": "2026-12-21T13:44:51Z",
+      "firstSeenAt": "2026-12-21T17:32:40.055Z",
       "isNew": true,
       "existing": true
     },
@@ -1593,9 +1593,9 @@
       "description": "FastGPT is a knowledge-based platform built on the LLMs, offers a comprehensive suite of out-of-the-box capabilities such as data processing, RAG retrieval, and visual AI workflow orchestration, letting you easily develop and deploy complex question-answering systems without the need for extensive setup or configuration.",
       "url": "https://github.com/labring/FastGPT",
       "homepage": "https://fastgpt.cn",
-      "stars": 30215,
+      "stars": 30219,
       "forks": 7388,
-      "watchers": 30215,
+      "watchers": 30219,
       "language": "TypeScript",
       "topics": [
         "agent",
@@ -1615,8 +1615,8 @@
         "url": "https://github.com/labring"
       },
       "createdAt": "2023-02-23T16:53:25Z",
-      "updatedAt": "2026-12-20T12:51:22Z",
-      "firstSeenAt": "2026-12-20T14:03:22.094Z",
+      "updatedAt": "2026-12-21T14:49:32Z",
+      "firstSeenAt": "2026-12-21T17:32:40.055Z",
       "isNew": true,
       "existing": false
     },
@@ -1628,9 +1628,9 @@
       "description": "Test your prompts, agents, and RAGs. Red teaming/pentesting/vulnerability scanning for AI. Compare performance of GPT, Claude, Gemini, DeepSeek, and more. Simple declarative configs with command line and CI/CD integration.  Used by OpenAI and Anthropic.",
       "url": "https://github.com/promptfoo/promptfoo",
       "homepage": "https://promptfoo.dev",
-      "stars": 28652,
-      "forks": 3083,
-      "watchers": 28652,
+      "stars": 28695,
+      "forks": 3091,
+      "watchers": 28695,
       "language": "TypeScript",
       "topics": [
         "ci",
@@ -1658,8 +1658,8 @@
         "url": "https://github.com/promptfoo"
       },
       "createdAt": "2023-04-28T15:48:49Z",
-      "updatedAt": "2026-12-20T13:51:43Z",
-      "firstSeenAt": "2026-12-20T14:03:22.094Z",
+      "updatedAt": "2026-12-21T16:46:53Z",
+      "firstSeenAt": "2026-12-21T17:32:40.055Z",
       "isNew": true,
       "existing": true
     },
@@ -1671,9 +1671,9 @@
       "description": "AI search engine and MCP server for bots and agents. One Rust binary indexes code, docs, logs, JSONL/CSV and PDFs for BM25 full-text, vector and hybrid search, code search without grep, agent memory and RAG. Elasticsearch-compatible API; Corpus Hub serves hundreds of reference memory corpora.",
       "url": "https://github.com/xerj-org/xerj",
       "homepage": "https://xerj.org",
-      "stars": 27837,
-      "forks": 1355,
-      "watchers": 27837,
+      "stars": 28024,
+      "forks": 1357,
+      "watchers": 28024,
       "language": "Rust",
       "topics": [
         "agent-memory",
@@ -1703,8 +1703,8 @@
         "url": "https://github.com/xerj-org"
       },
       "createdAt": "2026-06-30T04:32:45Z",
-      "updatedAt": "2026-12-20T14:02:27Z",
-      "firstSeenAt": "2026-12-20T14:03:22.094Z",
+      "updatedAt": "2026-12-21T16:52:08Z",
+      "firstSeenAt": "2026-12-21T17:32:40.055Z",
       "isNew": true,
       "existing": true
     },
@@ -1716,9 +1716,9 @@
       "description": "What are the principles we can use to build LLM-powered software that is actually good enough to put in the hands of production customers?",
       "url": "https://github.com/humanlayer/12-factor-agents",
       "homepage": null,
-      "stars": 27754,
-      "forks": 2089,
-      "watchers": 27754,
+      "stars": 27767,
+      "forks": 2090,
+      "watchers": 27767,
       "language": "TypeScript",
       "topics": [
         "12-factor",
@@ -1739,8 +1739,8 @@
         "url": "https://github.com/humanlayer"
       },
       "createdAt": "2025-03-30T22:10:39Z",
-      "updatedAt": "2026-12-20T11:10:54Z",
-      "firstSeenAt": "2026-12-20T14:03:22.094Z",
+      "updatedAt": "2026-12-21T11:53:07Z",
+      "firstSeenAt": "2026-12-21T17:32:40.055Z",
       "isNew": true,
       "existing": true
     },
@@ -1752,9 +1752,9 @@
       "description": "Open-source AI orchestration framework for building context-engineered, production-ready LLM applications. Design modular pipelines and agent workflows with explicit control over retrieval, routing, memory, and generation. Built for scalable agents, RAG, multimodal applications, semantic search, and conversational systems.",
       "url": "https://github.com/deepset-ai/haystack",
       "homepage": "https://haystack.deepset.ai",
-      "stars": 27284,
-      "forks": 3628,
-      "watchers": 27284,
+      "stars": 27296,
+      "forks": 3640,
+      "watchers": 27296,
       "language": "Python",
       "topics": [
         "agent-framework",
@@ -1784,8 +1784,8 @@
         "url": "https://github.com/deepset-ai"
       },
       "createdAt": "2019-11-14T09:05:28Z",
-      "updatedAt": "2026-12-20T12:15:45Z",
-      "firstSeenAt": "2026-12-20T14:03:22.094Z",
+      "updatedAt": "2026-12-21T14:02:38Z",
+      "firstSeenAt": "2026-12-21T17:32:40.055Z",
       "isNew": true,
       "existing": false
     },
@@ -1797,9 +1797,9 @@
       "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
       "url": "https://github.com/langbot-app/LangBot",
       "homepage": "https://space.langbot.app/cloud",
-      "stars": 26215,
-      "forks": 2449,
-      "watchers": 26215,
+      "stars": 26519,
+      "forks": 2484,
+      "watchers": 26519,
       "language": "Python",
       "topics": [
         "agent",
@@ -1829,8 +1829,8 @@
         "url": "https://github.com/langbot-app"
       },
       "createdAt": "2022-12-07T08:48:02Z",
-      "updatedAt": "2026-12-20T13:59:26Z",
-      "firstSeenAt": "2026-12-20T14:03:22.094Z",
+      "updatedAt": "2026-12-21T17:30:18Z",
+      "firstSeenAt": "2026-12-21T17:32:40.055Z",
       "isNew": true,
       "existing": true
     },
@@ -1842,9 +1842,9 @@
       "description": "An open-source RAG-based tool for chatting with your documents.",
       "url": "https://github.com/Cinnamon/kotaemon",
       "homepage": "https://cinnamon.github.io/kotaemon/",
-      "stars": 25976,
-      "forks": 2180,
-      "watchers": 25976,
+      "stars": 25973,
+      "forks": 2182,
+      "watchers": 25973,
       "language": "Python",
       "topics": [
         "chatbot",
@@ -1858,8 +1858,8 @@
         "url": "https://github.com/Cinnamon"
       },
       "createdAt": "2024-03-25T08:16:42Z",
-      "updatedAt": "2026-12-20T10:10:32Z",
-      "firstSeenAt": "2026-12-20T14:03:22.094Z",
+      "updatedAt": "2026-12-21T07:37:37Z",
+      "firstSeenAt": "2026-12-21T17:32:40.055Z",
       "isNew": true,
       "existing": true
     },
@@ -1871,9 +1871,9 @@
       "description": "50+ tutorials and implementations for Generative AI Agent techniques, from basic conversational bots to complex multi-agent systems.",
       "url": "https://github.com/NirDiamant/GenAI_Agents",
       "homepage": "https://diamant-ai.com",
-      "stars": 25317,
+      "stars": 25348,
       "forks": 4236,
-      "watchers": 25317,
+      "watchers": 25348,
       "language": "Jupyter Notebook",
       "topics": [
         "agentic-ai",
@@ -1902,8 +1902,8 @@
         "url": "https://github.com/NirDiamant"
       },
       "createdAt": "2024-09-09T20:10:19Z",
-      "updatedAt": "2026-12-20T13:21:21Z",
-      "firstSeenAt": "2026-12-20T14:03:22.094Z",
+      "updatedAt": "2026-12-21T17:15:04Z",
+      "firstSeenAt": "2026-12-21T17:32:40.055Z",
       "isNew": true,
       "existing": true
     },
@@ -1943,8 +1943,8 @@
         "url": "https://github.com/AccumulateMore"
       },
       "createdAt": "2022-03-31T13:19:32Z",
-      "updatedAt": "2026-12-20T13:21:07Z",
-      "firstSeenAt": "2026-12-20T14:03:22.094Z",
+      "updatedAt": "2026-12-21T16:41:33Z",
+      "firstSeenAt": "2026-12-21T17:32:40.055Z",
       "isNew": true,
       "existing": false
     },
@@ -1956,9 +1956,9 @@
       "description": "🤖 Chat with your SQL database 📊. Accurate Text-to-SQL Generation via LLMs using Agentic Retrieval 🔄.",
       "url": "https://github.com/vanna-ai/vanna",
       "homepage": "https://vanna.ai/docs/",
-      "stars": 23771,
-      "forks": 2554,
-      "watchers": 23771,
+      "stars": 23768,
+      "forks": 2553,
+      "watchers": 23768,
       "language": "Python",
       "topics": [
         "agent",
@@ -1976,8 +1976,8 @@
         "url": "https://github.com/vanna-ai"
       },
       "createdAt": "2023-05-13T17:26:28Z",
-      "updatedAt": "2026-12-19T21:02:39Z",
-      "firstSeenAt": "2026-12-20T14:03:22.094Z",
+      "updatedAt": "2026-12-21T10:43:39Z",
+      "firstSeenAt": "2026-12-21T17:32:40.055Z",
       "isNew": true,
       "existing": false
     }
