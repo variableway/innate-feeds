@@ -1,6 +1,6 @@
 {
   "topic": "explainer",
-  "fetchedAt": "2026-12-21T17:35:45.523Z",
+  "fetchedAt": "2026-12-22T15:35:21.699Z",
   "count": 50,
   "newCount": 50,
   "existingCount": 0,
@@ -13,9 +13,9 @@
       "description": "Answer me with HTML — an agent skill that answers hard questions with a one-page HTML you can actually read. 让 AI Agent 用一页 HTML 回答复杂问题。",
       "url": "https://github.com/QingYunA/answer-me-with-html",
       "homepage": "https://answer-me-with-html.com/",
-      "stars": 7065,
-      "forks": 486,
-      "watchers": 7065,
+      "stars": 7071,
+      "forks": 488,
+      "watchers": 7071,
       "language": "JavaScript",
       "topics": [
         "agent-skill",
@@ -38,8 +38,50 @@
         "url": "https://github.com/QingYunA"
       },
       "createdAt": "2026-10-02T09:57:40Z",
-      "updatedAt": "2026-12-21T13:05:17Z",
-      "firstSeenAt": "2026-12-21T17:35:45.523Z",
+      "updatedAt": "2026-12-22T15:05:23Z",
+      "firstSeenAt": "2026-12-22T15:35:21.699Z",
+      "isNew": true,
+      "existing": false
+    },
+    {
+      "id": "gh-topic-1453357079",
+      "repoId": 1453357079,
+      "fullName": "Aaryan1524/Visualize",
+      "name": "Visualize",
+      "description": "An Agent Skill that turns a one-line request into a step-through visual explanation: a figure checked against a running model, a voice that explains it, and a reader who predicts and practises.",
+      "url": "https://github.com/Aaryan1524/Visualize",
+      "homepage": "https://aaryan1524.github.io/Visualize/",
+      "stars": 2561,
+      "forks": 290,
+      "watchers": 2561,
+      "language": "HTML",
+      "topics": [
+        "3d",
+        "agent-skill",
+        "agent-skills",
+        "algorithms",
+        "animation",
+        "claude-code",
+        "claude-skills",
+        "codex",
+        "data-structures",
+        "education",
+        "explainer",
+        "explorable-explanations",
+        "interactive-learning",
+        "svg",
+        "text-to-speech",
+        "threejs",
+        "visualization"
+      ],
+      "owner": {
+        "login": "Aaryan1524",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/204948893?v=4",
+        "url": "https://github.com/Aaryan1524"
+      },
+      "createdAt": "2026-11-11T00:46:03Z",
+      "updatedAt": "2026-12-22T15:17:06Z",
+      "firstSeenAt": "2026-12-22T15:35:21.699Z",
       "isNew": true,
       "existing": false
     },
@@ -78,49 +120,7 @@
       },
       "createdAt": "2019-10-30T08:26:16Z",
       "updatedAt": "2026-12-15T07:52:54Z",
-      "firstSeenAt": "2026-12-21T17:35:45.523Z",
-      "isNew": true,
-      "existing": false
-    },
-    {
-      "id": "gh-topic-1453357079",
-      "repoId": 1453357079,
-      "fullName": "Aaryan1524/Visualize",
-      "name": "Visualize",
-      "description": "An Agent Skill that turns a one-line request into a step-through visual explanation: a figure checked against a running model, a voice that explains it, and a reader who predicts and practises.",
-      "url": "https://github.com/Aaryan1524/Visualize",
-      "homepage": "https://aaryan1524.github.io/Visualize/",
-      "stars": 2474,
-      "forks": 284,
-      "watchers": 2474,
-      "language": "HTML",
-      "topics": [
-        "3d",
-        "agent-skill",
-        "agent-skills",
-        "algorithms",
-        "animation",
-        "claude-code",
-        "claude-skills",
-        "codex",
-        "data-structures",
-        "education",
-        "explainer",
-        "explorable-explanations",
-        "interactive-learning",
-        "svg",
-        "text-to-speech",
-        "threejs",
-        "visualization"
-      ],
-      "owner": {
-        "login": "Aaryan1524",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/204948893?v=4",
-        "url": "https://github.com/Aaryan1524"
-      },
-      "createdAt": "2026-11-11T00:46:03Z",
-      "updatedAt": "2026-12-21T17:32:39Z",
-      "firstSeenAt": "2026-12-21T17:35:45.523Z",
+      "firstSeenAt": "2026-12-22T15:35:21.699Z",
       "isNew": true,
       "existing": false
     },
@@ -149,7 +149,7 @@
       },
       "createdAt": "2018-12-06T00:30:17Z",
       "updatedAt": "2026-12-20T23:06:58Z",
-      "firstSeenAt": "2026-12-21T17:35:45.523Z",
+      "firstSeenAt": "2026-12-22T15:35:21.699Z",
       "isNew": true,
       "existing": false
     },
@@ -186,7 +186,7 @@
       },
       "createdAt": "2026-07-07T13:57:13Z",
       "updatedAt": "2026-12-21T08:34:26Z",
-      "firstSeenAt": "2026-12-21T17:35:45.523Z",
+      "firstSeenAt": "2026-12-22T15:35:21.699Z",
       "isNew": true,
       "existing": false
     },
@@ -198,9 +198,9 @@
       "description": "Inkworks: an agent skill for interactive 3D how-it-works pages drawn like an engineering sheet.",
       "url": "https://github.com/Moh4696/inkworks-skill",
       "homepage": "https://x.com/exploraX_",
-      "stars": 1132,
-      "forks": 141,
-      "watchers": 1132,
+      "stars": 1141,
+      "forks": 142,
+      "watchers": 1141,
       "language": "JavaScript",
       "topics": [
         "3d",
@@ -216,8 +216,8 @@
         "url": "https://github.com/Moh4696"
       },
       "createdAt": "2026-11-25T09:26:33Z",
-      "updatedAt": "2026-12-21T17:28:00Z",
-      "firstSeenAt": "2026-12-21T17:35:45.523Z",
+      "updatedAt": "2026-12-22T13:55:06Z",
+      "firstSeenAt": "2026-12-22T15:35:21.699Z",
       "isNew": true,
       "existing": false
     },
@@ -251,7 +251,7 @@
       },
       "createdAt": "2019-09-25T15:43:56Z",
       "updatedAt": "2026-12-21T10:13:52Z",
-      "firstSeenAt": "2026-12-21T17:35:45.523Z",
+      "firstSeenAt": "2026-12-22T15:35:21.699Z",
       "isNew": true,
       "existing": false
     },
@@ -295,7 +295,7 @@
       },
       "createdAt": "2019-09-04T16:39:48Z",
       "updatedAt": "2026-12-12T13:28:03Z",
-      "firstSeenAt": "2026-12-21T17:35:45.523Z",
+      "firstSeenAt": "2026-12-22T15:35:21.699Z",
       "isNew": true,
       "existing": false
     },
@@ -326,7 +326,7 @@
       },
       "createdAt": "2023-02-07T15:03:04Z",
       "updatedAt": "2026-12-12T13:28:07Z",
-      "firstSeenAt": "2026-12-21T17:35:45.523Z",
+      "firstSeenAt": "2026-12-22T15:35:21.699Z",
       "isNew": true,
       "existing": false
     },
@@ -363,7 +363,7 @@
       },
       "createdAt": "2026-10-04T21:41:34Z",
       "updatedAt": "2026-12-19T14:21:56Z",
-      "firstSeenAt": "2026-12-21T17:35:45.523Z",
+      "firstSeenAt": "2026-12-22T15:35:21.699Z",
       "isNew": true,
       "existing": false
     },
@@ -393,7 +393,7 @@
       },
       "createdAt": "2026-09-26T19:06:31Z",
       "updatedAt": "2026-12-16T06:33:21Z",
-      "firstSeenAt": "2026-12-21T17:35:45.523Z",
+      "firstSeenAt": "2026-12-22T15:35:21.699Z",
       "isNew": true,
       "existing": false
     },
@@ -438,7 +438,7 @@
       },
       "createdAt": "2026-10-02T05:59:48Z",
       "updatedAt": "2026-12-20T10:32:32Z",
-      "firstSeenAt": "2026-12-21T17:35:45.523Z",
+      "firstSeenAt": "2026-12-22T15:35:21.699Z",
       "isNew": true,
       "existing": false
     },
@@ -470,7 +470,7 @@
       },
       "createdAt": "2024-09-10T14:27:12Z",
       "updatedAt": "2026-12-12T13:28:27Z",
-      "firstSeenAt": "2026-12-21T17:35:45.523Z",
+      "firstSeenAt": "2026-12-22T15:35:21.699Z",
       "isNew": true,
       "existing": false
     },
@@ -504,7 +504,7 @@
       },
       "createdAt": "2026-06-19T15:31:24Z",
       "updatedAt": "2026-12-15T08:56:20Z",
-      "firstSeenAt": "2026-12-21T17:35:45.523Z",
+      "firstSeenAt": "2026-12-22T15:35:21.699Z",
       "isNew": true,
       "existing": false
     },
@@ -533,7 +533,7 @@
       },
       "createdAt": "2021-04-13T17:15:46Z",
       "updatedAt": "2026-12-12T13:28:44Z",
-      "firstSeenAt": "2026-12-21T17:35:45.523Z",
+      "firstSeenAt": "2026-12-22T15:35:21.699Z",
       "isNew": true,
       "existing": false
     },
@@ -564,8 +564,8 @@
         "url": "https://github.com/AmitSubhash"
       },
       "createdAt": "2026-03-17T21:10:03Z",
-      "updatedAt": "2026-12-18T08:54:36Z",
-      "firstSeenAt": "2026-12-21T17:35:45.523Z",
+      "updatedAt": "2026-12-22T04:41:20Z",
+      "firstSeenAt": "2026-12-22T15:35:21.699Z",
       "isNew": true,
       "existing": false
     },
@@ -599,7 +599,7 @@
       },
       "createdAt": "2026-10-04T17:16:22Z",
       "updatedAt": "2026-12-20T15:18:56Z",
-      "firstSeenAt": "2026-12-21T17:35:45.523Z",
+      "firstSeenAt": "2026-12-22T15:35:21.699Z",
       "isNew": true,
       "existing": false
     },
@@ -634,7 +634,7 @@
       },
       "createdAt": "2026-10-31T22:08:58Z",
       "updatedAt": "2026-12-19T18:39:52Z",
-      "firstSeenAt": "2026-12-21T17:35:45.523Z",
+      "firstSeenAt": "2026-12-22T15:35:21.699Z",
       "isNew": true,
       "existing": false
     },
@@ -646,9 +646,9 @@
       "description": "Claude Code plugin: turn any research paper into a narrated, animated explainer video",
       "url": "https://github.com/kamal20122012/paper-explainer",
       "homepage": null,
-      "stars": 43,
+      "stars": 44,
       "forks": 5,
-      "watchers": 43,
+      "watchers": 44,
       "language": "Python",
       "topics": [
         "claude-code-plugin",
@@ -663,8 +663,8 @@
         "url": "https://github.com/kamal20122012"
       },
       "createdAt": "2026-12-14T05:15:14Z",
-      "updatedAt": "2026-12-20T04:59:13Z",
-      "firstSeenAt": "2026-12-21T17:35:45.523Z",
+      "updatedAt": "2026-12-22T08:16:30Z",
+      "firstSeenAt": "2026-12-22T15:35:21.699Z",
       "isNew": true,
       "existing": false
     },
@@ -696,7 +696,42 @@
       },
       "createdAt": "2022-04-14T02:51:37Z",
       "updatedAt": "2026-12-12T13:29:01Z",
-      "firstSeenAt": "2026-12-21T17:35:45.523Z",
+      "firstSeenAt": "2026-12-22T15:35:21.699Z",
+      "isNew": true,
+      "existing": false
+    },
+    {
+      "id": "gh-topic-1437209466",
+      "repoId": 1437209466,
+      "fullName": "21prnv/mapcast",
+      "name": "mapcast",
+      "description": "Animated map videos for explainers and Shorts: highlight countries and states on satellite or paper maps, globe dive, camera flights. CLI, MCP server and AI skill.",
+      "url": "https://github.com/21prnv/mapcast",
+      "homepage": "https://www.npmjs.com/package/mapcast",
+      "stars": 33,
+      "forks": 9,
+      "watchers": 33,
+      "language": "JavaScript",
+      "topics": [
+        "animation",
+        "choropleth",
+        "claude-skill",
+        "explainer",
+        "geography",
+        "globe",
+        "map",
+        "mcp-server",
+        "satellite",
+        "video"
+      ],
+      "owner": {
+        "login": "21prnv",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/110466571?v=4",
+        "url": "https://github.com/21prnv"
+      },
+      "createdAt": "2026-10-28T14:37:36Z",
+      "updatedAt": "2026-12-22T10:24:53Z",
+      "firstSeenAt": "2026-12-22T15:35:21.699Z",
       "isNew": true,
       "existing": false
     },
@@ -723,42 +758,7 @@
       },
       "createdAt": "2023-06-09T14:09:46Z",
       "updatedAt": "2026-12-12T13:29:04Z",
-      "firstSeenAt": "2026-12-21T17:35:45.523Z",
-      "isNew": true,
-      "existing": false
-    },
-    {
-      "id": "gh-topic-1437209466",
-      "repoId": 1437209466,
-      "fullName": "21prnv/mapcast",
-      "name": "mapcast",
-      "description": "Animated map videos for explainers and Shorts: highlight countries and states on satellite or paper maps, globe dive, camera flights. CLI, MCP server and AI skill.",
-      "url": "https://github.com/21prnv/mapcast",
-      "homepage": "https://www.npmjs.com/package/mapcast",
-      "stars": 32,
-      "forks": 9,
-      "watchers": 32,
-      "language": "JavaScript",
-      "topics": [
-        "animation",
-        "choropleth",
-        "claude-skill",
-        "explainer",
-        "geography",
-        "globe",
-        "map",
-        "mcp-server",
-        "satellite",
-        "video"
-      ],
-      "owner": {
-        "login": "21prnv",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/110466571?v=4",
-        "url": "https://github.com/21prnv"
-      },
-      "createdAt": "2026-10-28T14:37:36Z",
-      "updatedAt": "2026-12-18T04:04:44Z",
-      "firstSeenAt": "2026-12-21T17:35:45.523Z",
+      "firstSeenAt": "2026-12-22T15:35:21.699Z",
       "isNew": true,
       "existing": false
     },
@@ -790,7 +790,37 @@
       },
       "createdAt": "2026-06-22T21:22:38Z",
       "updatedAt": "2026-12-17T08:17:21Z",
-      "firstSeenAt": "2026-12-21T17:35:45.523Z",
+      "firstSeenAt": "2026-12-22T15:35:21.699Z",
+      "isNew": true,
+      "existing": false
+    },
+    {
+      "id": "gh-topic-1486228497",
+      "repoId": 1486228497,
+      "fullName": "SandeshYaar/zack-style-ai-video",
+      "name": "zack-style-ai-video",
+      "description": "Turn one question into a 3D animated explainer short in Python",
+      "url": "https://github.com/SandeshYaar/zack-style-ai-video",
+      "homepage": "https://www.sandeshagrawal.tech/links",
+      "stars": 29,
+      "forks": 2,
+      "watchers": 29,
+      "language": "Python",
+      "topics": [
+        "3d",
+        "ai",
+        "explainer",
+        "python",
+        "video"
+      ],
+      "owner": {
+        "login": "SandeshYaar",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/169520364?v=4",
+        "url": "https://github.com/SandeshYaar"
+      },
+      "createdAt": "2026-12-06T21:09:24Z",
+      "updatedAt": "2026-12-22T13:24:38Z",
+      "firstSeenAt": "2026-12-22T15:35:21.699Z",
       "isNew": true,
       "existing": false
     },
@@ -822,7 +852,7 @@
       },
       "createdAt": "2026-08-27T00:02:30Z",
       "updatedAt": "2026-12-15T02:19:48Z",
-      "firstSeenAt": "2026-12-21T17:35:45.523Z",
+      "firstSeenAt": "2026-12-22T15:35:21.699Z",
       "isNew": true,
       "existing": false
     },
@@ -852,7 +882,7 @@
       },
       "createdAt": "2026-10-31T15:08:53Z",
       "updatedAt": "2026-12-12T13:38:08Z",
-      "firstSeenAt": "2026-12-21T17:35:45.523Z",
+      "firstSeenAt": "2026-12-22T15:35:21.699Z",
       "isNew": true,
       "existing": false
     },
@@ -895,7 +925,7 @@
       },
       "createdAt": "2026-10-03T10:05:59Z",
       "updatedAt": "2026-12-12T13:09:26Z",
-      "firstSeenAt": "2026-12-21T17:35:45.523Z",
+      "firstSeenAt": "2026-12-22T15:35:21.699Z",
       "isNew": true,
       "existing": false
     },
@@ -926,7 +956,7 @@
       },
       "createdAt": "2022-03-23T12:05:19Z",
       "updatedAt": "2026-12-12T13:38:15Z",
-      "firstSeenAt": "2026-12-21T17:35:45.523Z",
+      "firstSeenAt": "2026-12-22T15:35:21.699Z",
       "isNew": true,
       "existing": false
     },
@@ -965,7 +995,7 @@
       },
       "createdAt": "2026-04-08T17:14:18Z",
       "updatedAt": "2026-12-12T13:38:14Z",
-      "firstSeenAt": "2026-12-21T17:35:45.523Z",
+      "firstSeenAt": "2026-12-22T15:35:21.699Z",
       "isNew": true,
       "existing": false
     },
@@ -998,7 +1028,7 @@
       },
       "createdAt": "2026-08-26T11:38:03Z",
       "updatedAt": "2026-12-15T14:42:54Z",
-      "firstSeenAt": "2026-12-21T17:35:45.523Z",
+      "firstSeenAt": "2026-12-22T15:35:21.699Z",
       "isNew": true,
       "existing": false
     },
@@ -1032,7 +1062,7 @@
       },
       "createdAt": "2026-10-03T20:00:14Z",
       "updatedAt": "2026-12-12T13:38:38Z",
-      "firstSeenAt": "2026-12-21T17:35:45.523Z",
+      "firstSeenAt": "2026-12-22T15:35:21.699Z",
       "isNew": true,
       "existing": false
     },
@@ -1061,7 +1091,7 @@
       },
       "createdAt": "2016-07-12T11:20:53Z",
       "updatedAt": "2026-12-12T13:38:19Z",
-      "firstSeenAt": "2026-12-21T17:35:45.523Z",
+      "firstSeenAt": "2026-12-22T15:35:21.699Z",
       "isNew": true,
       "existing": false
     },
@@ -1091,7 +1121,7 @@
       },
       "createdAt": "2026-10-04T10:57:08Z",
       "updatedAt": "2026-12-12T13:38:24Z",
-      "firstSeenAt": "2026-12-21T17:35:45.523Z",
+      "firstSeenAt": "2026-12-22T15:35:21.699Z",
       "isNew": true,
       "existing": false
     },
@@ -1121,7 +1151,7 @@
       },
       "createdAt": "2026-11-05T14:47:24Z",
       "updatedAt": "2026-12-12T13:38:25Z",
-      "firstSeenAt": "2026-12-21T17:35:45.523Z",
+      "firstSeenAt": "2026-12-22T15:35:21.699Z",
       "isNew": true,
       "existing": false
     },
@@ -1159,7 +1189,7 @@
       },
       "createdAt": "2026-05-22T16:21:39Z",
       "updatedAt": "2026-12-12T13:38:26Z",
-      "firstSeenAt": "2026-12-21T17:35:45.523Z",
+      "firstSeenAt": "2026-12-22T15:35:21.699Z",
       "isNew": true,
       "existing": false
     },
@@ -1192,7 +1222,7 @@
       },
       "createdAt": "2026-12-05T01:03:09Z",
       "updatedAt": "2026-12-14T20:02:26Z",
-      "firstSeenAt": "2026-12-21T17:35:45.523Z",
+      "firstSeenAt": "2026-12-22T15:35:21.699Z",
       "isNew": true,
       "existing": false
     },
@@ -1227,7 +1257,7 @@
       },
       "createdAt": "2026-10-10T00:29:24Z",
       "updatedAt": "2026-12-12T13:38:27Z",
-      "firstSeenAt": "2026-12-21T17:35:45.523Z",
+      "firstSeenAt": "2026-12-22T15:35:21.699Z",
       "isNew": true,
       "existing": false
     },
@@ -1264,7 +1294,7 @@
       },
       "createdAt": "2026-10-16T17:01:39Z",
       "updatedAt": "2026-12-12T13:39:19Z",
-      "firstSeenAt": "2026-12-21T17:35:45.523Z",
+      "firstSeenAt": "2026-12-22T15:35:21.699Z",
       "isNew": true,
       "existing": false
     },
@@ -1309,7 +1339,7 @@
       },
       "createdAt": "2026-05-31T01:06:17Z",
       "updatedAt": "2026-12-12T13:39:30Z",
-      "firstSeenAt": "2026-12-21T17:35:45.523Z",
+      "firstSeenAt": "2026-12-22T15:35:21.699Z",
       "isNew": true,
       "existing": false
     },
@@ -1344,7 +1374,7 @@
       },
       "createdAt": "2026-10-22T08:48:30Z",
       "updatedAt": "2026-12-12T13:39:35Z",
-      "firstSeenAt": "2026-12-21T17:35:45.523Z",
+      "firstSeenAt": "2026-12-22T15:35:21.699Z",
       "isNew": true,
       "existing": false
     },
@@ -1376,7 +1406,7 @@
       },
       "createdAt": "2026-08-26T10:39:07Z",
       "updatedAt": "2026-12-12T13:39:37Z",
-      "firstSeenAt": "2026-12-21T17:35:45.523Z",
+      "firstSeenAt": "2026-12-22T15:35:21.699Z",
       "isNew": true,
       "existing": false
     },
@@ -1421,7 +1451,7 @@
       },
       "createdAt": "2020-08-25T19:41:44Z",
       "updatedAt": "2026-12-12T13:39:36Z",
-      "firstSeenAt": "2026-12-21T17:35:45.523Z",
+      "firstSeenAt": "2026-12-22T15:35:21.699Z",
       "isNew": true,
       "existing": false
     },
@@ -1433,9 +1463,9 @@
       "description": "Claude skills that make things move: animated native PPTX, 1080p60 kinetic-cut videos, and step-by-step animated explainer pages.",
       "url": "https://github.com/wmzspace/claude-motion-skills",
       "homepage": null,
-      "stars": 6,
+      "stars": 7,
       "forks": 1,
-      "watchers": 6,
+      "watchers": 7,
       "language": "HTML",
       "topics": [
         "agent-skills",
@@ -1455,8 +1485,8 @@
         "url": "https://github.com/wmzspace"
       },
       "createdAt": "2026-10-12T01:47:46Z",
-      "updatedAt": "2026-12-20T13:41:38Z",
-      "firstSeenAt": "2026-12-21T17:35:45.523Z",
+      "updatedAt": "2026-12-22T06:16:04Z",
+      "firstSeenAt": "2026-12-22T15:35:21.699Z",
       "isNew": true,
       "existing": false
     },
@@ -1485,7 +1515,7 @@
       },
       "createdAt": "2022-01-03T15:18:00Z",
       "updatedAt": "2026-04-08T11:28:46Z",
-      "firstSeenAt": "2026-12-21T17:35:45.523Z",
+      "firstSeenAt": "2026-12-22T15:35:21.699Z",
       "isNew": true,
       "existing": false
     },
@@ -1519,7 +1549,7 @@
       },
       "createdAt": "2026-11-05T11:58:42Z",
       "updatedAt": "2026-11-25T15:34:23Z",
-      "firstSeenAt": "2026-12-21T17:35:45.523Z",
+      "firstSeenAt": "2026-12-22T15:35:21.699Z",
       "isNew": true,
       "existing": false
     },
@@ -1548,7 +1578,7 @@
       },
       "createdAt": "2020-08-18T16:06:00Z",
       "updatedAt": "2025-12-09T13:40:01Z",
-      "firstSeenAt": "2026-12-21T17:35:45.523Z",
+      "firstSeenAt": "2026-12-22T15:35:21.699Z",
       "isNew": true,
       "existing": false
     },
@@ -1579,7 +1609,7 @@
       },
       "createdAt": "2021-03-30T23:22:40Z",
       "updatedAt": "2025-10-08T16:11:09Z",
-      "firstSeenAt": "2026-12-21T17:35:45.523Z",
+      "firstSeenAt": "2026-12-22T15:35:21.699Z",
       "isNew": true,
       "existing": false
     },
@@ -1608,7 +1638,7 @@
       },
       "createdAt": "2026-03-20T13:07:29Z",
       "updatedAt": "2026-11-24T20:41:25Z",
-      "firstSeenAt": "2026-12-21T17:35:45.523Z",
+      "firstSeenAt": "2026-12-22T15:35:21.699Z",
       "isNew": true,
       "existing": false
     },
@@ -1641,7 +1671,7 @@
       },
       "createdAt": "2020-09-26T20:16:05Z",
       "updatedAt": "2025-08-12T12:28:27Z",
-      "firstSeenAt": "2026-12-21T17:35:45.523Z",
+      "firstSeenAt": "2026-12-22T15:35:21.699Z",
       "isNew": true,
       "existing": false
     },
@@ -1678,36 +1708,7 @@
       },
       "createdAt": "2026-05-17T15:10:25Z",
       "updatedAt": "2026-06-20T00:02:10Z",
-      "firstSeenAt": "2026-12-21T17:35:45.523Z",
-      "isNew": true,
-      "existing": false
-    },
-    {
-      "id": "gh-topic-1484220636",
-      "repoId": 1484220636,
-      "fullName": "mazino2d/sigma-studio",
-      "name": "sigma-studio",
-      "description": "Explainer videos as code: data science first, more topics later",
-      "url": "https://github.com/mazino2d/sigma-studio",
-      "homepage": null,
-      "stars": 3,
-      "forks": 0,
-      "watchers": 3,
-      "language": "TypeScript",
-      "topics": [
-        "data-science",
-        "education",
-        "explainer",
-        "video-as-code"
-      ],
-      "owner": {
-        "login": "mazino2d",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/36781897?v=4",
-        "url": "https://github.com/mazino2d"
-      },
-      "createdAt": "2026-12-05T02:26:53Z",
-      "updatedAt": "2026-12-06T07:08:25Z",
-      "firstSeenAt": "2026-12-21T17:35:45.523Z",
+      "firstSeenAt": "2026-12-22T15:35:21.699Z",
       "isNew": true,
       "existing": false
     }
