@@ -1,6 +1,6 @@
 {
   "topic": "requirements-analysis",
-  "fetchedAt": "2026-12-22T15:36:27.802Z",
+  "fetchedAt": "2026-12-23T15:33:45.001Z",
   "count": 50,
   "newCount": 50,
   "existingCount": 0,
@@ -46,7 +46,7 @@
       },
       "createdAt": "2026-09-05T06:21:19Z",
       "updatedAt": "2026-12-19T02:30:17Z",
-      "firstSeenAt": "2026-12-22T15:36:27.802Z",
+      "firstSeenAt": "2026-12-23T15:33:45.001Z",
       "isNew": true,
       "existing": false
     },
@@ -59,7 +59,7 @@
       "url": "https://github.com/OWASP/cornucopia",
       "homepage": "https://cornucopia.owasp.org",
       "stars": 164,
-      "forks": 120,
+      "forks": 121,
       "watchers": 164,
       "language": "Python",
       "topics": [
@@ -80,7 +80,7 @@
       },
       "createdAt": "2020-12-15T14:22:02Z",
       "updatedAt": "2026-12-21T14:23:15Z",
-      "firstSeenAt": "2026-12-22T15:36:27.802Z",
+      "firstSeenAt": "2026-12-23T15:33:45.001Z",
       "isNew": true,
       "existing": false
     },
@@ -92,9 +92,9 @@
       "description": "Turn vague product or feature ideas into clear, checkable requirements before planning or coding—mapping rough descriptions to professional terms, exposing ambiguities, and aligning goals, flows, and boundaries. 这是一个需求澄清 Skill：把说不清的想法整理成一份清晰、可核对的需求清单，在执行任务前对齐目标、流程与边界等。",
       "url": "https://github.com/bydtesla1609/intent-debugger",
       "homepage": null,
-      "stars": 127,
+      "stars": 129,
       "forks": 14,
-      "watchers": 127,
+      "watchers": 129,
       "language": "Python",
       "topics": [
         "ai-agent",
@@ -112,8 +112,8 @@
         "url": "https://github.com/bydtesla1609"
       },
       "createdAt": "2026-08-21T07:55:42Z",
-      "updatedAt": "2026-12-21T09:12:51Z",
-      "firstSeenAt": "2026-12-22T15:36:27.802Z",
+      "updatedAt": "2026-12-23T07:31:46Z",
+      "firstSeenAt": "2026-12-23T15:33:45.001Z",
       "isNew": true,
       "existing": false
     },
@@ -141,7 +141,7 @@
       },
       "createdAt": "2026-12-09T04:37:59Z",
       "updatedAt": "2026-12-19T10:58:40Z",
-      "firstSeenAt": "2026-12-22T15:36:27.802Z",
+      "firstSeenAt": "2026-12-23T15:33:45.001Z",
       "isNew": true,
       "existing": false
     },
@@ -175,7 +175,7 @@
       },
       "createdAt": "2026-06-22T06:43:04Z",
       "updatedAt": "2026-08-12T08:46:03Z",
-      "firstSeenAt": "2026-12-22T15:36:27.802Z",
+      "firstSeenAt": "2026-12-23T15:33:45.001Z",
       "isNew": true,
       "existing": false
     },
@@ -220,7 +220,7 @@
       },
       "createdAt": "2026-05-26T03:22:20Z",
       "updatedAt": "2026-11-23T18:05:11Z",
-      "firstSeenAt": "2026-12-22T15:36:27.802Z",
+      "firstSeenAt": "2026-12-23T15:33:45.001Z",
       "isNew": true,
       "existing": false
     },
@@ -265,7 +265,7 @@
       },
       "createdAt": "2026-02-26T17:06:32Z",
       "updatedAt": "2026-12-03T09:39:40Z",
-      "firstSeenAt": "2026-12-22T15:36:27.802Z",
+      "firstSeenAt": "2026-12-23T15:33:45.001Z",
       "isNew": true,
       "existing": false
     },
@@ -298,7 +298,7 @@
       },
       "createdAt": "2026-02-09T22:12:55Z",
       "updatedAt": "2026-12-19T19:21:38Z",
-      "firstSeenAt": "2026-12-22T15:36:27.802Z",
+      "firstSeenAt": "2026-12-23T15:33:45.001Z",
       "isNew": true,
       "existing": false
     },
@@ -336,7 +336,39 @@
       },
       "createdAt": "2026-04-04T05:03:20Z",
       "updatedAt": "2026-10-18T17:00:41Z",
-      "firstSeenAt": "2026-12-22T15:36:27.802Z",
+      "firstSeenAt": "2026-12-23T15:33:45.001Z",
+      "isNew": true,
+      "existing": false
+    },
+    {
+      "id": "gh-topic-1162919927",
+      "repoId": 1162919927,
+      "fullName": "Luisarueda1/user-story-generation-skill",
+      "name": "user-story-generation-skill",
+      "description": "Transform requirements & meeting transcripts into INVEST-compliant user stories with acceptance criteria. A portable Claude AI skill.",
+      "url": "https://github.com/Luisarueda1/user-story-generation-skill",
+      "homepage": null,
+      "stars": 5,
+      "forks": 0,
+      "watchers": 5,
+      "language": "Python",
+      "topics": [
+        "agile",
+        "claude-ai",
+        "product-management",
+        "prompt-engineering",
+        "requirements-analysis",
+        "scrum",
+        "user-stories"
+      ],
+      "owner": {
+        "login": "Luisarueda1",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/205916076?v=4",
+        "url": "https://github.com/Luisarueda1"
+      },
+      "createdAt": "2026-02-20T21:24:33Z",
+      "updatedAt": "2026-11-11T00:58:07Z",
+      "firstSeenAt": "2026-12-23T15:33:45.001Z",
       "isNew": true,
       "existing": false
     },
@@ -376,39 +408,7 @@
       },
       "createdAt": "2026-08-21T13:56:21Z",
       "updatedAt": "2026-11-25T14:31:23Z",
-      "firstSeenAt": "2026-12-22T15:36:27.802Z",
-      "isNew": true,
-      "existing": false
-    },
-    {
-      "id": "gh-topic-1162919927",
-      "repoId": 1162919927,
-      "fullName": "Luisarueda1/user-story-generation-skill",
-      "name": "user-story-generation-skill",
-      "description": "Transform requirements & meeting transcripts into INVEST-compliant user stories with acceptance criteria. A portable Claude AI skill.",
-      "url": "https://github.com/Luisarueda1/user-story-generation-skill",
-      "homepage": null,
-      "stars": 5,
-      "forks": 0,
-      "watchers": 5,
-      "language": "Python",
-      "topics": [
-        "agile",
-        "claude-ai",
-        "product-management",
-        "prompt-engineering",
-        "requirements-analysis",
-        "scrum",
-        "user-stories"
-      ],
-      "owner": {
-        "login": "Luisarueda1",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/205916076?v=4",
-        "url": "https://github.com/Luisarueda1"
-      },
-      "createdAt": "2026-02-20T21:24:33Z",
-      "updatedAt": "2026-11-11T00:58:07Z",
-      "firstSeenAt": "2026-12-22T15:36:27.802Z",
+      "firstSeenAt": "2026-12-23T15:33:45.001Z",
       "isNew": true,
       "existing": false
     },
@@ -453,7 +453,7 @@
       },
       "createdAt": "2026-11-06T13:23:30Z",
       "updatedAt": "2026-11-11T18:21:56Z",
-      "firstSeenAt": "2026-12-22T15:36:27.802Z",
+      "firstSeenAt": "2026-12-23T15:33:45.001Z",
       "isNew": true,
       "existing": false
     },
@@ -492,7 +492,7 @@
       },
       "createdAt": "2026-11-24T23:24:17Z",
       "updatedAt": "2026-11-26T22:08:03Z",
-      "firstSeenAt": "2026-12-22T15:36:27.802Z",
+      "firstSeenAt": "2026-12-23T15:33:45.001Z",
       "isNew": true,
       "existing": false
     },
@@ -520,7 +520,7 @@
       },
       "createdAt": "2025-08-21T19:13:08Z",
       "updatedAt": "2025-10-24T09:23:56Z",
-      "firstSeenAt": "2026-12-22T15:36:27.802Z",
+      "firstSeenAt": "2026-12-23T15:33:45.001Z",
       "isNew": true,
       "existing": false
     },
@@ -553,7 +553,7 @@
       },
       "createdAt": "2026-10-22T08:11:16Z",
       "updatedAt": "2026-12-18T07:52:19Z",
-      "firstSeenAt": "2026-12-22T15:36:27.802Z",
+      "firstSeenAt": "2026-12-23T15:33:45.001Z",
       "isNew": true,
       "existing": false
     },
@@ -593,7 +593,7 @@
       },
       "createdAt": "2026-09-29T13:40:07Z",
       "updatedAt": "2026-10-26T19:24:16Z",
-      "firstSeenAt": "2026-12-22T15:36:27.802Z",
+      "firstSeenAt": "2026-12-23T15:33:45.001Z",
       "isNew": true,
       "existing": false
     },
@@ -624,38 +624,7 @@
       },
       "createdAt": "2026-05-16T19:13:08Z",
       "updatedAt": "2026-07-06T08:02:17Z",
-      "firstSeenAt": "2026-12-22T15:36:27.802Z",
-      "isNew": true,
-      "existing": false
-    },
-    {
-      "id": "gh-topic-1259126212",
-      "repoId": 1259126212,
-      "fullName": "mxr-vector/TestSpec",
-      "name": "TestSpec",
-      "description": "TestSpec 是一个 需求驱动的测试管理工具，核心目标是将 需求文档/规格说明 转换为可执行的测试项，支持结构化分析和导出。",
-      "url": "https://github.com/mxr-vector/TestSpec",
-      "homepage": "https://mxr-vector.github.io/TestSpec/",
-      "stars": 2,
-      "forks": 1,
-      "watchers": 2,
-      "language": "TypeScript",
-      "topics": [
-        "automation",
-        "cli-tool",
-        "qa-tool",
-        "requirements-analysis",
-        "test-specification",
-        "typescript"
-      ],
-      "owner": {
-        "login": "mxr-vector",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/126384281?v=4",
-        "url": "https://github.com/mxr-vector"
-      },
-      "createdAt": "2026-06-04T08:06:07Z",
-      "updatedAt": "2026-08-24T13:05:11Z",
-      "firstSeenAt": "2026-12-22T15:36:27.802Z",
+      "firstSeenAt": "2026-12-23T15:33:45.001Z",
       "isNew": true,
       "existing": false
     },
@@ -690,7 +659,74 @@
       },
       "createdAt": "2026-06-11T14:21:57Z",
       "updatedAt": "2026-06-28T15:29:55Z",
-      "firstSeenAt": "2026-12-22T15:36:27.802Z",
+      "firstSeenAt": "2026-12-23T15:33:45.001Z",
+      "isNew": true,
+      "existing": false
+    },
+    {
+      "id": "gh-topic-1259126212",
+      "repoId": 1259126212,
+      "fullName": "mxr-vector/TestSpec",
+      "name": "TestSpec",
+      "description": "TestSpec 是一个 需求驱动的测试管理工具，核心目标是将 需求文档/规格说明 转换为可执行的测试项，支持结构化分析和导出。",
+      "url": "https://github.com/mxr-vector/TestSpec",
+      "homepage": "https://mxr-vector.github.io/TestSpec/",
+      "stars": 2,
+      "forks": 1,
+      "watchers": 2,
+      "language": "TypeScript",
+      "topics": [
+        "automation",
+        "cli-tool",
+        "qa-tool",
+        "requirements-analysis",
+        "test-specification",
+        "typescript"
+      ],
+      "owner": {
+        "login": "mxr-vector",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/126384281?v=4",
+        "url": "https://github.com/mxr-vector"
+      },
+      "createdAt": "2026-06-04T08:06:07Z",
+      "updatedAt": "2026-08-24T13:05:11Z",
+      "firstSeenAt": "2026-12-23T15:33:45.001Z",
+      "isNew": true,
+      "existing": false
+    },
+    {
+      "id": "gh-topic-1207444009",
+      "repoId": 1207444009,
+      "fullName": "gaya3bollineni/Spec2Test-Intelligence",
+      "name": "Spec2Test-Intelligence",
+      "description": "Open-source requirements intelligence and risk-based test generation platform with explainable requirement analysis and traceability",
+      "url": "https://github.com/gaya3bollineni/Spec2Test-Intelligence",
+      "homepage": null,
+      "stars": 2,
+      "forks": 2,
+      "watchers": 2,
+      "language": "Python",
+      "topics": [
+        "python",
+        "qa",
+        "quality-assurance",
+        "requirements-analysis",
+        "requirements-engineering",
+        "risk-based-testing",
+        "software-testing",
+        "streamlit",
+        "test-automation",
+        "testcase-generation",
+        "testcase-generator"
+      ],
+      "owner": {
+        "login": "gaya3bollineni",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/58357990?v=4",
+        "url": "https://github.com/gaya3bollineni"
+      },
+      "createdAt": "2026-04-11T00:27:13Z",
+      "updatedAt": "2026-10-02T20:20:23Z",
+      "firstSeenAt": "2026-12-23T15:33:45.001Z",
       "isNew": true,
       "existing": false
     },
@@ -730,43 +766,7 @@
       },
       "createdAt": "2026-01-01T20:23:57Z",
       "updatedAt": "2026-11-24T20:09:00Z",
-      "firstSeenAt": "2026-12-22T15:36:27.802Z",
-      "isNew": true,
-      "existing": false
-    },
-    {
-      "id": "gh-topic-1207444009",
-      "repoId": 1207444009,
-      "fullName": "gaya3bollineni/Spec2Test-Intelligence",
-      "name": "Spec2Test-Intelligence",
-      "description": "Open-source requirements intelligence and risk-based test generation platform with explainable requirement analysis and traceability",
-      "url": "https://github.com/gaya3bollineni/Spec2Test-Intelligence",
-      "homepage": null,
-      "stars": 2,
-      "forks": 2,
-      "watchers": 2,
-      "language": "Python",
-      "topics": [
-        "python",
-        "qa",
-        "quality-assurance",
-        "requirements-analysis",
-        "requirements-engineering",
-        "risk-based-testing",
-        "software-testing",
-        "streamlit",
-        "test-automation",
-        "testcase-generation",
-        "testcase-generator"
-      ],
-      "owner": {
-        "login": "gaya3bollineni",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/58357990?v=4",
-        "url": "https://github.com/gaya3bollineni"
-      },
-      "createdAt": "2026-04-11T00:27:13Z",
-      "updatedAt": "2026-10-02T20:20:23Z",
-      "firstSeenAt": "2026-12-22T15:36:27.802Z",
+      "firstSeenAt": "2026-12-23T15:33:45.001Z",
       "isNew": true,
       "existing": false
     },
@@ -805,7 +805,7 @@
       },
       "createdAt": "2026-07-14T10:07:55Z",
       "updatedAt": "2026-09-04T07:04:56Z",
-      "firstSeenAt": "2026-12-22T15:36:27.802Z",
+      "firstSeenAt": "2026-12-23T15:33:45.001Z",
       "isNew": true,
       "existing": false
     },
@@ -842,7 +842,7 @@
       },
       "createdAt": "2025-12-15T15:31:39Z",
       "updatedAt": "2026-10-11T22:02:21Z",
-      "firstSeenAt": "2026-12-22T15:36:27.802Z",
+      "firstSeenAt": "2026-12-23T15:33:45.001Z",
       "isNew": true,
       "existing": false
     },
@@ -872,7 +872,7 @@
       },
       "createdAt": "2026-12-10T02:07:58Z",
       "updatedAt": "2026-12-13T18:58:03Z",
-      "firstSeenAt": "2026-12-22T15:36:27.802Z",
+      "firstSeenAt": "2026-12-23T15:33:45.001Z",
       "isNew": true,
       "existing": false
     },
@@ -917,7 +917,7 @@
       },
       "createdAt": "2026-10-08T03:24:38Z",
       "updatedAt": "2026-11-21T23:16:20Z",
-      "firstSeenAt": "2026-12-22T15:36:27.802Z",
+      "firstSeenAt": "2026-12-23T15:33:45.001Z",
       "isNew": true,
       "existing": false
     },
@@ -946,7 +946,7 @@
       },
       "createdAt": "2026-03-24T14:42:28Z",
       "updatedAt": "2026-04-15T06:57:16Z",
-      "firstSeenAt": "2026-12-22T15:36:27.802Z",
+      "firstSeenAt": "2026-12-23T15:33:45.001Z",
       "isNew": true,
       "existing": false
     },
@@ -979,7 +979,7 @@
       },
       "createdAt": "2026-08-06T08:15:51Z",
       "updatedAt": "2026-11-25T12:16:49Z",
-      "firstSeenAt": "2026-12-22T15:36:27.802Z",
+      "firstSeenAt": "2026-12-23T15:33:45.001Z",
       "isNew": true,
       "existing": false
     },
@@ -1018,7 +1018,7 @@
       },
       "createdAt": "2026-05-31T05:04:27Z",
       "updatedAt": "2026-06-08T11:16:35Z",
-      "firstSeenAt": "2026-12-22T15:36:27.802Z",
+      "firstSeenAt": "2026-12-23T15:33:45.001Z",
       "isNew": true,
       "existing": false
     },
@@ -1053,7 +1053,7 @@
       },
       "createdAt": "2026-09-08T07:35:23Z",
       "updatedAt": "2026-09-08T07:37:01Z",
-      "firstSeenAt": "2026-12-22T15:36:27.802Z",
+      "firstSeenAt": "2026-12-23T15:33:45.001Z",
       "isNew": true,
       "existing": false
     },
@@ -1087,7 +1087,7 @@
       },
       "createdAt": "2026-10-24T22:11:16Z",
       "updatedAt": "2026-11-13T15:19:01Z",
-      "firstSeenAt": "2026-12-22T15:36:27.802Z",
+      "firstSeenAt": "2026-12-23T15:33:45.001Z",
       "isNew": true,
       "existing": false
     },
@@ -1120,7 +1120,7 @@
       },
       "createdAt": "2026-12-22T07:54:26Z",
       "updatedAt": "2026-12-22T08:11:34Z",
-      "firstSeenAt": "2026-12-22T15:36:27.802Z",
+      "firstSeenAt": "2026-12-23T15:33:45.001Z",
       "isNew": true,
       "existing": false
     },
@@ -1155,7 +1155,7 @@
       },
       "createdAt": "2021-04-25T03:11:18Z",
       "updatedAt": "2023-04-27T03:40:00Z",
-      "firstSeenAt": "2026-12-22T15:36:27.802Z",
+      "firstSeenAt": "2026-12-23T15:33:45.001Z",
       "isNew": true,
       "existing": false
     },
@@ -1185,7 +1185,7 @@
       },
       "createdAt": "2025-12-29T10:00:06Z",
       "updatedAt": "2026-06-03T12:55:17Z",
-      "firstSeenAt": "2026-12-22T15:36:27.802Z",
+      "firstSeenAt": "2026-12-23T15:33:45.001Z",
       "isNew": true,
       "existing": false
     },
@@ -1227,7 +1227,7 @@
       },
       "createdAt": "2026-10-29T00:41:41Z",
       "updatedAt": "2026-11-14T05:29:18Z",
-      "firstSeenAt": "2026-12-22T15:36:27.802Z",
+      "firstSeenAt": "2026-12-23T15:33:45.001Z",
       "isNew": true,
       "existing": false
     },
@@ -1268,109 +1268,7 @@
       },
       "createdAt": "2026-08-08T13:47:08Z",
       "updatedAt": "2026-11-14T13:14:51Z",
-      "firstSeenAt": "2026-12-22T15:36:27.802Z",
-      "isNew": true,
-      "existing": false
-    },
-    {
-      "id": "gh-topic-1063715192",
-      "repoId": 1063715192,
-      "fullName": "PhucHungNanba/CNPM_SGU",
-      "name": "CNPM_SGU",
-      "description": "Hệ thống Giao Các Món Việt bằng Drone - Fullstack Web Application. Áp dụng quy trình phát triển phần mềm linh hoạt, chú trọng vào trải nghiệm người dùng. (Dự định bổ sung thêm AI chatbox, Drone có định vị bằng GPS).",
-      "url": "https://github.com/PhucHungNanba/CNPM_SGU",
-      "homepage": null,
-      "stars": 1,
-      "forks": 1,
-      "watchers": 1,
-      "language": "JavaScript",
-      "topics": [
-        "api-gateway",
-        "documentation",
-        "javascript",
-        "react-native",
-        "reactjs",
-        "requirements-analysis",
-        "sdlc",
-        "software-engineering",
-        "teamwork",
-        "ui-design",
-        "ui-ux",
-        "web-application"
-      ],
-      "owner": {
-        "login": "PhucHungNanba",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/230809903?v=4",
-        "url": "https://github.com/PhucHungNanba"
-      },
-      "createdAt": "2025-09-25T02:49:52Z",
-      "updatedAt": "2026-01-11T07:52:23Z",
-      "firstSeenAt": "2026-12-22T15:36:27.802Z",
-      "isNew": true,
-      "existing": false
-    },
-    {
-      "id": "gh-topic-1186010704",
-      "repoId": 1186010704,
-      "fullName": "GR8KALI12/Kalidasan_Github_Portfolio",
-      "name": "Kalidasan_Github_Portfolio",
-      "description": "Data and business-focused professional with 5+ years of experience in MES consulting and education analytics. Skilled inMES solution deployment, System Integration Testing (SIT) using Postman, and Agile delivery using JIRA. Strong instakeholder collaboration, functional documentation, and end-user training.",
-      "url": "https://github.com/GR8KALI12/Kalidasan_Github_Portfolio",
-      "homepage": "https://gr8kali12.github.io/Kalidasan_Github_Portfolio/",
-      "stars": 1,
-      "forks": 0,
-      "watchers": 1,
-      "language": "Jupyter Notebook",
-      "topics": [
-        "business-analytics",
-        "data-analysis",
-        "data-visualization",
-        "jira",
-        "power-bi",
-        "project-management",
-        "python",
-        "requirements-analysis",
-        "requirements-specification-document",
-        "sql"
-      ],
-      "owner": {
-        "login": "GR8KALI12",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/174171829?v=4",
-        "url": "https://github.com/GR8KALI12"
-      },
-      "createdAt": "2026-03-19T07:05:38Z",
-      "updatedAt": "2026-03-30T13:35:58Z",
-      "firstSeenAt": "2026-12-22T15:36:27.802Z",
-      "isNew": true,
-      "existing": false
-    },
-    {
-      "id": "gh-topic-1373441964",
-      "repoId": 1373441964,
-      "fullName": "odemaru/vending-machine-testing",
-      "name": "vending-machine-testing",
-      "description": "Тестовое задание 2GIS: тест-кейсы, отчёт с 28 дефектами и замечания к ТЗ для desktop-приложения «Автомат с напитками»",
-      "url": "https://github.com/odemaru/vending-machine-testing",
-      "homepage": null,
-      "stars": 1,
-      "forks": 0,
-      "watchers": 1,
-      "language": null,
-      "topics": [
-        "bug-report",
-        "manual-testing",
-        "qa",
-        "requirements-analysis",
-        "test-cases"
-      ],
-      "owner": {
-        "login": "odemaru",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/185476984?v=4",
-        "url": "https://github.com/odemaru"
-      },
-      "createdAt": "2026-09-16T17:49:53Z",
-      "updatedAt": "2026-10-09T09:52:11Z",
-      "firstSeenAt": "2026-12-22T15:36:27.802Z",
+      "firstSeenAt": "2026-12-23T15:33:45.001Z",
       "isNew": true,
       "existing": false
     },
@@ -1409,7 +1307,7 @@
       },
       "createdAt": "2026-06-06T17:59:36Z",
       "updatedAt": "2026-11-16T12:14:42Z",
-      "firstSeenAt": "2026-12-22T15:36:27.802Z",
+      "firstSeenAt": "2026-12-23T15:33:45.001Z",
       "isNew": true,
       "existing": false
     },
@@ -1446,7 +1344,109 @@
       },
       "createdAt": "2026-11-24T09:43:35Z",
       "updatedAt": "2026-11-25T02:58:32Z",
-      "firstSeenAt": "2026-12-22T15:36:27.802Z",
+      "firstSeenAt": "2026-12-23T15:33:45.001Z",
+      "isNew": true,
+      "existing": false
+    },
+    {
+      "id": "gh-topic-1186010704",
+      "repoId": 1186010704,
+      "fullName": "GR8KALI12/Kalidasan_Github_Portfolio",
+      "name": "Kalidasan_Github_Portfolio",
+      "description": "Data and business-focused professional with 5+ years of experience in MES consulting and education analytics. Skilled inMES solution deployment, System Integration Testing (SIT) using Postman, and Agile delivery using JIRA. Strong instakeholder collaboration, functional documentation, and end-user training.",
+      "url": "https://github.com/GR8KALI12/Kalidasan_Github_Portfolio",
+      "homepage": "https://gr8kali12.github.io/Kalidasan_Github_Portfolio/",
+      "stars": 1,
+      "forks": 0,
+      "watchers": 1,
+      "language": "Jupyter Notebook",
+      "topics": [
+        "business-analytics",
+        "data-analysis",
+        "data-visualization",
+        "jira",
+        "power-bi",
+        "project-management",
+        "python",
+        "requirements-analysis",
+        "requirements-specification-document",
+        "sql"
+      ],
+      "owner": {
+        "login": "GR8KALI12",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/174171829?v=4",
+        "url": "https://github.com/GR8KALI12"
+      },
+      "createdAt": "2026-03-19T07:05:38Z",
+      "updatedAt": "2026-03-30T13:35:58Z",
+      "firstSeenAt": "2026-12-23T15:33:45.001Z",
+      "isNew": true,
+      "existing": false
+    },
+    {
+      "id": "gh-topic-1373441964",
+      "repoId": 1373441964,
+      "fullName": "odemaru/vending-machine-testing",
+      "name": "vending-machine-testing",
+      "description": "Тестовое задание 2GIS: тест-кейсы, отчёт с 28 дефектами и замечания к ТЗ для desktop-приложения «Автомат с напитками»",
+      "url": "https://github.com/odemaru/vending-machine-testing",
+      "homepage": null,
+      "stars": 1,
+      "forks": 0,
+      "watchers": 1,
+      "language": null,
+      "topics": [
+        "bug-report",
+        "manual-testing",
+        "qa",
+        "requirements-analysis",
+        "test-cases"
+      ],
+      "owner": {
+        "login": "odemaru",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/185476984?v=4",
+        "url": "https://github.com/odemaru"
+      },
+      "createdAt": "2026-09-16T17:49:53Z",
+      "updatedAt": "2026-10-09T09:52:11Z",
+      "firstSeenAt": "2026-12-23T15:33:45.001Z",
+      "isNew": true,
+      "existing": false
+    },
+    {
+      "id": "gh-topic-1063715192",
+      "repoId": 1063715192,
+      "fullName": "PhucHungNanba/CNPM_SGU",
+      "name": "CNPM_SGU",
+      "description": "Hệ thống Giao Các Món Việt bằng Drone - Fullstack Web Application. Áp dụng quy trình phát triển phần mềm linh hoạt, chú trọng vào trải nghiệm người dùng. (Dự định bổ sung thêm AI chatbox, Drone có định vị bằng GPS).",
+      "url": "https://github.com/PhucHungNanba/CNPM_SGU",
+      "homepage": null,
+      "stars": 1,
+      "forks": 1,
+      "watchers": 1,
+      "language": "JavaScript",
+      "topics": [
+        "api-gateway",
+        "documentation",
+        "javascript",
+        "react-native",
+        "reactjs",
+        "requirements-analysis",
+        "sdlc",
+        "software-engineering",
+        "teamwork",
+        "ui-design",
+        "ui-ux",
+        "web-application"
+      ],
+      "owner": {
+        "login": "PhucHungNanba",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/230809903?v=4",
+        "url": "https://github.com/PhucHungNanba"
+      },
+      "createdAt": "2025-09-25T02:49:52Z",
+      "updatedAt": "2026-01-11T07:52:23Z",
+      "firstSeenAt": "2026-12-23T15:33:45.001Z",
       "isNew": true,
       "existing": false
     },
@@ -1478,7 +1478,7 @@
       },
       "createdAt": "2024-05-18T16:38:11Z",
       "updatedAt": "2026-06-19T19:21:26Z",
-      "firstSeenAt": "2026-12-22T15:36:27.802Z",
+      "firstSeenAt": "2026-12-23T15:33:45.001Z",
       "isNew": true,
       "existing": false
     },
@@ -1511,7 +1511,7 @@
       },
       "createdAt": "2026-09-28T18:10:39Z",
       "updatedAt": "2026-10-11T04:59:11Z",
-      "firstSeenAt": "2026-12-22T15:36:27.802Z",
+      "firstSeenAt": "2026-12-23T15:33:45.001Z",
       "isNew": true,
       "existing": false
     },
@@ -1541,7 +1541,7 @@
       },
       "createdAt": "2026-08-23T03:17:21Z",
       "updatedAt": "2026-12-04T12:28:57Z",
-      "firstSeenAt": "2026-12-22T15:36:27.802Z",
+      "firstSeenAt": "2026-12-23T15:33:45.001Z",
       "isNew": true,
       "existing": false
     },
@@ -1571,7 +1571,7 @@
       },
       "createdAt": "2026-04-13T13:13:13Z",
       "updatedAt": "2026-12-21T21:10:14Z",
-      "firstSeenAt": "2026-12-22T15:36:27.802Z",
+      "firstSeenAt": "2026-12-23T15:33:45.001Z",
       "isNew": true,
       "existing": false
     },
@@ -1610,7 +1610,7 @@
       },
       "createdAt": "2023-01-20T20:46:48Z",
       "updatedAt": "2025-12-25T10:18:05Z",
-      "firstSeenAt": "2026-12-22T15:36:27.802Z",
+      "firstSeenAt": "2026-12-23T15:33:45.001Z",
       "isNew": true,
       "existing": false
     },
@@ -1641,7 +1641,7 @@
       },
       "createdAt": "2026-06-22T11:39:18Z",
       "updatedAt": "2026-07-26T21:29:17Z",
-      "firstSeenAt": "2026-12-22T15:36:27.802Z",
+      "firstSeenAt": "2026-12-23T15:33:45.001Z",
       "isNew": true,
       "existing": false
     },
@@ -1676,7 +1676,7 @@
       },
       "createdAt": "2026-07-26T20:54:19Z",
       "updatedAt": "2026-07-26T21:52:50Z",
-      "firstSeenAt": "2026-12-22T15:36:27.802Z",
+      "firstSeenAt": "2026-12-23T15:33:45.001Z",
       "isNew": true,
       "existing": false
     },
@@ -1713,7 +1713,7 @@
       },
       "createdAt": "2026-09-02T17:42:07Z",
       "updatedAt": "2026-09-02T18:38:21Z",
-      "firstSeenAt": "2026-12-22T15:36:27.802Z",
+      "firstSeenAt": "2026-12-23T15:33:45.001Z",
       "isNew": true,
       "existing": false
     },
@@ -1746,7 +1746,7 @@
       },
       "createdAt": "2026-05-12T09:32:45Z",
       "updatedAt": "2026-08-15T14:57:09Z",
-      "firstSeenAt": "2026-12-22T15:36:27.802Z",
+      "firstSeenAt": "2026-12-23T15:33:45.001Z",
       "isNew": true,
       "existing": false
     },
@@ -1776,7 +1776,7 @@
       },
       "createdAt": "2026-10-13T07:11:38Z",
       "updatedAt": "2026-10-13T07:33:32Z",
-      "firstSeenAt": "2026-12-22T15:36:27.802Z",
+      "firstSeenAt": "2026-12-23T15:33:45.001Z",
       "isNew": true,
       "existing": false
     }
