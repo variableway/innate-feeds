@@ -1,6 +1,6 @@
 {
   "topic": "ux-audit",
-  "fetchedAt": "2026-12-23T15:35:33.694Z",
+  "fetchedAt": "2026-12-24T15:29:43.310Z",
   "count": 50,
   "newCount": 50,
   "existingCount": 0,
@@ -46,7 +46,7 @@
       },
       "createdAt": "2026-03-23T15:09:14Z",
       "updatedAt": "2026-11-14T14:03:31Z",
-      "firstSeenAt": "2026-12-23T15:35:33.694Z",
+      "firstSeenAt": "2026-12-24T15:29:43.310Z",
       "isNew": true,
       "existing": false
     },
@@ -79,7 +79,7 @@
       },
       "createdAt": "2026-04-01T15:06:32Z",
       "updatedAt": "2026-12-22T18:00:29Z",
-      "firstSeenAt": "2026-12-23T15:35:33.694Z",
+      "firstSeenAt": "2026-12-24T15:29:43.310Z",
       "isNew": true,
       "existing": false
     },
@@ -114,7 +114,7 @@
       },
       "createdAt": "2026-06-12T08:51:06Z",
       "updatedAt": "2026-12-18T05:35:36Z",
-      "firstSeenAt": "2026-12-23T15:35:33.694Z",
+      "firstSeenAt": "2026-12-24T15:29:43.310Z",
       "isNew": true,
       "existing": false
     },
@@ -151,7 +151,7 @@
       },
       "createdAt": "2026-02-27T22:01:23Z",
       "updatedAt": "2026-12-15T09:54:35Z",
-      "firstSeenAt": "2026-12-23T15:35:33.694Z",
+      "firstSeenAt": "2026-12-24T15:29:43.310Z",
       "isNew": true,
       "existing": false
     },
@@ -163,9 +163,9 @@
       "description": "Agent skill that audits the UX of an existing product — website, web app, mobile or desktop — across 16 dimensions. Every finding carries evidence, a severity, and a confidence.",
       "url": "https://github.com/paulunemoon/ux-audit-skill",
       "homepage": null,
-      "stars": 16,
+      "stars": 17,
       "forks": 1,
-      "watchers": 16,
+      "watchers": 17,
       "language": "Python",
       "topics": [
         "accessibility",
@@ -185,8 +185,8 @@
         "url": "https://github.com/paulunemoon"
       },
       "createdAt": "2026-08-01T16:05:02Z",
-      "updatedAt": "2026-12-11T19:22:54Z",
-      "firstSeenAt": "2026-12-23T15:35:33.694Z",
+      "updatedAt": "2026-12-24T11:59:48Z",
+      "firstSeenAt": "2026-12-24T15:29:43.310Z",
       "isNew": true,
       "existing": false
     },
@@ -216,7 +216,7 @@
       },
       "createdAt": "2026-02-23T20:18:47Z",
       "updatedAt": "2026-12-07T06:50:57Z",
-      "firstSeenAt": "2026-12-23T15:35:33.694Z",
+      "firstSeenAt": "2026-12-24T15:29:43.310Z",
       "isNew": true,
       "existing": false
     },
@@ -252,7 +252,7 @@
       },
       "createdAt": "2026-10-11T10:42:22Z",
       "updatedAt": "2026-12-18T16:53:37Z",
-      "firstSeenAt": "2026-12-23T15:35:33.694Z",
+      "firstSeenAt": "2026-12-24T15:29:43.310Z",
       "isNew": true,
       "existing": false
     },
@@ -285,7 +285,46 @@
       },
       "createdAt": "2026-03-20T23:39:43Z",
       "updatedAt": "2026-08-01T19:33:49Z",
-      "firstSeenAt": "2026-12-23T15:35:33.694Z",
+      "firstSeenAt": "2026-12-24T15:29:43.310Z",
+      "isNew": true,
+      "existing": false
+    },
+    {
+      "id": "gh-topic-1177535757",
+      "repoId": 1177535757,
+      "fullName": "andrew-shwetzer/human-experience",
+      "name": "human-experience",
+      "description": "Vision-powered UX simulation engine for Claude Code. Renders pages in a real browser, captures 36+ screenshots across viewports, clicks through interactive elements, maps CTA funnels, tests signup flows, and scores across 7 UX dimensions. Replaces manual user testing with automated multi-viewport analysis.",
+      "url": "https://github.com/andrew-shwetzer/human-experience",
+      "homepage": "https://github.com/andrew-shwetzer/human-experience",
+      "stars": 10,
+      "forks": 1,
+      "watchers": 10,
+      "language": "JavaScript",
+      "topics": [
+        "ai-agent",
+        "anthropic",
+        "automation",
+        "claude",
+        "claude-code",
+        "claude-code-plugin",
+        "claude-code-skills",
+        "developer-tools",
+        "playwright",
+        "user-experience",
+        "ux-audit",
+        "ux-testing",
+        "vision-ai",
+        "web-testing"
+      ],
+      "owner": {
+        "login": "andrew-shwetzer",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/189807481?v=4",
+        "url": "https://github.com/andrew-shwetzer"
+      },
+      "createdAt": "2026-03-10T05:45:29Z",
+      "updatedAt": "2026-12-23T22:55:00Z",
+      "firstSeenAt": "2026-12-24T15:29:43.310Z",
       "isNew": true,
       "existing": false
     },
@@ -317,46 +356,7 @@
       },
       "createdAt": "2026-03-10T18:33:38Z",
       "updatedAt": "2026-11-28T21:36:02Z",
-      "firstSeenAt": "2026-12-23T15:35:33.694Z",
-      "isNew": true,
-      "existing": false
-    },
-    {
-      "id": "gh-topic-1177535757",
-      "repoId": 1177535757,
-      "fullName": "andrew-shwetzer/human-experience",
-      "name": "human-experience",
-      "description": "Vision-powered UX simulation engine for Claude Code. Renders pages in a real browser, captures 36+ screenshots across viewports, clicks through interactive elements, maps CTA funnels, tests signup flows, and scores across 7 UX dimensions. Replaces manual user testing with automated multi-viewport analysis.",
-      "url": "https://github.com/andrew-shwetzer/human-experience",
-      "homepage": "https://github.com/andrew-shwetzer/human-experience",
-      "stars": 9,
-      "forks": 1,
-      "watchers": 9,
-      "language": "JavaScript",
-      "topics": [
-        "ai-agent",
-        "anthropic",
-        "automation",
-        "claude",
-        "claude-code",
-        "claude-code-plugin",
-        "claude-code-skills",
-        "developer-tools",
-        "playwright",
-        "user-experience",
-        "ux-audit",
-        "ux-testing",
-        "vision-ai",
-        "web-testing"
-      ],
-      "owner": {
-        "login": "andrew-shwetzer",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/189807481?v=4",
-        "url": "https://github.com/andrew-shwetzer"
-      },
-      "createdAt": "2026-03-10T05:45:29Z",
-      "updatedAt": "2026-11-22T16:40:24Z",
-      "firstSeenAt": "2026-12-23T15:35:33.694Z",
+      "firstSeenAt": "2026-12-24T15:29:43.310Z",
       "isNew": true,
       "existing": false
     },
@@ -390,7 +390,7 @@
       },
       "createdAt": "2026-05-19T12:58:51Z",
       "updatedAt": "2026-10-18T21:21:37Z",
-      "firstSeenAt": "2026-12-23T15:35:33.694Z",
+      "firstSeenAt": "2026-12-24T15:29:43.310Z",
       "isNew": true,
       "existing": false
     },
@@ -428,7 +428,7 @@
       },
       "createdAt": "2026-05-11T17:10:06Z",
       "updatedAt": "2026-09-28T03:53:20Z",
-      "firstSeenAt": "2026-12-23T15:35:33.694Z",
+      "firstSeenAt": "2026-12-24T15:29:43.310Z",
       "isNew": true,
       "existing": false
     },
@@ -465,7 +465,7 @@
       },
       "createdAt": "2026-03-25T16:39:37Z",
       "updatedAt": "2026-11-02T11:21:10Z",
-      "firstSeenAt": "2026-12-23T15:35:33.694Z",
+      "firstSeenAt": "2026-12-24T15:29:43.310Z",
       "isNew": true,
       "existing": false
     },
@@ -502,7 +502,7 @@
       },
       "createdAt": "2026-07-19T22:14:37Z",
       "updatedAt": "2026-12-20T11:02:42Z",
-      "firstSeenAt": "2026-12-23T15:35:33.694Z",
+      "firstSeenAt": "2026-12-24T15:29:43.310Z",
       "isNew": true,
       "existing": false
     },
@@ -544,7 +544,7 @@
       },
       "createdAt": "2026-10-28T11:02:55Z",
       "updatedAt": "2026-12-08T03:04:32Z",
-      "firstSeenAt": "2026-12-23T15:35:33.694Z",
+      "firstSeenAt": "2026-12-24T15:29:43.310Z",
       "isNew": true,
       "existing": false
     },
@@ -576,7 +576,7 @@
       },
       "createdAt": "2026-08-04T12:01:40Z",
       "updatedAt": "2026-12-03T05:02:26Z",
-      "firstSeenAt": "2026-12-23T15:35:33.694Z",
+      "firstSeenAt": "2026-12-24T15:29:43.310Z",
       "isNew": true,
       "existing": false
     },
@@ -609,7 +609,7 @@
       },
       "createdAt": "2026-09-04T10:07:13Z",
       "updatedAt": "2026-12-07T09:34:14Z",
-      "firstSeenAt": "2026-12-23T15:35:33.694Z",
+      "firstSeenAt": "2026-12-24T15:29:43.310Z",
       "isNew": true,
       "existing": false
     },
@@ -649,7 +649,7 @@
       },
       "createdAt": "2026-09-23T08:01:25Z",
       "updatedAt": "2026-12-17T08:26:26Z",
-      "firstSeenAt": "2026-12-23T15:35:33.694Z",
+      "firstSeenAt": "2026-12-24T15:29:43.310Z",
       "isNew": true,
       "existing": false
     },
@@ -682,7 +682,7 @@
       },
       "createdAt": "2026-07-02T06:10:27Z",
       "updatedAt": "2026-12-14T17:40:30Z",
-      "firstSeenAt": "2026-12-23T15:35:33.694Z",
+      "firstSeenAt": "2026-12-24T15:29:43.310Z",
       "isNew": true,
       "existing": false
     },
@@ -713,7 +713,44 @@
       },
       "createdAt": "2026-09-02T07:38:27Z",
       "updatedAt": "2026-10-20T03:24:46Z",
-      "firstSeenAt": "2026-12-23T15:35:33.694Z",
+      "firstSeenAt": "2026-12-24T15:29:43.310Z",
+      "isNew": true,
+      "existing": false
+    },
+    {
+      "id": "gh-topic-1216918036",
+      "repoId": 1216918036,
+      "fullName": "synthuxapp/synthux",
+      "name": "synthux",
+      "description": "Open-source AI UX, WCAG 2.2 AA & Agent Experience (AX) audit Chrome extension + 17-tool MCP Server (synthux-mcp) with WebMCP, Agent Vision X-Ray, Local Ollama, Apple Intelligence & BYOK.",
+      "url": "https://github.com/synthuxapp/synthux",
+      "homepage": "https://synthux.app",
+      "stars": 3,
+      "forks": 0,
+      "watchers": 3,
+      "language": "JavaScript",
+      "topics": [
+        "accessibility",
+        "agent-experience",
+        "ax-audit",
+        "browser-agents",
+        "chrome-extension",
+        "mcp-server",
+        "model-context-protocol",
+        "ollama",
+        "open-source",
+        "ux-audit",
+        "wcag",
+        "webmcp"
+      ],
+      "owner": {
+        "login": "synthuxapp",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/277028330?v=4",
+        "url": "https://github.com/synthuxapp"
+      },
+      "createdAt": "2026-04-21T11:09:42Z",
+      "updatedAt": "2026-12-20T09:20:23Z",
+      "firstSeenAt": "2026-12-24T15:29:43.310Z",
       "isNew": true,
       "existing": false
     },
@@ -758,44 +795,7 @@
       },
       "createdAt": "2026-03-13T11:39:49Z",
       "updatedAt": "2026-11-29T05:41:09Z",
-      "firstSeenAt": "2026-12-23T15:35:33.694Z",
-      "isNew": true,
-      "existing": false
-    },
-    {
-      "id": "gh-topic-1216918036",
-      "repoId": 1216918036,
-      "fullName": "synthuxapp/synthux",
-      "name": "synthux",
-      "description": "Open-source AI UX, WCAG 2.2 AA & Agent Experience (AX) audit Chrome extension + 17-tool MCP Server (synthux-mcp) with WebMCP, Agent Vision X-Ray, Local Ollama, Apple Intelligence & BYOK.",
-      "url": "https://github.com/synthuxapp/synthux",
-      "homepage": "https://synthux.app",
-      "stars": 3,
-      "forks": 0,
-      "watchers": 3,
-      "language": "JavaScript",
-      "topics": [
-        "accessibility",
-        "agent-experience",
-        "ax-audit",
-        "browser-agents",
-        "chrome-extension",
-        "mcp-server",
-        "model-context-protocol",
-        "ollama",
-        "open-source",
-        "ux-audit",
-        "wcag",
-        "webmcp"
-      ],
-      "owner": {
-        "login": "synthuxapp",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/277028330?v=4",
-        "url": "https://github.com/synthuxapp"
-      },
-      "createdAt": "2026-04-21T11:09:42Z",
-      "updatedAt": "2026-12-20T09:20:23Z",
-      "firstSeenAt": "2026-12-23T15:35:33.694Z",
+      "firstSeenAt": "2026-12-24T15:29:43.310Z",
       "isNew": true,
       "existing": false
     },
@@ -835,7 +835,7 @@
       },
       "createdAt": "2026-09-18T07:24:02Z",
       "updatedAt": "2026-12-14T04:47:52Z",
-      "firstSeenAt": "2026-12-23T15:35:33.694Z",
+      "firstSeenAt": "2026-12-24T15:29:43.310Z",
       "isNew": true,
       "existing": false
     },
@@ -869,7 +869,7 @@
       },
       "createdAt": "2026-08-12T14:32:31Z",
       "updatedAt": "2026-08-31T19:52:17Z",
-      "firstSeenAt": "2026-12-23T15:35:33.694Z",
+      "firstSeenAt": "2026-12-24T15:29:43.310Z",
       "isNew": true,
       "existing": false
     },
@@ -903,7 +903,7 @@
       },
       "createdAt": "2026-06-11T15:20:13Z",
       "updatedAt": "2026-11-22T23:07:04Z",
-      "firstSeenAt": "2026-12-23T15:35:33.694Z",
+      "firstSeenAt": "2026-12-24T15:29:43.310Z",
       "isNew": true,
       "existing": false
     },
@@ -945,7 +945,7 @@
       },
       "createdAt": "2026-06-19T14:38:40Z",
       "updatedAt": "2026-10-16T18:03:33Z",
-      "firstSeenAt": "2026-12-23T15:35:33.694Z",
+      "firstSeenAt": "2026-12-24T15:29:43.310Z",
       "isNew": true,
       "existing": false
     },
@@ -984,7 +984,7 @@
       },
       "createdAt": "2026-12-10T15:55:40Z",
       "updatedAt": "2026-12-13T17:00:05Z",
-      "firstSeenAt": "2026-12-23T15:35:33.694Z",
+      "firstSeenAt": "2026-12-24T15:29:43.310Z",
       "isNew": true,
       "existing": false
     },
@@ -1016,7 +1016,7 @@
       },
       "createdAt": "2026-07-25T20:57:30Z",
       "updatedAt": "2026-07-30T14:25:41Z",
-      "firstSeenAt": "2026-12-23T15:35:33.694Z",
+      "firstSeenAt": "2026-12-24T15:29:43.310Z",
       "isNew": true,
       "existing": false
     },
@@ -1046,7 +1046,7 @@
       },
       "createdAt": "2026-10-08T02:37:32Z",
       "updatedAt": "2026-11-22T14:13:31Z",
-      "firstSeenAt": "2026-12-23T15:35:33.694Z",
+      "firstSeenAt": "2026-12-24T15:29:43.310Z",
       "isNew": true,
       "existing": false
     },
@@ -1078,7 +1078,7 @@
       },
       "createdAt": "2026-12-19T19:20:41Z",
       "updatedAt": "2026-12-21T19:05:03Z",
-      "firstSeenAt": "2026-12-23T15:35:33.694Z",
+      "firstSeenAt": "2026-12-24T15:29:43.310Z",
       "isNew": true,
       "existing": false
     },
@@ -1114,7 +1114,7 @@
       },
       "createdAt": "2026-08-02T21:14:16Z",
       "updatedAt": "2026-12-15T09:54:49Z",
-      "firstSeenAt": "2026-12-23T15:35:33.694Z",
+      "firstSeenAt": "2026-12-24T15:29:43.310Z",
       "isNew": true,
       "existing": false
     },
@@ -1157,7 +1157,7 @@
       },
       "createdAt": "2026-08-26T19:14:13Z",
       "updatedAt": "2026-08-26T21:22:02Z",
-      "firstSeenAt": "2026-12-23T15:35:33.694Z",
+      "firstSeenAt": "2026-12-24T15:29:43.310Z",
       "isNew": true,
       "existing": false
     },
@@ -1192,7 +1192,7 @@
       },
       "createdAt": "2026-08-02T14:33:14Z",
       "updatedAt": "2026-12-23T04:22:30Z",
-      "firstSeenAt": "2026-12-23T15:35:33.694Z",
+      "firstSeenAt": "2026-12-24T15:29:43.310Z",
       "isNew": true,
       "existing": false
     },
@@ -1227,7 +1227,36 @@
       },
       "createdAt": "2026-12-02T14:10:18Z",
       "updatedAt": "2026-12-02T14:24:43Z",
-      "firstSeenAt": "2026-12-23T15:35:33.694Z",
+      "firstSeenAt": "2026-12-24T15:29:43.310Z",
+      "isNew": true,
+      "existing": false
+    },
+    {
+      "id": "gh-topic-1498515397",
+      "repoId": 1498515397,
+      "fullName": "GOMESAI/ecommerce-data-quality-ux-audit",
+      "name": "ecommerce-data-quality-ux-audit",
+      "description": "Static case study on e-commerce data quality and UX auditing.",
+      "url": "https://github.com/GOMESAI/ecommerce-data-quality-ux-audit",
+      "homepage": null,
+      "stars": 1,
+      "forks": 0,
+      "watchers": 1,
+      "language": "HTML",
+      "topics": [
+        "case-study",
+        "data-quality",
+        "html",
+        "ux-audit"
+      ],
+      "owner": {
+        "login": "GOMESAI",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/365050933?v=4",
+        "url": "https://github.com/GOMESAI"
+      },
+      "createdAt": "2026-12-16T00:14:24Z",
+      "updatedAt": "2026-12-19T14:49:25Z",
+      "firstSeenAt": "2026-12-24T15:29:43.310Z",
       "isNew": true,
       "existing": false
     },
@@ -1259,7 +1288,7 @@
       },
       "createdAt": "2026-12-01T06:57:18Z",
       "updatedAt": "2026-12-10T03:31:33Z",
-      "firstSeenAt": "2026-12-23T15:35:33.694Z",
+      "firstSeenAt": "2026-12-24T15:29:43.310Z",
       "isNew": true,
       "existing": false
     },
@@ -1296,36 +1325,7 @@
       },
       "createdAt": "2026-11-18T15:38:34Z",
       "updatedAt": "2026-11-25T10:16:27Z",
-      "firstSeenAt": "2026-12-23T15:35:33.694Z",
-      "isNew": true,
-      "existing": false
-    },
-    {
-      "id": "gh-topic-1498515397",
-      "repoId": 1498515397,
-      "fullName": "GOMESAI/ecommerce-data-quality-ux-audit",
-      "name": "ecommerce-data-quality-ux-audit",
-      "description": "Static case study on e-commerce data quality and UX auditing.",
-      "url": "https://github.com/GOMESAI/ecommerce-data-quality-ux-audit",
-      "homepage": null,
-      "stars": 1,
-      "forks": 0,
-      "watchers": 1,
-      "language": "HTML",
-      "topics": [
-        "case-study",
-        "data-quality",
-        "html",
-        "ux-audit"
-      ],
-      "owner": {
-        "login": "GOMESAI",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/365050933?v=4",
-        "url": "https://github.com/GOMESAI"
-      },
-      "createdAt": "2026-12-16T00:14:24Z",
-      "updatedAt": "2026-12-19T14:49:25Z",
-      "firstSeenAt": "2026-12-23T15:35:33.694Z",
+      "firstSeenAt": "2026-12-24T15:29:43.310Z",
       "isNew": true,
       "existing": false
     },
@@ -1358,7 +1358,7 @@
       },
       "createdAt": "2026-11-27T15:53:34Z",
       "updatedAt": "2026-11-27T17:11:52Z",
-      "firstSeenAt": "2026-12-23T15:35:33.694Z",
+      "firstSeenAt": "2026-12-24T15:29:43.310Z",
       "isNew": true,
       "existing": false
     },
@@ -1399,7 +1399,7 @@
       },
       "createdAt": "2026-12-05T05:14:06Z",
       "updatedAt": "2026-12-05T14:16:25Z",
-      "firstSeenAt": "2026-12-23T15:35:33.694Z",
+      "firstSeenAt": "2026-12-24T15:29:43.310Z",
       "isNew": true,
       "existing": false
     },
@@ -1440,7 +1440,7 @@
       },
       "createdAt": "2026-07-24T18:33:48Z",
       "updatedAt": "2026-10-29T17:03:00Z",
-      "firstSeenAt": "2026-12-23T15:35:33.694Z",
+      "firstSeenAt": "2026-12-24T15:29:43.310Z",
       "isNew": true,
       "existing": false
     },
@@ -1479,7 +1479,7 @@
       },
       "createdAt": "2026-03-19T19:32:35Z",
       "updatedAt": "2026-10-19T03:14:15Z",
-      "firstSeenAt": "2026-12-23T15:35:33.694Z",
+      "firstSeenAt": "2026-12-24T15:29:43.310Z",
       "isNew": true,
       "existing": false
     },
@@ -1512,7 +1512,7 @@
       },
       "createdAt": "2026-08-06T22:15:41Z",
       "updatedAt": "2026-08-06T23:57:28Z",
-      "firstSeenAt": "2026-12-23T15:35:33.694Z",
+      "firstSeenAt": "2026-12-24T15:29:43.310Z",
       "isNew": true,
       "existing": false
     },
@@ -1549,7 +1549,7 @@
       },
       "createdAt": "2026-10-14T23:55:54Z",
       "updatedAt": "2026-10-16T21:39:08Z",
-      "firstSeenAt": "2026-12-23T15:35:33.694Z",
+      "firstSeenAt": "2026-12-24T15:29:43.310Z",
       "isNew": true,
       "existing": false
     },
@@ -1585,7 +1585,7 @@
       },
       "createdAt": "2026-11-16T03:01:22Z",
       "updatedAt": "2026-11-19T11:20:13Z",
-      "firstSeenAt": "2026-12-23T15:35:33.694Z",
+      "firstSeenAt": "2026-12-24T15:29:43.310Z",
       "isNew": true,
       "existing": false
     },
@@ -1626,7 +1626,7 @@
       },
       "createdAt": "2026-09-22T01:32:36Z",
       "updatedAt": "2026-10-10T01:24:59Z",
-      "firstSeenAt": "2026-12-23T15:35:33.694Z",
+      "firstSeenAt": "2026-12-24T15:29:43.310Z",
       "isNew": true,
       "existing": false
     },
@@ -1655,7 +1655,7 @@
       },
       "createdAt": "2026-10-16T12:28:52Z",
       "updatedAt": "2026-12-05T18:32:32Z",
-      "firstSeenAt": "2026-12-23T15:35:33.694Z",
+      "firstSeenAt": "2026-12-24T15:29:43.310Z",
       "isNew": true,
       "existing": false
     },
@@ -1688,7 +1688,7 @@
       },
       "createdAt": "2026-12-09T05:42:03Z",
       "updatedAt": "2026-12-20T13:29:06Z",
-      "firstSeenAt": "2026-12-23T15:35:33.694Z",
+      "firstSeenAt": "2026-12-24T15:29:43.310Z",
       "isNew": true,
       "existing": false
     },
@@ -1720,7 +1720,7 @@
       },
       "createdAt": "2026-07-21T08:35:39Z",
       "updatedAt": "2026-11-15T22:20:11Z",
-      "firstSeenAt": "2026-12-23T15:35:33.694Z",
+      "firstSeenAt": "2026-12-24T15:29:43.310Z",
       "isNew": true,
       "existing": false
     },
@@ -1763,7 +1763,7 @@
       },
       "createdAt": "2026-10-18T19:24:11Z",
       "updatedAt": "2026-11-08T11:50:07Z",
-      "firstSeenAt": "2026-12-23T15:35:33.694Z",
+      "firstSeenAt": "2026-12-24T15:29:43.310Z",
       "isNew": true,
       "existing": false
     },
@@ -1795,7 +1795,7 @@
       },
       "createdAt": "2026-07-12T17:44:21Z",
       "updatedAt": "2026-09-03T07:34:52Z",
-      "firstSeenAt": "2026-12-23T15:35:33.694Z",
+      "firstSeenAt": "2026-12-24T15:29:43.310Z",
       "isNew": true,
       "existing": false
     }

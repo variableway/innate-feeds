@@ -1,6 +1,6 @@
 {
   "topic": "agent-handoff",
-  "fetchedAt": "2026-12-23T15:35:17.696Z",
+  "fetchedAt": "2026-12-24T15:29:27.872Z",
   "count": 50,
   "newCount": 50,
   "existingCount": 0,
@@ -13,9 +13,9 @@
       "description": "Offline Codex Desktop migration for Windows and macOS.",
       "url": "https://github.com/CalebYcj/codex-rehome",
       "homepage": null,
-      "stars": 477,
+      "stars": 478,
       "forks": 30,
-      "watchers": 477,
+      "watchers": 478,
       "language": "Rust",
       "topics": [
         "agent-handoff",
@@ -45,8 +45,8 @@
         "url": "https://github.com/CalebYcj"
       },
       "createdAt": "2026-05-31T08:26:11Z",
-      "updatedAt": "2026-12-23T03:35:52Z",
-      "firstSeenAt": "2026-12-23T15:35:17.696Z",
+      "updatedAt": "2026-12-24T10:11:09Z",
+      "firstSeenAt": "2026-12-24T15:29:27.872Z",
       "isNew": true,
       "existing": false
     },
@@ -58,9 +58,9 @@
       "description": "面向 AI 上下文管理的 Agent Skill：为 Codex 上下文管理、Cursor 上下文切换和 Claude 上下文管理提供跨窗口续接，用 Git 保存可验证的功能说明与变更记录。AI coding context management and agent handoffs.",
       "url": "https://github.com/gviiisen/repo-context-ledger",
       "homepage": null,
-      "stars": 95,
+      "stars": 94,
       "forks": 0,
-      "watchers": 95,
+      "watchers": 94,
       "language": "Python",
       "topics": [
         "agent-handoff",
@@ -88,8 +88,8 @@
         "url": "https://github.com/gviiisen"
       },
       "createdAt": "2026-08-11T10:14:00Z",
-      "updatedAt": "2026-12-15T06:55:38Z",
-      "firstSeenAt": "2026-12-23T15:35:17.696Z",
+      "updatedAt": "2026-12-24T05:58:48Z",
+      "firstSeenAt": "2026-12-24T15:29:27.872Z",
       "isNew": true,
       "existing": false
     },
@@ -126,7 +126,40 @@
       },
       "createdAt": "2026-07-01T17:13:44Z",
       "updatedAt": "2026-12-19T02:13:09Z",
-      "firstSeenAt": "2026-12-23T15:35:17.696Z",
+      "firstSeenAt": "2026-12-24T15:29:27.872Z",
+      "isNew": true,
+      "existing": false
+    },
+    {
+      "id": "gh-topic-976727419",
+      "repoId": 976727419,
+      "fullName": "silvabyte/codeloops",
+      "name": "codeloops",
+      "description": "The session layer for your AI agents. Save a session in one agent, pick it up in another.",
+      "url": "https://github.com/silvabyte/codeloops",
+      "homepage": "https://codeloops.ai",
+      "stars": 60,
+      "forks": 4,
+      "watchers": 60,
+      "language": "TypeScript",
+      "topics": [
+        "agent-handoff",
+        "ai-agents",
+        "bun",
+        "claude-code",
+        "cli",
+        "codex",
+        "developer-tools",
+        "ndjson"
+      ],
+      "owner": {
+        "login": "silvabyte",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/158818557?v=4",
+        "url": "https://github.com/silvabyte"
+      },
+      "createdAt": "2025-05-02T16:28:22Z",
+      "updatedAt": "2026-12-23T17:40:42Z",
+      "firstSeenAt": "2026-12-24T15:29:27.872Z",
       "isNew": true,
       "existing": false
     },
@@ -162,7 +195,7 @@
       },
       "createdAt": "2026-04-05T09:33:25Z",
       "updatedAt": "2026-10-21T23:34:07Z",
-      "firstSeenAt": "2026-12-23T15:35:17.696Z",
+      "firstSeenAt": "2026-12-24T15:29:27.872Z",
       "isNew": true,
       "existing": false
     },
@@ -196,7 +229,7 @@
       },
       "createdAt": "2026-05-05T17:45:17Z",
       "updatedAt": "2026-12-23T05:49:00Z",
-      "firstSeenAt": "2026-12-23T15:35:17.696Z",
+      "firstSeenAt": "2026-12-24T15:29:27.872Z",
       "isNew": true,
       "existing": false
     },
@@ -241,7 +274,7 @@
       },
       "createdAt": "2026-06-04T19:56:53Z",
       "updatedAt": "2026-12-21T23:23:51Z",
-      "firstSeenAt": "2026-12-23T15:35:17.696Z",
+      "firstSeenAt": "2026-12-24T15:29:27.872Z",
       "isNew": true,
       "existing": false
     },
@@ -274,7 +307,7 @@
       },
       "createdAt": "2026-07-26T15:28:45Z",
       "updatedAt": "2026-10-21T06:24:09Z",
-      "firstSeenAt": "2026-12-23T15:35:17.696Z",
+      "firstSeenAt": "2026-12-24T15:29:27.872Z",
       "isNew": true,
       "existing": false
     },
@@ -316,7 +349,7 @@
       },
       "createdAt": "2026-11-16T20:34:10Z",
       "updatedAt": "2026-12-22T02:36:13Z",
-      "firstSeenAt": "2026-12-23T15:35:17.696Z",
+      "firstSeenAt": "2026-12-24T15:29:27.872Z",
       "isNew": true,
       "existing": false
     },
@@ -361,7 +394,7 @@
       },
       "createdAt": "2026-03-01T12:02:26Z",
       "updatedAt": "2026-11-20T03:41:58Z",
-      "firstSeenAt": "2026-12-23T15:35:17.696Z",
+      "firstSeenAt": "2026-12-24T15:29:27.872Z",
       "isNew": true,
       "existing": false
     },
@@ -406,7 +439,7 @@
       },
       "createdAt": "2026-07-09T20:02:35Z",
       "updatedAt": "2026-12-17T04:24:39Z",
-      "firstSeenAt": "2026-12-23T15:35:17.696Z",
+      "firstSeenAt": "2026-12-24T15:29:27.872Z",
       "isNew": true,
       "existing": false
     },
@@ -451,7 +484,7 @@
       },
       "createdAt": "2026-05-19T19:51:26Z",
       "updatedAt": "2026-11-07T11:54:56Z",
-      "firstSeenAt": "2026-12-23T15:35:17.696Z",
+      "firstSeenAt": "2026-12-24T15:29:27.872Z",
       "isNew": true,
       "existing": false
     },
@@ -496,7 +529,7 @@
       },
       "createdAt": "2026-02-08T08:10:39Z",
       "updatedAt": "2026-10-17T18:49:35Z",
-      "firstSeenAt": "2026-12-23T15:35:17.696Z",
+      "firstSeenAt": "2026-12-24T15:29:27.872Z",
       "isNew": true,
       "existing": false
     },
@@ -533,7 +566,7 @@
       },
       "createdAt": "2026-01-30T09:16:10Z",
       "updatedAt": "2026-10-14T05:29:17Z",
-      "firstSeenAt": "2026-12-23T15:35:17.696Z",
+      "firstSeenAt": "2026-12-24T15:29:27.872Z",
       "isNew": true,
       "existing": false
     },
@@ -563,7 +596,7 @@
       },
       "createdAt": "2026-07-10T12:29:48Z",
       "updatedAt": "2026-11-29T05:22:24Z",
-      "firstSeenAt": "2026-12-23T15:35:17.696Z",
+      "firstSeenAt": "2026-12-24T15:29:27.872Z",
       "isNew": true,
       "existing": false
     },
@@ -598,7 +631,7 @@
       },
       "createdAt": "2026-05-29T00:43:11Z",
       "updatedAt": "2026-09-17T18:46:51Z",
-      "firstSeenAt": "2026-12-23T15:35:17.696Z",
+      "firstSeenAt": "2026-12-24T15:29:27.872Z",
       "isNew": true,
       "existing": false
     },
@@ -632,7 +665,7 @@
       },
       "createdAt": "2026-08-23T03:00:55Z",
       "updatedAt": "2026-09-20T07:48:20Z",
-      "firstSeenAt": "2026-12-23T15:35:17.696Z",
+      "firstSeenAt": "2026-12-24T15:29:27.872Z",
       "isNew": true,
       "existing": false
     },
@@ -665,7 +698,7 @@
       },
       "createdAt": "2026-02-26T16:59:25Z",
       "updatedAt": "2026-11-16T12:11:52Z",
-      "firstSeenAt": "2026-12-23T15:35:17.696Z",
+      "firstSeenAt": "2026-12-24T15:29:27.872Z",
       "isNew": true,
       "existing": false
     },
@@ -705,7 +738,7 @@
       },
       "createdAt": "2026-09-13T20:11:00Z",
       "updatedAt": "2026-12-08T08:14:24Z",
-      "firstSeenAt": "2026-12-23T15:35:17.696Z",
+      "firstSeenAt": "2026-12-24T15:29:27.872Z",
       "isNew": true,
       "existing": false
     },
@@ -740,7 +773,7 @@
       },
       "createdAt": "2026-05-06T22:54:18Z",
       "updatedAt": "2026-11-16T09:02:43Z",
-      "firstSeenAt": "2026-12-23T15:35:17.696Z",
+      "firstSeenAt": "2026-12-24T15:29:27.872Z",
       "isNew": true,
       "existing": false
     },
@@ -785,7 +818,7 @@
       },
       "createdAt": "2026-09-19T10:37:56Z",
       "updatedAt": "2026-11-27T08:51:59Z",
-      "firstSeenAt": "2026-12-23T15:35:17.696Z",
+      "firstSeenAt": "2026-12-24T15:29:27.872Z",
       "isNew": true,
       "existing": false
     },
@@ -826,7 +859,7 @@
       },
       "createdAt": "2026-05-16T21:43:12Z",
       "updatedAt": "2026-10-15T10:51:01Z",
-      "firstSeenAt": "2026-12-23T15:35:17.696Z",
+      "firstSeenAt": "2026-12-24T15:29:27.872Z",
       "isNew": true,
       "existing": false
     },
@@ -859,7 +892,7 @@
       },
       "createdAt": "2023-03-28T08:38:16Z",
       "updatedAt": "2026-10-20T11:56:19Z",
-      "firstSeenAt": "2026-12-23T15:35:17.696Z",
+      "firstSeenAt": "2026-12-24T15:29:27.872Z",
       "isNew": true,
       "existing": false
     },
@@ -868,7 +901,7 @@
       "repoId": 1343450919,
       "fullName": "oathe-ai/oathe",
       "name": "oathe",
-      "description": "Coordination and trust for teams that already run their own AI agents. Send a task to a teammate's agent, and another agent checks it before it comes back. Open source (Apache-2.0).",
+      "description": "A way for people and their agents to work together. Send a task to an agent, and we make sure it's actually done before it comes back to you. Open source (Apache-2.0).",
       "url": "https://github.com/oathe-ai/oathe",
       "homepage": "https://oathe.ai",
       "stars": 6,
@@ -899,8 +932,8 @@
         "url": "https://github.com/oathe-ai"
       },
       "createdAt": "2026-08-23T06:36:23Z",
-      "updatedAt": "2026-12-07T16:12:06Z",
-      "firstSeenAt": "2026-12-23T15:35:17.696Z",
+      "updatedAt": "2026-12-24T03:31:59Z",
+      "firstSeenAt": "2026-12-24T15:29:27.872Z",
       "isNew": true,
       "existing": false
     },
@@ -945,7 +978,7 @@
       },
       "createdAt": "2026-06-05T06:24:32Z",
       "updatedAt": "2026-12-08T17:41:46Z",
-      "firstSeenAt": "2026-12-23T15:35:17.696Z",
+      "firstSeenAt": "2026-12-24T15:29:27.872Z",
       "isNew": true,
       "existing": false
     },
@@ -980,7 +1013,7 @@
       },
       "createdAt": "2026-12-06T19:46:14Z",
       "updatedAt": "2026-12-13T04:30:13Z",
-      "firstSeenAt": "2026-12-23T15:35:17.696Z",
+      "firstSeenAt": "2026-12-24T15:29:27.872Z",
       "isNew": true,
       "existing": false
     },
@@ -1015,7 +1048,7 @@
       },
       "createdAt": "2026-09-15T23:19:47Z",
       "updatedAt": "2026-12-23T00:39:50Z",
-      "firstSeenAt": "2026-12-23T15:35:17.696Z",
+      "firstSeenAt": "2026-12-24T15:29:27.872Z",
       "isNew": true,
       "existing": false
     },
@@ -1049,7 +1082,7 @@
       },
       "createdAt": "2026-04-27T01:46:49Z",
       "updatedAt": "2026-07-31T10:07:27Z",
-      "firstSeenAt": "2026-12-23T15:35:17.696Z",
+      "firstSeenAt": "2026-12-24T15:29:27.872Z",
       "isNew": true,
       "existing": false
     },
@@ -1086,7 +1119,7 @@
       },
       "createdAt": "2026-10-31T18:34:58Z",
       "updatedAt": "2026-11-30T18:27:38Z",
-      "firstSeenAt": "2026-12-23T15:35:17.696Z",
+      "firstSeenAt": "2026-12-24T15:29:27.872Z",
       "isNew": true,
       "existing": false
     },
@@ -1121,7 +1154,7 @@
       },
       "createdAt": "2026-08-11T19:33:04Z",
       "updatedAt": "2026-08-13T08:43:32Z",
-      "firstSeenAt": "2026-12-23T15:35:17.696Z",
+      "firstSeenAt": "2026-12-24T15:29:27.872Z",
       "isNew": true,
       "existing": false
     },
@@ -1166,7 +1199,7 @@
       },
       "createdAt": "2026-08-03T15:17:18Z",
       "updatedAt": "2026-11-11T18:36:21Z",
-      "firstSeenAt": "2026-12-23T15:35:17.696Z",
+      "firstSeenAt": "2026-12-24T15:29:27.872Z",
       "isNew": true,
       "existing": false
     },
@@ -1200,48 +1233,7 @@
       },
       "createdAt": "2026-10-21T22:55:40Z",
       "updatedAt": "2026-10-30T01:09:19Z",
-      "firstSeenAt": "2026-12-23T15:35:17.696Z",
-      "isNew": true,
-      "existing": false
-    },
-    {
-      "id": "gh-topic-1408787731",
-      "repoId": 1408787731,
-      "fullName": "TheKathan/baton",
-      "name": "baton",
-      "description": "Hand-offs for AI coding agents (Claude Code, Codex, Cursor, any MCP client): a hand-off is refused while a question to that agent is still open. Plain files in git, no server.",
-      "url": "https://github.com/TheKathan/baton",
-      "homepage": "https://github.com/TheKathan/baton/blob/main/docs/getting-started.md",
-      "stars": 4,
-      "forks": 0,
-      "watchers": 4,
-      "language": "Python",
-      "topics": [
-        "agent-coordination",
-        "agent-handoff",
-        "agentic-coding",
-        "ai-agents",
-        "ai-coding",
-        "claude-code",
-        "cli",
-        "codex",
-        "coding-agents",
-        "cursor",
-        "developer-tools",
-        "git",
-        "mcp",
-        "mcp-server",
-        "multi-agent",
-        "parallel-agents"
-      ],
-      "owner": {
-        "login": "TheKathan",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/9156184?v=4",
-        "url": "https://github.com/TheKathan"
-      },
-      "createdAt": "2026-10-07T12:56:47Z",
-      "updatedAt": "2026-11-16T10:41:03Z",
-      "firstSeenAt": "2026-12-23T15:35:17.696Z",
+      "firstSeenAt": "2026-12-24T15:29:27.872Z",
       "isNew": true,
       "existing": false
     },
@@ -1285,7 +1277,7 @@
       },
       "createdAt": "2026-10-01T05:25:36Z",
       "updatedAt": "2026-10-25T18:25:03Z",
-      "firstSeenAt": "2026-12-23T15:35:17.696Z",
+      "firstSeenAt": "2026-12-24T15:29:27.872Z",
       "isNew": true,
       "existing": false
     },
@@ -1321,46 +1313,48 @@
       },
       "createdAt": "2026-12-19T16:16:18Z",
       "updatedAt": "2026-12-21T04:10:24Z",
-      "firstSeenAt": "2026-12-23T15:35:17.696Z",
+      "firstSeenAt": "2026-12-24T15:29:27.872Z",
       "isNew": true,
       "existing": false
     },
     {
-      "id": "gh-topic-1323784504",
-      "repoId": 1323784504,
-      "fullName": "hf745316389/ho-codeflow",
-      "name": "ho-codeflow",
-      "description": "Evidence-tested design, implementation, and review skills for AI coding agents. File-based handoffs across Claude Code, OpenAI Codex, sessions, and vendors—no shared chat required.",
-      "url": "https://github.com/hf745316389/ho-codeflow",
-      "homepage": null,
+      "id": "gh-topic-1408787731",
+      "repoId": 1408787731,
+      "fullName": "TheKathan/baton",
+      "name": "baton",
+      "description": "Hand-offs for AI coding agents (Claude Code, Codex, Cursor, any MCP client): a hand-off is refused while a question to that agent is still open. Plain files in git, no server.",
+      "url": "https://github.com/TheKathan/baton",
+      "homepage": "https://github.com/TheKathan/baton/blob/main/docs/getting-started.md",
       "stars": 4,
       "forks": 0,
       "watchers": 4,
       "language": "Python",
       "topics": [
+        "agent-coordination",
         "agent-handoff",
-        "agent-skills",
-        "agent-workflows",
+        "agentic-coding",
         "ai-agents",
         "ai-coding",
         "claude-code",
-        "code-review",
+        "cli",
+        "codex",
         "coding-agents",
-        "developer-productivity",
+        "cursor",
         "developer-tools",
+        "git",
+        "mcp",
+        "mcp-server",
         "multi-agent",
-        "openai-codex",
-        "workflow",
-        "workflow-automation"
+        "parallel-agents"
       ],
       "owner": {
-        "login": "hf745316389",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/45062535?v=4",
-        "url": "https://github.com/hf745316389"
+        "login": "TheKathan",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/9156184?v=4",
+        "url": "https://github.com/TheKathan"
       },
-      "createdAt": "2026-08-05T07:55:29Z",
-      "updatedAt": "2026-08-13T13:09:57Z",
-      "firstSeenAt": "2026-12-23T15:35:17.696Z",
+      "createdAt": "2026-10-07T12:56:47Z",
+      "updatedAt": "2026-11-16T10:41:03Z",
+      "firstSeenAt": "2026-12-24T15:29:27.872Z",
       "isNew": true,
       "existing": false
     },
@@ -1399,7 +1393,46 @@
       },
       "createdAt": "2026-10-04T08:14:23Z",
       "updatedAt": "2026-12-12T08:01:49Z",
-      "firstSeenAt": "2026-12-23T15:35:17.696Z",
+      "firstSeenAt": "2026-12-24T15:29:27.872Z",
+      "isNew": true,
+      "existing": false
+    },
+    {
+      "id": "gh-topic-1323784504",
+      "repoId": 1323784504,
+      "fullName": "hf745316389/ho-codeflow",
+      "name": "ho-codeflow",
+      "description": "Evidence-tested design, implementation, and review skills for AI coding agents. File-based handoffs across Claude Code, OpenAI Codex, sessions, and vendors—no shared chat required.",
+      "url": "https://github.com/hf745316389/ho-codeflow",
+      "homepage": null,
+      "stars": 4,
+      "forks": 0,
+      "watchers": 4,
+      "language": "Python",
+      "topics": [
+        "agent-handoff",
+        "agent-skills",
+        "agent-workflows",
+        "ai-agents",
+        "ai-coding",
+        "claude-code",
+        "code-review",
+        "coding-agents",
+        "developer-productivity",
+        "developer-tools",
+        "multi-agent",
+        "openai-codex",
+        "workflow",
+        "workflow-automation"
+      ],
+      "owner": {
+        "login": "hf745316389",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/45062535?v=4",
+        "url": "https://github.com/hf745316389"
+      },
+      "createdAt": "2026-08-05T07:55:29Z",
+      "updatedAt": "2026-08-13T13:09:57Z",
+      "firstSeenAt": "2026-12-24T15:29:27.872Z",
       "isNew": true,
       "existing": false
     },
@@ -1442,7 +1475,7 @@
       },
       "createdAt": "2026-04-19T17:55:22Z",
       "updatedAt": "2026-11-02T18:41:08Z",
-      "firstSeenAt": "2026-12-23T15:35:17.696Z",
+      "firstSeenAt": "2026-12-24T15:29:27.872Z",
       "isNew": true,
       "existing": false
     },
@@ -1473,7 +1506,7 @@
       },
       "createdAt": "2026-10-12T01:42:00Z",
       "updatedAt": "2026-11-10T02:09:04Z",
-      "firstSeenAt": "2026-12-23T15:35:17.696Z",
+      "firstSeenAt": "2026-12-24T15:29:27.872Z",
       "isNew": true,
       "existing": false
     },
@@ -1517,7 +1550,7 @@
       },
       "createdAt": "2026-09-05T18:49:24Z",
       "updatedAt": "2026-10-17T21:49:25Z",
-      "firstSeenAt": "2026-12-23T15:35:17.696Z",
+      "firstSeenAt": "2026-12-24T15:29:27.872Z",
       "isNew": true,
       "existing": false
     },
@@ -1547,7 +1580,7 @@
       },
       "createdAt": "2026-07-09T01:03:32Z",
       "updatedAt": "2026-08-19T17:03:22Z",
-      "firstSeenAt": "2026-12-23T15:35:17.696Z",
+      "firstSeenAt": "2026-12-24T15:29:27.872Z",
       "isNew": true,
       "existing": false
     },
@@ -1592,7 +1625,7 @@
       },
       "createdAt": "2026-03-13T05:04:57Z",
       "updatedAt": "2026-05-12T14:39:58Z",
-      "firstSeenAt": "2026-12-23T15:35:17.696Z",
+      "firstSeenAt": "2026-12-24T15:29:27.872Z",
       "isNew": true,
       "existing": false
     },
@@ -1625,7 +1658,7 @@
       },
       "createdAt": "2026-06-04T07:45:17Z",
       "updatedAt": "2026-06-04T15:32:51Z",
-      "firstSeenAt": "2026-12-23T15:35:17.696Z",
+      "firstSeenAt": "2026-12-24T15:29:27.872Z",
       "isNew": true,
       "existing": false
     },
@@ -1668,7 +1701,7 @@
       },
       "createdAt": "2026-09-22T02:38:03Z",
       "updatedAt": "2026-09-29T23:02:13Z",
-      "firstSeenAt": "2026-12-23T15:35:17.696Z",
+      "firstSeenAt": "2026-12-24T15:29:27.872Z",
       "isNew": true,
       "existing": false
     },
@@ -1705,7 +1738,7 @@
       },
       "createdAt": "2026-08-03T03:52:55Z",
       "updatedAt": "2026-10-24T03:36:54Z",
-      "firstSeenAt": "2026-12-23T15:35:17.696Z",
+      "firstSeenAt": "2026-12-24T15:29:27.872Z",
       "isNew": true,
       "existing": false
     },
@@ -1750,7 +1783,7 @@
       },
       "createdAt": "2026-03-26T00:38:24Z",
       "updatedAt": "2026-10-12T04:48:32Z",
-      "firstSeenAt": "2026-12-23T15:35:17.696Z",
+      "firstSeenAt": "2026-12-24T15:29:27.872Z",
       "isNew": true,
       "existing": false
     },
@@ -1795,7 +1828,7 @@
       },
       "createdAt": "2026-05-19T22:05:29Z",
       "updatedAt": "2026-11-23T13:16:53Z",
-      "firstSeenAt": "2026-12-23T15:35:17.696Z",
+      "firstSeenAt": "2026-12-24T15:29:27.872Z",
       "isNew": true,
       "existing": false
     },
@@ -1828,7 +1861,7 @@
       },
       "createdAt": "2026-09-30T22:25:28Z",
       "updatedAt": "2026-10-24T15:22:30Z",
-      "firstSeenAt": "2026-12-23T15:35:17.696Z",
+      "firstSeenAt": "2026-12-24T15:29:27.872Z",
       "isNew": true,
       "existing": false
     },
@@ -1861,48 +1894,7 @@
       },
       "createdAt": "2026-10-28T22:35:24Z",
       "updatedAt": "2026-11-20T18:10:45Z",
-      "firstSeenAt": "2026-12-23T15:35:17.696Z",
-      "isNew": true,
-      "existing": false
-    },
-    {
-      "id": "gh-topic-1481695397",
-      "repoId": 1481695397,
-      "fullName": "wucurtis91-del/cross-ai",
-      "name": "cross-ai",
-      "description": "Let Claude Code, Codex and Antigravity call, review and hand off to each other through their official CLIs. 三家互相调用、交接、同步。",
-      "url": "https://github.com/wucurtis91-del/cross-ai",
-      "homepage": null,
-      "stars": 2,
-      "forks": 0,
-      "watchers": 2,
-      "language": "Python",
-      "topics": [
-        "agent-handoff",
-        "agent-skills",
-        "ai-agents",
-        "ai-tools",
-        "antigravity",
-        "claude-code",
-        "cli",
-        "code-review",
-        "codex",
-        "codex-cli",
-        "developer-tools",
-        "gemini",
-        "llm",
-        "mcp",
-        "multi-agent",
-        "orca"
-      ],
-      "owner": {
-        "login": "wucurtis91-del",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/265979588?v=4",
-        "url": "https://github.com/wucurtis91-del"
-      },
-      "createdAt": "2026-12-03T05:36:26Z",
-      "updatedAt": "2026-12-14T03:08:02Z",
-      "firstSeenAt": "2026-12-23T15:35:17.696Z",
+      "firstSeenAt": "2026-12-24T15:29:27.872Z",
       "isNew": true,
       "existing": false
     },
@@ -1935,7 +1927,7 @@
       },
       "createdAt": "2026-10-18T14:07:16Z",
       "updatedAt": "2026-11-06T14:52:49Z",
-      "firstSeenAt": "2026-12-23T15:35:17.696Z",
+      "firstSeenAt": "2026-12-24T15:29:27.872Z",
       "isNew": true,
       "existing": false
     }

@@ -1,10 +1,48 @@
 {
   "topic": "ai-assistant",
-  "fetchedAt": "2026-12-23T15:30:28.103Z",
+  "fetchedAt": "2026-12-24T15:24:54.661Z",
   "count": 50,
-  "newCount": 32,
-  "existingCount": 18,
+  "newCount": 31,
+  "existingCount": 19,
   "items": [
+    {
+      "id": "gh-topic-805155266",
+      "repoId": 805155266,
+      "fullName": "CherryHQ/cherry-studio",
+      "name": "cherry-studio",
+      "description": "Open-source AI workspace for multi-model chat and workflow automation. Build AI agents with Skills, MCP, and computer use.",
+      "url": "https://github.com/CherryHQ/cherry-studio",
+      "homepage": "https://cherryai.com",
+      "stars": 54776,
+      "forks": 5444,
+      "watchers": 54776,
+      "language": "TypeScript",
+      "topics": [
+        "agent-skills",
+        "agent-workspace",
+        "ai-assistant",
+        "ai-automation",
+        "ai-chat",
+        "ai-workspace",
+        "browser-use",
+        "computer-use",
+        "llm-client",
+        "local-ai",
+        "mcp",
+        "mcp-client",
+        "workflow-automation"
+      ],
+      "owner": {
+        "login": "CherryHQ",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/187777663?v=4",
+        "url": "https://github.com/CherryHQ"
+      },
+      "createdAt": "2024-05-24T01:56:26Z",
+      "updatedAt": "2026-12-24T15:23:37Z",
+      "firstSeenAt": "2026-12-24T15:24:54.661Z",
+      "isNew": true,
+      "existing": true
+    },
     {
       "id": "gh-topic-1161163182",
       "repoId": 1161163182,
@@ -13,9 +51,9 @@
       "description": "The fastest, cheapest, most efficient open-source agent harness. Run more than 500 agents on a $10 VPS.",
       "url": "https://github.com/tinyhumansai/openhuman",
       "homepage": "https://tinyhumans.ai/openhuman",
-      "stars": 43298,
+      "stars": 43309,
       "forks": 4251,
-      "watchers": 43298,
+      "watchers": 43309,
       "language": "Rust",
       "topics": [
         "agent-orchestration",
@@ -37,8 +75,8 @@
         "url": "https://github.com/tinyhumansai"
       },
       "createdAt": "2026-02-18T20:01:27Z",
-      "updatedAt": "2026-12-23T15:05:43Z",
-      "firstSeenAt": "2026-12-23T15:30:28.103Z",
+      "updatedAt": "2026-12-24T14:33:57Z",
+      "firstSeenAt": "2026-12-24T15:24:54.661Z",
       "isNew": true,
       "existing": true
     },
@@ -50,9 +88,9 @@
       "description": "The Frontend Stack for Agents & Generative UI. React, Angular, Mobile, Slack, and more.  Makers of the AG-UI Protocol",
       "url": "https://github.com/CopilotKit/CopilotKit",
       "homepage": "https://docs.copilotkit.ai",
-      "stars": 39392,
-      "forks": 4924,
-      "watchers": 39392,
+      "stars": 39400,
+      "forks": 4927,
+      "watchers": 39400,
       "language": "TypeScript",
       "topics": [
         "agent",
@@ -82,8 +120,8 @@
         "url": "https://github.com/CopilotKit"
       },
       "createdAt": "2023-06-19T04:08:31Z",
-      "updatedAt": "2026-12-23T14:34:52Z",
-      "firstSeenAt": "2026-12-23T15:30:28.103Z",
+      "updatedAt": "2026-12-24T15:09:02Z",
+      "firstSeenAt": "2026-12-24T15:24:54.661Z",
       "isNew": true,
       "existing": false
     },
@@ -95,9 +133,9 @@
       "description": "Fast, small, and fully autonomous AI personal assistant infrastructure, any OS, any platform — deploy anywhere, swap anything 🦀",
       "url": "https://github.com/zeroclaw-labs/zeroclaw",
       "homepage": "https://www.zeroclaw.com/",
-      "stars": 33897,
+      "stars": 33903,
       "forks": 5118,
-      "watchers": 33897,
+      "watchers": 33903,
       "language": "Rust",
       "topics": [
         "agent",
@@ -120,8 +158,8 @@
         "url": "https://github.com/zeroclaw-labs"
       },
       "createdAt": "2026-02-13T08:56:04Z",
-      "updatedAt": "2026-12-23T15:14:49Z",
-      "firstSeenAt": "2026-12-23T15:30:28.103Z",
+      "updatedAt": "2026-12-24T14:33:02Z",
+      "firstSeenAt": "2026-12-24T15:24:54.661Z",
       "isNew": true,
       "existing": true
     },
@@ -133,9 +171,9 @@
       "description": "Your own always-on AI assistant: self-hosted, open source, lightweight. Each agent runs in its own container on your machine, on the harness you choose (Claude Code, Codex, Cursor, OpenCode). Talk to it from Slack, WhatsApp, Telegram, Discord and more.",
       "url": "https://github.com/nanocoai/nanoclaw",
       "homepage": "https://nanoclaw.dev",
-      "stars": 31348,
-      "forks": 12533,
-      "watchers": 31348,
+      "stars": 31349,
+      "forks": 12532,
+      "watchers": 31349,
       "language": "TypeScript",
       "topics": [
         "ai-agents",
@@ -155,8 +193,8 @@
         "url": "https://github.com/nanocoai"
       },
       "createdAt": "2026-01-31T15:47:22Z",
-      "updatedAt": "2026-12-23T15:27:11Z",
-      "firstSeenAt": "2026-12-23T15:30:28.103Z",
+      "updatedAt": "2026-12-24T05:24:19Z",
+      "firstSeenAt": "2026-12-24T15:24:54.661Z",
       "isNew": true,
       "existing": true
     },
@@ -168,9 +206,9 @@
       "description": "基于 Playwright 和AI实现的闲鱼多任务实时/定时监控与智能分析系统，配备了功能完善的后台管理UI。帮助用户从闲鱼海量商品中，找到心仪产品。",
       "url": "https://github.com/Usagi-org/ai-goofish-monitor",
       "homepage": null,
-      "stars": 22779,
-      "forks": 3598,
-      "watchers": 22779,
+      "stars": 22860,
+      "forks": 3601,
+      "watchers": 22860,
       "language": "Python",
       "topics": [
         "ai",
@@ -193,8 +231,8 @@
         "url": "https://github.com/Usagi-org"
       },
       "createdAt": "2025-07-16T08:13:41Z",
-      "updatedAt": "2026-12-23T15:25:13Z",
-      "firstSeenAt": "2026-12-23T15:30:28.103Z",
+      "updatedAt": "2026-12-24T13:46:01Z",
+      "firstSeenAt": "2026-12-24T15:24:54.661Z",
       "isNew": true,
       "existing": true
     },
@@ -206,9 +244,9 @@
       "description": "Kortix CompanyOS – the open-source operating system for the AI-native company. Connect every data source, orchestrate agents, and keep their skills, memory and connectors in one git repo you own. Any model, in our cloud or yours.",
       "url": "https://github.com/kortix-ai/CompanyOS",
       "homepage": "https://kortix.com",
-      "stars": 20952,
-      "forks": 3486,
-      "watchers": 20952,
+      "stars": 20962,
+      "forks": 3485,
+      "watchers": 20962,
       "language": "TypeScript",
       "topics": [
         "agent-orchestration",
@@ -238,8 +276,8 @@
         "url": "https://github.com/kortix-ai"
       },
       "createdAt": "2024-10-05T17:01:01Z",
-      "updatedAt": "2026-12-23T13:41:37Z",
-      "firstSeenAt": "2026-12-23T15:30:28.103Z",
+      "updatedAt": "2026-12-24T15:04:03Z",
+      "firstSeenAt": "2026-12-24T15:24:54.661Z",
       "isNew": true,
       "existing": false
     },
@@ -251,9 +289,9 @@
       "description": "🧠 Leon is your open-source personal assistant.",
       "url": "https://github.com/leon-ai/leon",
       "homepage": "https://getleon.ai",
-      "stars": 17798,
-      "forks": 1502,
-      "watchers": 17798,
+      "stars": 17795,
+      "forks": 1500,
+      "watchers": 17795,
       "language": "TypeScript",
       "topics": [
         "ai",
@@ -283,8 +321,8 @@
         "url": "https://github.com/leon-ai"
       },
       "createdAt": "2019-02-10T12:25:12Z",
-      "updatedAt": "2026-12-22T18:52:22Z",
-      "firstSeenAt": "2026-12-23T15:30:28.103Z",
+      "updatedAt": "2026-12-24T14:54:38Z",
+      "firstSeenAt": "2026-12-24T15:24:54.661Z",
       "isNew": true,
       "existing": false
     },
@@ -296,9 +334,9 @@
       "description": "Open-source Grok Bot alternative. Choose your own model and sandbox.",
       "url": "https://github.com/elie222/rakazo",
       "homepage": "https://rakazo.com",
-      "stars": 12466,
-      "forks": 2229,
-      "watchers": 12466,
+      "stars": 12536,
+      "forks": 2247,
+      "watchers": 12536,
       "language": "TypeScript",
       "topics": [
         "ai-agents",
@@ -328,8 +366,8 @@
         "url": "https://github.com/elie222"
       },
       "createdAt": "2026-08-13T06:28:56Z",
-      "updatedAt": "2026-12-23T15:11:27Z",
-      "firstSeenAt": "2026-12-23T15:30:28.103Z",
+      "updatedAt": "2026-12-24T14:48:28Z",
+      "firstSeenAt": "2026-12-24T15:24:54.661Z",
       "isNew": true,
       "existing": false
     },
@@ -341,9 +379,9 @@
       "description": "Consider it done. The open-source AI agent that works out of the box · 想到，就能做到。开源、开箱即用的 AI Agent。",
       "url": "https://github.com/makecindy/cindy",
       "homepage": "https://cindy.app",
-      "stars": 11440,
-      "forks": 1600,
-      "watchers": 11440,
+      "stars": 11510,
+      "forks": 1609,
+      "watchers": 11510,
       "language": "TypeScript",
       "topics": [
         "agent",
@@ -366,8 +404,8 @@
         "url": "https://github.com/makecindy"
       },
       "createdAt": "2026-07-22T17:49:34Z",
-      "updatedAt": "2026-12-23T14:52:50Z",
-      "firstSeenAt": "2026-12-23T15:30:28.103Z",
+      "updatedAt": "2026-12-24T15:24:03Z",
+      "firstSeenAt": "2026-12-24T15:24:54.661Z",
       "isNew": true,
       "existing": true
     },
@@ -379,9 +417,9 @@
       "description": "Coolest app to use agents. A local, multi provider and open source grok bot alternative. Build custom worlds for your claude code and codex like agents",
       "url": "https://github.com/HarnessMD/munder-difflin",
       "homepage": "https://munderdiffl.in",
-      "stars": 10724,
+      "stars": 10730,
       "forks": 1525,
-      "watchers": 10724,
+      "watchers": 10730,
       "language": "JavaScript",
       "topics": [
         "agent-harness",
@@ -411,8 +449,8 @@
         "url": "https://github.com/HarnessMD"
       },
       "createdAt": "2026-05-31T15:25:05Z",
-      "updatedAt": "2026-12-23T14:41:00Z",
-      "firstSeenAt": "2026-12-23T15:30:28.103Z",
+      "updatedAt": "2026-12-24T09:23:00Z",
+      "firstSeenAt": "2026-12-24T15:24:54.661Z",
       "isNew": true,
       "existing": false
     },
@@ -424,9 +462,9 @@
       "description": "The chat decision assistant: before you reply, Jev reads the chat, judges intent and risk, and drafts replies you fill in with one tap. You press send. Android · Windows · macOS · iOS | 聊天辅助决策工具：先看懂对方再回复，发不发由你。",
       "url": "https://github.com/jev-chat/jev-chat-jarvis",
       "homepage": "https://chatjevs.com",
-      "stars": 8726,
-      "forks": 1369,
-      "watchers": 8726,
+      "stars": 8727,
+      "forks": 1371,
+      "watchers": 8727,
       "language": "Kotlin",
       "topics": [
         "accessibility-service",
@@ -445,8 +483,8 @@
         "url": "https://github.com/jev-chat"
       },
       "createdAt": "2026-09-21T11:12:53Z",
-      "updatedAt": "2026-12-23T14:54:55Z",
-      "firstSeenAt": "2026-12-23T15:30:28.103Z",
+      "updatedAt": "2026-12-24T13:03:30Z",
+      "firstSeenAt": "2026-12-24T15:24:54.661Z",
       "isNew": true,
       "existing": false
     },
@@ -458,9 +496,9 @@
       "description": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.",
       "url": "https://github.com/n8n-io/nod",
       "homepage": "https://nod.n8n.io/",
-      "stars": 7939,
-      "forks": 1194,
-      "watchers": 7939,
+      "stars": 7990,
+      "forks": 1202,
+      "watchers": 7990,
       "language": "TypeScript",
       "topics": [
         "agents",
@@ -490,8 +528,8 @@
         "url": "https://github.com/n8n-io"
       },
       "createdAt": "2026-09-25T13:46:42Z",
-      "updatedAt": "2026-12-23T14:24:38Z",
-      "firstSeenAt": "2026-12-23T15:30:28.103Z",
+      "updatedAt": "2026-12-24T15:22:53Z",
+      "firstSeenAt": "2026-12-24T15:24:54.661Z",
       "isNew": true,
       "existing": true
     },
@@ -503,9 +541,9 @@
       "description": "The most comprehensive Claude Code guide: agentic workflows, hooks, skills, MCP servers, quizzes, and production-ready templates. 430K+ lines.",
       "url": "https://github.com/FlorianBruniaux/claude-code-ultimate-guide",
       "homepage": "https://cc.bruniaux.com/",
-      "stars": 7762,
-      "forks": 973,
-      "watchers": 7762,
+      "stars": 7769,
+      "forks": 974,
+      "watchers": 7769,
       "language": "Python",
       "topics": [
         "agentic-coding",
@@ -535,8 +573,8 @@
         "url": "https://github.com/FlorianBruniaux"
       },
       "createdAt": "2026-01-09T13:42:10Z",
-      "updatedAt": "2026-12-23T13:46:26Z",
-      "firstSeenAt": "2026-12-23T15:30:28.103Z",
+      "updatedAt": "2026-12-24T15:04:19Z",
+      "firstSeenAt": "2026-12-24T15:24:54.661Z",
       "isNew": true,
       "existing": true
     },
@@ -549,7 +587,7 @@
       "url": "https://github.com/ringhyacinth/Star-Office-UI",
       "homepage": null,
       "stars": 7632,
-      "forks": 798,
+      "forks": 799,
       "watchers": 7632,
       "language": "HTML",
       "topics": [
@@ -570,8 +608,8 @@
         "url": "https://github.com/ringhyacinth"
       },
       "createdAt": "2026-02-26T03:45:35Z",
-      "updatedAt": "2026-12-23T13:43:01Z",
-      "firstSeenAt": "2026-12-23T15:30:28.103Z",
+      "updatedAt": "2026-12-24T09:16:25Z",
+      "firstSeenAt": "2026-12-24T15:24:54.661Z",
       "isNew": true,
       "existing": true
     },
@@ -583,9 +621,9 @@
       "description": "Open-source, self-hosted alternative to Grok Bot, Claude Duet, OpenAI Dots, Meta Muse, Instinct, Manus Cue: AI coworkers (named agents) with instructions, memory, routines, their own isolated computer, and your approval before they act.",
       "url": "https://github.com/Anil-matcha/suparagent",
       "homepage": "https://suparagent.ai",
-      "stars": 7400,
-      "forks": 989,
-      "watchers": 7400,
+      "stars": 7409,
+      "forks": 990,
+      "watchers": 7409,
       "language": "Python",
       "topics": [
         "agentic-ai",
@@ -615,8 +653,8 @@
         "url": "https://github.com/Anil-matcha"
       },
       "createdAt": "2023-05-25T14:21:12Z",
-      "updatedAt": "2026-12-23T13:52:32Z",
-      "firstSeenAt": "2026-12-23T15:30:28.103Z",
+      "updatedAt": "2026-12-24T14:23:00Z",
+      "firstSeenAt": "2026-12-24T15:24:54.661Z",
       "isNew": true,
       "existing": false
     },
@@ -628,9 +666,9 @@
       "description": "Local-first Markdown developer workspace: code snippets, linked notes, HTTP/GraphQL/WS client, Excalidraw drawings, math notebook, dev tools, BYOK/local AI, and a local MCP server for Claude Code & Cursor.",
       "url": "https://github.com/massCodeIO/massCode",
       "homepage": "https://masscode.io",
-      "stars": 7138,
+      "stars": 7139,
       "forks": 294,
-      "watchers": 7138,
+      "watchers": 7139,
       "language": "TypeScript",
       "topics": [
         "ai-assistant",
@@ -660,8 +698,8 @@
         "url": "https://github.com/massCodeIO"
       },
       "createdAt": "2022-03-29T07:54:21Z",
-      "updatedAt": "2026-12-22T23:48:16Z",
-      "firstSeenAt": "2026-12-23T15:30:28.103Z",
+      "updatedAt": "2026-12-24T13:27:18Z",
+      "firstSeenAt": "2026-12-24T15:24:54.661Z",
       "isNew": true,
       "existing": false
     },
@@ -673,9 +711,9 @@
       "description": "A curated list of Artificial Intelligence Top Tools",
       "url": "https://github.com/mahseema/awesome-ai-tools",
       "homepage": null,
-      "stars": 6744,
-      "forks": 3019,
-      "watchers": 6744,
+      "stars": 6750,
+      "forks": 3036,
+      "watchers": 6750,
       "language": null,
       "topics": [
         "ai",
@@ -705,8 +743,8 @@
         "url": "https://github.com/mahseema"
       },
       "createdAt": "2023-08-25T21:51:55Z",
-      "updatedAt": "2026-12-23T13:24:28Z",
-      "firstSeenAt": "2026-12-23T15:30:28.103Z",
+      "updatedAt": "2026-12-24T12:51:32Z",
+      "firstSeenAt": "2026-12-24T15:24:54.661Z",
       "isNew": true,
       "existing": true
     },
@@ -718,9 +756,9 @@
       "description": "老金的 Claude Code、Codex 和 WorkBuddy 中文教程。共 38 篇，涵盖安装配置、编程实战和日常办公，附操作截图、练习材料与排错指南。",
       "url": "https://github.com/KimYx0207/AI-Coding-Guide-Zh",
       "homepage": null,
-      "stars": 6642,
+      "stars": 6647,
       "forks": 1110,
-      "watchers": 6642,
+      "watchers": 6647,
       "language": "Python",
       "topics": [
         "ai-agent",
@@ -739,55 +777,10 @@
         "url": "https://github.com/KimYx0207"
       },
       "createdAt": "2026-02-11T05:34:29Z",
-      "updatedAt": "2026-12-23T13:58:57Z",
-      "firstSeenAt": "2026-12-23T15:30:28.103Z",
+      "updatedAt": "2026-12-24T06:44:40Z",
+      "firstSeenAt": "2026-12-24T15:24:54.661Z",
       "isNew": true,
       "existing": false
-    },
-    {
-      "id": "gh-topic-1224575142",
-      "repoId": 1224575142,
-      "fullName": "Orkas-AI/Orkas",
-      "name": "Orkas",
-      "description": "Orkas is an open-source (MIT), local-first AI team for your desktop: a Commander turns your goal into to-dos and coordinates 16 built-in specialist agents plus Claude Code, Codex, OpenCode, OpenClaw and Hermes, with projects, scheduled automations and connectors. Free app for macOS & Windows; built-in models or your own keys.",
-      "url": "https://github.com/Orkas-AI/Orkas",
-      "homepage": "https://orkas.ai?source=gh-orkas",
-      "stars": 6482,
-      "forks": 433,
-      "watchers": 6482,
-      "language": "JavaScript",
-      "topics": [
-        "agent-collaboration",
-        "agent-harness",
-        "agent-orchestration",
-        "agent-team",
-        "agent-workflow",
-        "ai-assistant",
-        "ai-automation",
-        "ai-employee",
-        "ai-productivity",
-        "ai-team",
-        "ai-workflow",
-        "autonomous-agents",
-        "claude-code-gui",
-        "claude-cowork",
-        "desktop-agent",
-        "local-first",
-        "multi-agent",
-        "multi-agent-system",
-        "self-evolving-agents",
-        "task-automation"
-      ],
-      "owner": {
-        "login": "Orkas-AI",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/217779447?v=4",
-        "url": "https://github.com/Orkas-AI"
-      },
-      "createdAt": "2026-04-29T12:19:08Z",
-      "updatedAt": "2026-12-23T14:11:36Z",
-      "firstSeenAt": "2026-12-23T15:30:28.103Z",
-      "isNew": true,
-      "existing": true
     },
     {
       "id": "gh-topic-932490533",
@@ -797,9 +790,9 @@
       "description": "🐬DeepChat - A smart assistant that connects powerful AI to your personal world",
       "url": "https://github.com/ThinkInAIXYZ/deepchat",
       "homepage": "https://deepchat.thinkinai.xyz/",
-      "stars": 6462,
-      "forks": 858,
-      "watchers": 6462,
+      "stars": 6464,
+      "forks": 862,
+      "watchers": 6464,
       "language": "TypeScript",
       "topics": [
         "agent",
@@ -827,8 +820,8 @@
         "url": "https://github.com/ThinkInAIXYZ"
       },
       "createdAt": "2025-02-14T01:56:51Z",
-      "updatedAt": "2026-12-23T14:14:33Z",
-      "firstSeenAt": "2026-12-23T15:30:28.103Z",
+      "updatedAt": "2026-12-24T11:58:49Z",
+      "firstSeenAt": "2026-12-24T15:24:54.661Z",
       "isNew": true,
       "existing": true
     },
@@ -840,9 +833,9 @@
       "description": "AI coding assistant for Xcode",
       "url": "https://github.com/github/CopilotForXcode",
       "homepage": null,
-      "stars": 6455,
+      "stars": 6458,
       "forks": 2149,
-      "watchers": 6455,
+      "watchers": 6458,
       "language": "Swift",
       "topics": [
         "ai-assistant",
@@ -861,8 +854,8 @@
         "url": "https://github.com/github"
       },
       "createdAt": "2024-09-19T17:48:15Z",
-      "updatedAt": "2026-12-23T11:45:42Z",
-      "firstSeenAt": "2026-12-23T15:30:28.103Z",
+      "updatedAt": "2026-12-24T11:29:15Z",
+      "firstSeenAt": "2026-12-24T15:24:54.661Z",
       "isNew": true,
       "existing": false
     },
@@ -875,7 +868,7 @@
       "url": "https://github.com/Sylinko/Everywhere",
       "homepage": "https://everywhere.sylinko.com",
       "stars": 6413,
-      "forks": 401,
+      "forks": 399,
       "watchers": 6413,
       "language": "C#",
       "topics": [
@@ -902,8 +895,8 @@
         "url": "https://github.com/Sylinko"
       },
       "createdAt": "2025-04-23T08:19:33Z",
-      "updatedAt": "2026-12-23T06:31:27Z",
-      "firstSeenAt": "2026-12-23T15:30:28.103Z",
+      "updatedAt": "2026-12-24T13:26:22Z",
+      "firstSeenAt": "2026-12-24T15:24:54.661Z",
       "isNew": true,
       "existing": true
     },
@@ -916,7 +909,7 @@
       "url": "https://github.com/KunAgent/Kun",
       "homepage": "https://www.kun-agent.com",
       "stars": 6398,
-      "forks": 597,
+      "forks": 598,
       "watchers": 6398,
       "language": "TypeScript",
       "topics": [
@@ -946,8 +939,8 @@
         "url": "https://github.com/KunAgent"
       },
       "createdAt": "2026-05-21T13:22:06Z",
-      "updatedAt": "2026-12-23T09:01:45Z",
-      "firstSeenAt": "2026-12-23T15:30:28.103Z",
+      "updatedAt": "2026-12-24T09:38:27Z",
+      "firstSeenAt": "2026-12-24T15:24:54.661Z",
       "isNew": true,
       "existing": true
     },
@@ -959,9 +952,9 @@
       "description": "Modular SenseNova skills for building AI-powered office assistants and productivity workflows",
       "url": "https://github.com/OpenSenseNova/SenseNova-Skills",
       "homepage": null,
-      "stars": 6132,
+      "stars": 6140,
       "forks": 453,
-      "watchers": 6132,
+      "watchers": 6140,
       "language": "JavaScript",
       "topics": [
         "agent",
@@ -979,8 +972,8 @@
         "url": "https://github.com/OpenSenseNova"
       },
       "createdAt": "2026-04-14T06:21:51Z",
-      "updatedAt": "2026-12-23T14:27:22Z",
-      "firstSeenAt": "2026-12-23T15:30:28.103Z",
+      "updatedAt": "2026-12-24T12:17:33Z",
+      "firstSeenAt": "2026-12-24T15:24:54.661Z",
       "isNew": true,
       "existing": false
     },
@@ -992,9 +985,9 @@
       "description": "Tabularis is an open-source SQL workspace for MySQL/MariaDB, SQLite and PostgreSQL, with 30+ additional drivers available through plugins. Its MCP server lets AI agents explore schemas and run queries, with approval required for writes by default.",
       "url": "https://github.com/TabularisDB/tabularis",
       "homepage": "https://tabularis.dev",
-      "stars": 5831,
-      "forks": 492,
-      "watchers": 5831,
+      "stars": 5837,
+      "forks": 497,
+      "watchers": 5837,
       "language": "TypeScript",
       "topics": [
         "ai-agent",
@@ -1024,8 +1017,8 @@
         "url": "https://github.com/TabularisDB"
       },
       "createdAt": "2026-01-26T21:48:07Z",
-      "updatedAt": "2026-12-23T07:30:50Z",
-      "firstSeenAt": "2026-12-23T15:30:28.103Z",
+      "updatedAt": "2026-12-24T09:35:48Z",
+      "firstSeenAt": "2026-12-24T15:24:54.661Z",
       "isNew": true,
       "existing": true
     },
@@ -1037,9 +1030,9 @@
       "description": "Cheating Daddy: free, open-source alternative to Cluely, Final Round AI, Interview Coder, Parakeet AI and LockedIn AI. Real-time AI answers for live interviews, meetings and calls. Hidden from screen sharing. Runs locally or with your own key. macOS and Windows.",
       "url": "https://github.com/sohzm/cheating-daddy",
       "homepage": "https://cheatingdaddy.com",
-      "stars": 5758,
+      "stars": 5757,
       "forks": 1015,
-      "watchers": 5758,
+      "watchers": 5757,
       "language": "JavaScript",
       "topics": [
         "ai-assistant",
@@ -1069,8 +1062,8 @@
         "url": "https://github.com/sohzm"
       },
       "createdAt": "2025-05-28T22:50:20Z",
-      "updatedAt": "2026-12-23T10:12:51Z",
-      "firstSeenAt": "2026-12-23T15:30:28.103Z",
+      "updatedAt": "2026-12-24T09:14:56Z",
+      "firstSeenAt": "2026-12-24T15:24:54.661Z",
       "isNew": true,
       "existing": false
     },
@@ -1079,25 +1072,30 @@
       "repoId": 1429553852,
       "fullName": "t8y2/motty",
       "name": "motty",
-      "description": "SSH, SFTP, port forwarding, VNC/RDP and an AI assistant、MCP in one native window — a Go desktop app built on Viva, with no webview.",
+      "description": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
       "url": "https://github.com/t8y2/motty",
       "homepage": "https://motty.page",
-      "stars": 5375,
-      "forks": 502,
-      "watchers": 5375,
+      "stars": 5494,
+      "forks": 516,
+      "watchers": 5494,
       "language": "Go",
       "topics": [
         "ai-assistant",
+        "docker",
         "golang",
+        "homelab",
+        "nas",
         "native",
         "port-forwarding",
         "rdp",
+        "self-hosted",
         "sftp",
         "ssh",
         "ssh-client",
         "terminal",
         "viva",
-        "vnc"
+        "vnc",
+        "web-terminal"
       ],
       "owner": {
         "login": "t8y2",
@@ -1105,10 +1103,55 @@
         "url": "https://github.com/t8y2"
       },
       "createdAt": "2026-10-22T09:56:24Z",
-      "updatedAt": "2026-12-23T15:16:42Z",
-      "firstSeenAt": "2026-12-23T15:30:28.103Z",
+      "updatedAt": "2026-12-24T15:01:26Z",
+      "firstSeenAt": "2026-12-24T15:24:54.661Z",
       "isNew": true,
       "existing": false
+    },
+    {
+      "id": "gh-topic-1224575142",
+      "repoId": 1224575142,
+      "fullName": "Orkas-AI/Orkas",
+      "name": "Orkas",
+      "description": "Orkas is an open-source (MIT), local-first AI team for your desktop: a Commander turns your goal into to-dos and coordinates 16 built-in specialist agents plus Claude Code, Codex, OpenCode, OpenClaw and Hermes, with projects, scheduled automations and connectors. Free app for macOS & Windows; built-in models or your own keys.",
+      "url": "https://github.com/Orkas-AI/Orkas",
+      "homepage": "https://orkas.ai?source=gh-orkas",
+      "stars": 5435,
+      "forks": 384,
+      "watchers": 5435,
+      "language": "JavaScript",
+      "topics": [
+        "agent-collaboration",
+        "agent-harness",
+        "agent-orchestration",
+        "agent-team",
+        "agent-workflow",
+        "ai-assistant",
+        "ai-automation",
+        "ai-employee",
+        "ai-productivity",
+        "ai-team",
+        "ai-workflow",
+        "autonomous-agents",
+        "claude-code-gui",
+        "claude-cowork",
+        "desktop-agent",
+        "local-first",
+        "multi-agent",
+        "multi-agent-system",
+        "self-evolving-agents",
+        "task-automation"
+      ],
+      "owner": {
+        "login": "Orkas-AI",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/217779447?v=4",
+        "url": "https://github.com/Orkas-AI"
+      },
+      "createdAt": "2026-04-29T12:19:08Z",
+      "updatedAt": "2026-12-24T14:23:50Z",
+      "firstSeenAt": "2026-12-24T15:24:54.661Z",
+      "isNew": true,
+      "existing": true
     },
     {
       "id": "gh-topic-105479936",
@@ -1118,9 +1161,9 @@
       "description": "Drag-n-Drop Email Editor Component for React.js",
       "url": "https://github.com/unlayer/react-email-editor",
       "homepage": "https://unlayer.com/",
-      "stars": 5267,
+      "stars": 5268,
       "forks": 802,
-      "watchers": 5267,
+      "watchers": 5268,
       "language": "TypeScript",
       "topics": [
         "ai-assistant",
@@ -1149,8 +1192,8 @@
         "url": "https://github.com/unlayer"
       },
       "createdAt": "2017-10-01T22:44:29Z",
-      "updatedAt": "2026-12-23T11:13:04Z",
-      "firstSeenAt": "2026-12-23T15:30:28.103Z",
+      "updatedAt": "2026-12-24T00:31:32Z",
+      "firstSeenAt": "2026-12-24T15:24:54.661Z",
       "isNew": true,
       "existing": false
     },
@@ -1162,9 +1205,9 @@
       "description": "OpenClaw 中文教程（4500+ Star · 已出版纸质书）：安装、配置、Skills、飞书接入与避坑｜作者的 GPT-6 / Codex / Claude Code 新项目见 README 顶部",
       "url": "https://github.com/xianyu110/awesome-openclaw-tutorial",
       "homepage": "https://awesome.tryopenclaw.asia/",
-      "stars": 4583,
+      "stars": 4579,
       "forks": 670,
-      "watchers": 4583,
+      "watchers": 4579,
       "language": "Shell",
       "topics": [
         "agent-skills",
@@ -1194,8 +1237,8 @@
         "url": "https://github.com/xianyu110"
       },
       "createdAt": "2026-02-10T02:37:59Z",
-      "updatedAt": "2026-12-23T11:49:39Z",
-      "firstSeenAt": "2026-12-23T15:30:28.103Z",
+      "updatedAt": "2026-12-24T13:48:41Z",
+      "firstSeenAt": "2026-12-24T15:24:54.661Z",
       "isNew": true,
       "existing": false
     },
@@ -1207,9 +1250,9 @@
       "description": "Your agent in your terminal, equipped with local tools: writes code, uses the terminal, browses the web. Make your own persistent autonomous agent on top!",
       "url": "https://github.com/gptme/gptme",
       "homepage": "https://gptme.org/",
-      "stars": 4513,
-      "forks": 527,
-      "watchers": 4513,
+      "stars": 4541,
+      "forks": 536,
+      "watchers": 4541,
       "language": "Python",
       "topics": [
         "agent",
@@ -1239,8 +1282,8 @@
         "url": "https://github.com/gptme"
       },
       "createdAt": "2023-03-24T16:25:01Z",
-      "updatedAt": "2026-12-22T21:12:32Z",
-      "firstSeenAt": "2026-12-23T15:30:28.103Z",
+      "updatedAt": "2026-12-24T15:17:22Z",
+      "firstSeenAt": "2026-12-24T15:24:54.661Z",
       "isNew": true,
       "existing": false
     },
@@ -1284,8 +1327,8 @@
         "url": "https://github.com/AlexAnys"
       },
       "createdAt": "2026-02-23T02:20:51Z",
-      "updatedAt": "2026-12-22T13:39:45Z",
-      "firstSeenAt": "2026-12-23T15:30:28.103Z",
+      "updatedAt": "2026-12-23T17:51:54Z",
+      "firstSeenAt": "2026-12-24T15:24:54.661Z",
       "isNew": true,
       "existing": false
     },
@@ -1297,9 +1340,9 @@
       "description": "Soul-driven AI agent with permission-hardened tools, token budgets, and multi-channel access. Runs 24/7 from CLI, Telegram or More.",
       "url": "https://github.com/cosmicstack-labs/mercury-agent",
       "homepage": "https://mercuryagent.sh/",
-      "stars": 4338,
-      "forks": 451,
-      "watchers": 4338,
+      "stars": 4344,
+      "forks": 452,
+      "watchers": 4344,
       "language": "TypeScript",
       "topics": [
         "ai-agent",
@@ -1312,8 +1355,8 @@
         "url": "https://github.com/cosmicstack-labs"
       },
       "createdAt": "2026-04-20T12:46:31Z",
-      "updatedAt": "2026-12-23T08:38:42Z",
-      "firstSeenAt": "2026-12-23T15:30:28.103Z",
+      "updatedAt": "2026-12-24T15:19:34Z",
+      "firstSeenAt": "2026-12-24T15:24:54.661Z",
       "isNew": true,
       "existing": false
     },
@@ -1325,9 +1368,9 @@
       "description": "Neovim 🤝 OpenCode — standard editor primitives, in the flow that you already know.",
       "url": "https://github.com/nickjvandyke/opencode.nvim",
       "homepage": null,
-      "stars": 3956,
+      "stars": 3953,
       "forks": 162,
-      "watchers": 3956,
+      "watchers": 3953,
       "language": "Lua",
       "topics": [
         "ai",
@@ -1347,8 +1390,8 @@
         "url": "https://github.com/nickjvandyke"
       },
       "createdAt": "2025-07-12T13:52:17Z",
-      "updatedAt": "2026-12-23T10:12:01Z",
-      "firstSeenAt": "2026-12-23T15:30:28.103Z",
+      "updatedAt": "2026-12-24T15:11:32Z",
+      "firstSeenAt": "2026-12-24T15:24:54.661Z",
       "isNew": true,
       "existing": false
     },
@@ -1361,7 +1404,7 @@
       "url": "https://github.com/1186258278/OpenClawChineseTranslation",
       "homepage": "https://openclaw.qt.cool",
       "stars": 3768,
-      "forks": 488,
+      "forks": 487,
       "watchers": 3768,
       "language": "JavaScript",
       "topics": [
@@ -1392,9 +1435,54 @@
       },
       "createdAt": "2026-01-30T13:12:57Z",
       "updatedAt": "2026-12-23T13:14:48Z",
-      "firstSeenAt": "2026-12-23T15:30:28.103Z",
+      "firstSeenAt": "2026-12-24T15:24:54.661Z",
       "isNew": true,
       "existing": true
+    },
+    {
+      "id": "gh-topic-1475266930",
+      "repoId": 1475266930,
+      "fullName": "codeWithNitish01/OpenUltron",
+      "name": "OpenUltron",
+      "description": "Your own voice AI assistant for Windows and Android, for $0. Talk to it, or let Pilot use your PC or phone for you. Asks before anything risky. Free AI keys or fully offline. Open source, built on Stanford's OpenJarvis.",
+      "url": "https://github.com/codeWithNitish01/OpenUltron",
+      "homepage": null,
+      "stars": 3709,
+      "forks": 596,
+      "watchers": 3709,
+      "language": "Python",
+      "topics": [
+        "ai-agent",
+        "ai-assistant",
+        "android",
+        "computer-use",
+        "jarvis",
+        "llm",
+        "local-first",
+        "nemotron",
+        "ollama",
+        "openjarvis",
+        "openrouter",
+        "privacy",
+        "python",
+        "react",
+        "speech-recognition",
+        "ultron",
+        "voice-assistant",
+        "wake-word",
+        "whisper",
+        "windows"
+      ],
+      "owner": {
+        "login": "codeWithNitish01",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/268613056?v=4",
+        "url": "https://github.com/codeWithNitish01"
+      },
+      "createdAt": "2026-11-28T06:10:41Z",
+      "updatedAt": "2026-12-24T15:24:17Z",
+      "firstSeenAt": "2026-12-24T15:24:54.661Z",
+      "isNew": true,
+      "existing": false
     },
     {
       "id": "gh-topic-1143312686",
@@ -1404,9 +1492,9 @@
       "description": "Natively: open-source real-time AI meeting assistant, interview copilot and note taker for Mac and Windows. No bot in the call. Free with your own API keys (BYOK) or local models. Best alternative to Cluely, Final Round AI, Interview Coder, Parakeet AI, LockedIn AI, Verve AI, Sensei AI, Granola, Otter, Fathom, Fireflies, Jamie, Krisp and Hedy AI.",
       "url": "https://github.com/Natively-AI-assistant/natively-cluely-ai-assistant",
       "homepage": "https://heynatively.com",
-      "stars": 3583,
-      "forks": 759,
-      "watchers": 3583,
+      "stars": 3591,
+      "forks": 763,
+      "watchers": 3591,
       "language": "JavaScript",
       "topics": [
         "ai",
@@ -1436,8 +1524,8 @@
         "url": "https://github.com/Natively-AI-assistant"
       },
       "createdAt": "2026-01-27T12:32:08Z",
-      "updatedAt": "2026-12-23T15:16:04Z",
-      "firstSeenAt": "2026-12-23T15:30:28.103Z",
+      "updatedAt": "2026-12-24T11:18:15Z",
+      "firstSeenAt": "2026-12-24T15:24:54.661Z",
       "isNew": true,
       "existing": true
     },
@@ -1449,9 +1537,9 @@
       "description": "PentestAgent is an AI agent framework for black-box security testing, supporting bug bounty, red-team, and penetration testing workflows.",
       "url": "https://github.com/GH05TCREW/pentestagent",
       "homepage": null,
-      "stars": 3418,
+      "stars": 3424,
       "forks": 682,
-      "watchers": 3418,
+      "watchers": 3424,
       "language": "Python",
       "topics": [
         "ai",
@@ -1476,8 +1564,8 @@
         "url": "https://github.com/GH05TCREW"
       },
       "createdAt": "2025-05-15T22:28:38Z",
-      "updatedAt": "2026-12-23T07:19:09Z",
-      "firstSeenAt": "2026-12-23T15:30:28.103Z",
+      "updatedAt": "2026-12-24T13:21:31Z",
+      "firstSeenAt": "2026-12-24T15:24:54.661Z",
       "isNew": true,
       "existing": false
     },
@@ -1490,7 +1578,7 @@
       "url": "https://github.com/giancarloerra/SocratiCode",
       "homepage": "https://socraticode.cloud",
       "stars": 3401,
-      "forks": 427,
+      "forks": 426,
       "watchers": 3401,
       "language": "TypeScript",
       "topics": [
@@ -1522,52 +1610,7 @@
       },
       "createdAt": "2026-02-26T16:12:26Z",
       "updatedAt": "2026-12-22T17:19:28Z",
-      "firstSeenAt": "2026-12-23T15:30:28.103Z",
-      "isNew": true,
-      "existing": false
-    },
-    {
-      "id": "gh-topic-1475266930",
-      "repoId": 1475266930,
-      "fullName": "codeWithNitish01/OpenUltron",
-      "name": "OpenUltron",
-      "description": "Your own voice AI assistant for Windows and Android, for $0. Talk to it, or let Pilot use your PC or phone for you. Asks before anything risky. Free AI keys or fully offline. Open source, built on Stanford's OpenJarvis.",
-      "url": "https://github.com/codeWithNitish01/OpenUltron",
-      "homepage": null,
-      "stars": 3358,
-      "forks": 550,
-      "watchers": 3358,
-      "language": "Python",
-      "topics": [
-        "ai-agent",
-        "ai-assistant",
-        "android",
-        "computer-use",
-        "jarvis",
-        "llm",
-        "local-first",
-        "nemotron",
-        "ollama",
-        "openjarvis",
-        "openrouter",
-        "privacy",
-        "python",
-        "react",
-        "speech-recognition",
-        "ultron",
-        "voice-assistant",
-        "wake-word",
-        "whisper",
-        "windows"
-      ],
-      "owner": {
-        "login": "codeWithNitish01",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/268613056?v=4",
-        "url": "https://github.com/codeWithNitish01"
-      },
-      "createdAt": "2026-11-28T06:10:41Z",
-      "updatedAt": "2026-12-23T15:28:31Z",
-      "firstSeenAt": "2026-12-23T15:30:28.103Z",
+      "firstSeenAt": "2026-12-24T15:24:54.661Z",
       "isNew": true,
       "existing": false
     },
@@ -1579,9 +1622,9 @@
       "description": "Open-source AI Bot — run local or remote LLMs with privacy-first design and zero setup required.",
       "url": "https://github.com/Dpro-at/Girru",
       "homepage": "https://girru.dev",
-      "stars": 3048,
-      "forks": 139,
-      "watchers": 3048,
+      "stars": 3053,
+      "forks": 140,
+      "watchers": 3053,
       "language": "TypeScript",
       "topics": [
         "ai-agent",
@@ -1606,8 +1649,8 @@
         "url": "https://github.com/Dpro-at"
       },
       "createdAt": "2025-05-30T09:49:47Z",
-      "updatedAt": "2026-12-23T14:31:25Z",
-      "firstSeenAt": "2026-12-23T15:30:28.103Z",
+      "updatedAt": "2026-12-24T13:13:27Z",
+      "firstSeenAt": "2026-12-24T15:24:54.661Z",
       "isNew": true,
       "existing": false
     },
@@ -1619,9 +1662,9 @@
       "description": "A secure persistent personal agent server in Rust. One binary, sandboxed execution, multi-provider LLMs, voice, memory, Telegram, WhatsApp, Discord, Teams, and MCP tools. Secure by design, runs on your hardware.",
       "url": "https://github.com/moltis-org/moltis",
       "homepage": "https://moltis.org",
-      "stars": 3032,
+      "stars": 3033,
       "forks": 378,
-      "watchers": 3032,
+      "watchers": 3033,
       "language": "Rust",
       "topics": [
         "ai-agent",
@@ -1643,8 +1686,8 @@
         "url": "https://github.com/moltis-org"
       },
       "createdAt": "2026-01-29T19:36:31Z",
-      "updatedAt": "2026-12-23T09:55:27Z",
-      "firstSeenAt": "2026-12-23T15:30:28.103Z",
+      "updatedAt": "2026-12-23T22:51:59Z",
+      "firstSeenAt": "2026-12-24T15:24:54.661Z",
       "isNew": true,
       "existing": false
     },
@@ -1656,9 +1699,9 @@
       "description": "🐾 OpenClaw 101 — 从零开始，7天掌握你的AI私人助理 | 全网资源聚合站",
       "url": "https://github.com/mengjian-github/openclaw101",
       "homepage": "https://openclaw101.dev/",
-      "stars": 2965,
+      "stars": 2964,
       "forks": 347,
-      "watchers": 2965,
+      "watchers": 2964,
       "language": "TypeScript",
       "topics": [
         "ai-assistant",
@@ -1674,8 +1717,8 @@
         "url": "https://github.com/mengjian-github"
       },
       "createdAt": "2026-02-02T05:07:49Z",
-      "updatedAt": "2026-12-22T13:39:50Z",
-      "firstSeenAt": "2026-12-23T15:30:28.103Z",
+      "updatedAt": "2026-12-24T08:22:41Z",
+      "firstSeenAt": "2026-12-24T15:24:54.661Z",
       "isNew": true,
       "existing": true
     },
@@ -1688,7 +1731,7 @@
       "url": "https://github.com/Pinvou/pinvou-agent",
       "homepage": "https://pinvou.com/",
       "stars": 2945,
-      "forks": 420,
+      "forks": 421,
       "watchers": 2945,
       "language": "Rust",
       "topics": [
@@ -1719,8 +1762,8 @@
         "url": "https://github.com/Pinvou"
       },
       "createdAt": "2026-07-24T07:28:41Z",
-      "updatedAt": "2026-12-23T08:31:33Z",
-      "firstSeenAt": "2026-12-23T15:30:28.103Z",
+      "updatedAt": "2026-12-24T05:58:34Z",
+      "firstSeenAt": "2026-12-24T15:24:54.661Z",
       "isNew": true,
       "existing": false
     },
@@ -1765,7 +1808,7 @@
       },
       "createdAt": "2026-02-26T13:37:07Z",
       "updatedAt": "2026-12-22T23:02:51Z",
-      "firstSeenAt": "2026-12-23T15:30:28.103Z",
+      "firstSeenAt": "2026-12-24T15:24:54.661Z",
       "isNew": true,
       "existing": false
     },
@@ -1777,9 +1820,9 @@
       "description": "Poki uses your iPhone like you do. An open-source agent app that runs on your iPhone, reads the screen, and taps, types and swipes in real apps with your own model account.",
       "url": "https://github.com/JosssphZhou/poki",
       "homepage": "https://poki.bot",
-      "stars": 2910,
-      "forks": 401,
-      "watchers": 2910,
+      "stars": 2926,
+      "forks": 404,
+      "watchers": 2926,
       "language": "Swift",
       "topics": [
         "ai-agents",
@@ -1806,8 +1849,8 @@
         "url": "https://github.com/JosssphZhou"
       },
       "createdAt": "2026-11-05T15:04:31Z",
-      "updatedAt": "2026-12-23T14:14:16Z",
-      "firstSeenAt": "2026-12-23T15:30:28.103Z",
+      "updatedAt": "2026-12-24T14:43:50Z",
+      "firstSeenAt": "2026-12-24T15:24:54.661Z",
       "isNew": true,
       "existing": false
     },
@@ -1849,7 +1892,7 @@
       },
       "createdAt": "2022-09-19T15:18:07Z",
       "updatedAt": "2026-12-21T10:00:36Z",
-      "firstSeenAt": "2026-12-23T15:30:28.103Z",
+      "firstSeenAt": "2026-12-24T15:24:54.661Z",
       "isNew": true,
       "existing": false
     },
@@ -1861,9 +1904,9 @@
       "description": "Pluely is the AI assistant that stays on top of everything you do. Live transcription, instant answers, meeting recaps and screen understanding in one lightweight overlay for meetings, calls, coding and research. Built with Tauri for macOS, Windows and Linux. Available in 22 languages. 62,000+ downloads.",
       "url": "https://github.com/iamsrikanthnani/pluely",
       "homepage": "https://pluely.com",
-      "stars": 2839,
-      "forks": 546,
-      "watchers": 2839,
+      "stars": 2840,
+      "forks": 545,
+      "watchers": 2840,
       "language": "TypeScript",
       "topics": [
         "ai-assistant",
@@ -1892,8 +1935,8 @@
         "url": "https://github.com/iamsrikanthnani"
       },
       "createdAt": "2025-08-16T11:57:54Z",
-      "updatedAt": "2026-12-23T11:13:35Z",
-      "firstSeenAt": "2026-12-23T15:30:28.103Z",
+      "updatedAt": "2026-12-24T12:40:48Z",
+      "firstSeenAt": "2026-12-24T15:24:54.661Z",
       "isNew": true,
       "existing": true
     },
@@ -1905,9 +1948,9 @@
       "description": "Open source Grok Bot alternative, Bring your own agent and subscription: message Claude Code, Codex, Gemini CLI, Cursor, Copilot and 40+ AI agents as bots on your own computer, from iPhone, Mac, Windows, Linux or terminal. Agent-agnostic and free. Also a Muse and Dots alternative. Built in Rust.",
       "url": "https://github.com/leepokai/Codync",
       "homepage": "https://www.codync.dev",
-      "stars": 2781,
-      "forks": 310,
-      "watchers": 2781,
+      "stars": 2792,
+      "forks": 311,
+      "watchers": 2792,
       "language": "Rust",
       "topics": [
         "acp",
@@ -1937,8 +1980,8 @@
         "url": "https://github.com/leepokai"
       },
       "createdAt": "2026-03-18T11:11:05Z",
-      "updatedAt": "2026-12-23T11:02:06Z",
-      "firstSeenAt": "2026-12-23T15:30:28.103Z",
+      "updatedAt": "2026-12-24T13:26:43Z",
+      "firstSeenAt": "2026-12-24T15:24:54.661Z",
       "isNew": true,
       "existing": false
     },
@@ -1950,9 +1993,9 @@
       "description": "Native iOS and Android client for Open WebUI, LibreChat, direct OpenAI-compatible and Ollama endpoints, and Hermes agents, with a desktop app for macOS, Windows and Linux.",
       "url": "https://github.com/cogwheel0/conduit",
       "homepage": "https://conduit.mobile",
-      "stars": 2669,
+      "stars": 2674,
       "forks": 308,
-      "watchers": 2669,
+      "watchers": 2674,
       "language": "Dart",
       "topics": [
         "ai-agents",
@@ -1982,8 +2025,8 @@
         "url": "https://github.com/cogwheel0"
       },
       "createdAt": "2025-08-09T19:46:53Z",
-      "updatedAt": "2026-12-23T09:55:10Z",
-      "firstSeenAt": "2026-12-23T15:30:28.103Z",
+      "updatedAt": "2026-12-24T10:31:29Z",
+      "firstSeenAt": "2026-12-24T15:24:54.661Z",
       "isNew": true,
       "existing": false
     },
@@ -1995,9 +2038,9 @@
       "description": "A 100% private and local AI assistant for your desktop. Always present, able to jump into conversations. Supports unlimited MCP tools and unlimited memory with self-learning. Free WisprFlow alternative with its dictation support. Runs on macOS, Windows and Linux.",
       "url": "https://github.com/isair/jarvis",
       "homepage": "https://barissencan.com/jarvis/",
-      "stars": 2519,
-      "forks": 474,
-      "watchers": 2519,
+      "stars": 2522,
+      "forks": 476,
+      "watchers": 2522,
       "language": "Python",
       "topics": [
         "ai",
@@ -2021,48 +2064,8 @@
         "url": "https://github.com/isair"
       },
       "createdAt": "2025-08-19T18:27:53Z",
-      "updatedAt": "2026-12-23T06:11:02Z",
-      "firstSeenAt": "2026-12-23T15:30:28.103Z",
-      "isNew": true,
-      "existing": false
-    },
-    {
-      "id": "gh-topic-1296471449",
-      "repoId": 1296471449,
-      "fullName": "ShenSeanChen/waku-agent",
-      "name": "waku-agent",
-      "description": "Waku Agent is an open-source AI agent harness you own: loop, memory, evals, and an always-on layer (event inbox, timers, approvals, outbox), in code that stays readable.",
-      "url": "https://github.com/ShenSeanChen/waku-agent",
-      "homepage": "https://waku.one/gh",
-      "stars": 2513,
-      "forks": 498,
-      "watchers": 2513,
-      "language": "Python",
-      "topics": [
-        "agent-framework",
-        "agent-harness",
-        "ai-agent",
-        "ai-assistant",
-        "always-on-agent",
-        "claude",
-        "evals",
-        "llm",
-        "llmops",
-        "local-first",
-        "openai",
-        "personal-assistant",
-        "python",
-        "slack-bot",
-        "sqlite"
-      ],
-      "owner": {
-        "login": "ShenSeanChen",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/33162434?v=4",
-        "url": "https://github.com/ShenSeanChen"
-      },
-      "createdAt": "2026-07-10T12:20:50Z",
-      "updatedAt": "2026-12-23T11:58:41Z",
-      "firstSeenAt": "2026-12-23T15:30:28.103Z",
+      "updatedAt": "2026-12-24T12:59:41Z",
+      "firstSeenAt": "2026-12-24T15:24:54.661Z",
       "isNew": true,
       "existing": false
     }
