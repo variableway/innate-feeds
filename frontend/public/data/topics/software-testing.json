@@ -1,10 +1,55 @@
 {
   "topic": "software-testing",
-  "fetchedAt": "2026-12-24T15:29:13.266Z",
+  "fetchedAt": "2026-12-25T15:32:35.520Z",
   "count": 50,
   "newCount": 44,
   "existingCount": 6,
   "items": [
+    {
+      "id": "gh-topic-1468649172",
+      "repoId": 1468649172,
+      "fullName": "DeadInternetStudios/100x-engineer-skill",
+      "name": "100x-engineer-skill",
+      "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
+      "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+      "homepage": null,
+      "stars": 9834,
+      "forks": 632,
+      "watchers": 9834,
+      "language": "JavaScript",
+      "topics": [
+        "agent-skill",
+        "agent-tools",
+        "agentic-engineering",
+        "ai-agent-skills",
+        "ai-code-review",
+        "ai-skills",
+        "claude-code-plugins",
+        "codex-skill",
+        "cursor-ai",
+        "devin",
+        "dsh-plugin",
+        "formal-methods",
+        "formal-verification",
+        "model-checking",
+        "mutation-testing",
+        "property-based-testing",
+        "qwen-code",
+        "skill-library",
+        "software-testing",
+        "verification"
+      ],
+      "owner": {
+        "login": "DeadInternetStudios",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/132347856?v=4",
+        "url": "https://github.com/DeadInternetStudios"
+      },
+      "createdAt": "2026-11-23T11:06:07Z",
+      "updatedAt": "2026-12-25T15:27:18Z",
+      "firstSeenAt": "2026-12-25T15:32:35.520Z",
+      "isNew": true,
+      "existing": false
+    },
     {
       "id": "gh-topic-29977860",
       "repoId": 29977860,
@@ -14,7 +59,7 @@
       "url": "https://github.com/atinfo/awesome-test-automation",
       "homepage": "https://testomat.io",
       "stars": 7247,
-      "forks": 1603,
+      "forks": 1602,
       "watchers": 7247,
       "language": null,
       "topics": [
@@ -46,7 +91,7 @@
       },
       "createdAt": "2015-01-28T16:56:00Z",
       "updatedAt": "2026-12-23T14:21:09Z",
-      "firstSeenAt": "2026-12-24T15:29:13.266Z",
+      "firstSeenAt": "2026-12-25T15:32:35.520Z",
       "isNew": true,
       "existing": false
     },
@@ -82,7 +127,7 @@
       },
       "createdAt": "2020-03-24T09:07:10Z",
       "updatedAt": "2026-12-24T10:27:30Z",
-      "firstSeenAt": "2026-12-24T15:29:13.266Z",
+      "firstSeenAt": "2026-12-25T15:32:35.520Z",
       "isNew": true,
       "existing": false
     },
@@ -117,7 +162,7 @@
       },
       "createdAt": "2014-05-12T19:59:04Z",
       "updatedAt": "2026-12-22T22:36:04Z",
-      "firstSeenAt": "2026-12-24T15:29:13.266Z",
+      "firstSeenAt": "2026-12-25T15:32:35.520Z",
       "isNew": true,
       "existing": false
     },
@@ -129,9 +174,9 @@
       "description": ":books: The starting point of your career as a Software Quality Assurance Engineer | Quality Automation Engineer :books:",
       "url": "https://github.com/fityanos/awesome-quality-assurance-roadmap",
       "homepage": null,
-      "stars": 2223,
+      "stars": 2222,
       "forks": 363,
-      "watchers": 2223,
+      "watchers": 2222,
       "language": null,
       "topics": [
         "api-testing",
@@ -152,8 +197,8 @@
         "url": "https://github.com/fityanos"
       },
       "createdAt": "2018-02-11T14:53:01Z",
-      "updatedAt": "2026-12-24T13:39:47Z",
-      "firstSeenAt": "2026-12-24T15:29:13.266Z",
+      "updatedAt": "2026-12-25T15:08:20Z",
+      "firstSeenAt": "2026-12-25T15:32:35.520Z",
       "isNew": true,
       "existing": false
     },
@@ -165,9 +210,9 @@
       "description": "A curated list of awesome learning resources for a Software Test Automation Engineer ",
       "url": "https://github.com/mfaisalkhatri/awesome-learning",
       "homepage": null,
-      "stars": 1309,
-      "forks": 290,
-      "watchers": 1309,
+      "stars": 1308,
+      "forks": 291,
+      "watchers": 1308,
       "language": null,
       "topics": [
         "awesome",
@@ -196,8 +241,8 @@
         "url": "https://github.com/mfaisalkhatri"
       },
       "createdAt": "2023-01-17T14:35:55Z",
-      "updatedAt": "2026-12-22T18:00:17Z",
-      "firstSeenAt": "2026-12-24T15:29:13.266Z",
+      "updatedAt": "2026-12-25T05:01:46Z",
+      "firstSeenAt": "2026-12-25T15:32:35.520Z",
       "isNew": true,
       "existing": false
     },
@@ -209,9 +254,9 @@
       "description": "Hercules is the world’s first open-source testing agent, enabling UI, API, Security, Accessibility, and Visual validations – all without code or maintenance. Automate testing effortlessly and let Hercules handle the heavy lifting! ⚡",
       "url": "https://github.com/test-zeus-ai/testzeus-hercules",
       "homepage": "https://testzeus.com/hercules",
-      "stars": 1295,
-      "forks": 223,
-      "watchers": 1295,
+      "stars": 1297,
+      "forks": 225,
+      "watchers": 1297,
       "language": "Python",
       "topics": [
         "agent",
@@ -239,8 +284,8 @@
         "url": "https://github.com/test-zeus-ai"
       },
       "createdAt": "2024-11-14T21:19:10Z",
-      "updatedAt": "2026-12-24T14:41:49Z",
-      "firstSeenAt": "2026-12-24T15:29:13.266Z",
+      "updatedAt": "2026-12-25T06:47:11Z",
+      "firstSeenAt": "2026-12-25T15:32:35.520Z",
       "isNew": true,
       "existing": true
     },
@@ -278,7 +323,7 @@
       },
       "createdAt": "2026-07-09T13:28:47Z",
       "updatedAt": "2026-12-17T16:55:05Z",
-      "firstSeenAt": "2026-12-24T15:29:13.266Z",
+      "firstSeenAt": "2026-12-25T15:32:35.520Z",
       "isNew": true,
       "existing": false
     },
@@ -322,7 +367,7 @@
       },
       "createdAt": "2026-07-09T13:31:39Z",
       "updatedAt": "2026-12-23T01:47:07Z",
-      "firstSeenAt": "2026-12-24T15:29:13.266Z",
+      "firstSeenAt": "2026-12-25T15:32:35.520Z",
       "isNew": true,
       "existing": false
     },
@@ -361,7 +406,7 @@
       },
       "createdAt": "2026-07-27T05:03:11Z",
       "updatedAt": "2026-12-24T04:38:38Z",
-      "firstSeenAt": "2026-12-24T15:29:13.266Z",
+      "firstSeenAt": "2026-12-25T15:32:35.520Z",
       "isNew": true,
       "existing": false
     },
@@ -391,7 +436,7 @@
       },
       "createdAt": "2023-10-20T08:56:20Z",
       "updatedAt": "2026-12-01T02:52:37Z",
-      "firstSeenAt": "2026-12-24T15:29:13.266Z",
+      "firstSeenAt": "2026-12-25T15:32:35.520Z",
       "isNew": true,
       "existing": true
     },
@@ -431,8 +476,8 @@
         "url": "https://github.com/mfaisalkhatri"
       },
       "createdAt": "2017-09-23T07:53:24Z",
-      "updatedAt": "2026-12-12T09:08:54Z",
-      "firstSeenAt": "2026-12-24T15:29:13.266Z",
+      "updatedAt": "2026-12-25T02:23:44Z",
+      "firstSeenAt": "2026-12-25T15:32:35.520Z",
       "isNew": true,
       "existing": false
     },
@@ -444,9 +489,9 @@
       "description": "A curated list of awesome online courses and tutorials on software testing, test automation and more...",
       "url": "https://github.com/upgundecha/awesome-testing-courses",
       "homepage": "https://unmesh.dev/awesome-testing-courses/",
-      "stars": 488,
+      "stars": 489,
       "forks": 117,
-      "watchers": 488,
+      "watchers": 489,
       "language": "HTML",
       "topics": [
         "awesome",
@@ -462,8 +507,8 @@
         "url": "https://github.com/upgundecha"
       },
       "createdAt": "2020-04-08T13:35:07Z",
-      "updatedAt": "2026-11-25T23:19:18Z",
-      "firstSeenAt": "2026-12-24T15:29:13.266Z",
+      "updatedAt": "2026-12-25T03:50:47Z",
+      "firstSeenAt": "2026-12-25T15:32:35.520Z",
       "isNew": true,
       "existing": false
     },
@@ -508,7 +553,7 @@
       },
       "createdAt": "2022-08-04T18:47:21Z",
       "updatedAt": "2026-12-12T09:26:35Z",
-      "firstSeenAt": "2026-12-24T15:29:13.266Z",
+      "firstSeenAt": "2026-12-25T15:32:35.520Z",
       "isNew": true,
       "existing": false
     },
@@ -541,7 +586,7 @@
       },
       "createdAt": "2017-02-14T08:53:53Z",
       "updatedAt": "2026-11-28T04:05:08Z",
-      "firstSeenAt": "2026-12-24T15:29:13.266Z",
+      "firstSeenAt": "2026-12-25T15:32:35.520Z",
       "isNew": true,
       "existing": true
     },
@@ -582,7 +627,7 @@
       },
       "createdAt": "2022-12-23T02:30:23Z",
       "updatedAt": "2026-12-22T03:02:08Z",
-      "firstSeenAt": "2026-12-24T15:29:13.266Z",
+      "firstSeenAt": "2026-12-25T15:32:35.520Z",
       "isNew": true,
       "existing": false
     },
@@ -594,9 +639,9 @@
       "description": "50 QA and test-automation skills for Claude Code, Codex, Cursor, and any Agent Skills Standard runtime.",
       "url": "https://github.com/petrkindlmann/qa-skills",
       "homepage": "https://qa-skills.com",
-      "stars": 378,
+      "stars": 379,
       "forks": 59,
-      "watchers": 378,
+      "watchers": 379,
       "language": "JavaScript",
       "topics": [
         "agent-skills",
@@ -626,8 +671,8 @@
         "url": "https://github.com/petrkindlmann"
       },
       "createdAt": "2026-03-23T16:11:04Z",
-      "updatedAt": "2026-12-24T14:35:42Z",
-      "firstSeenAt": "2026-12-24T15:29:13.266Z",
+      "updatedAt": "2026-12-25T13:17:43Z",
+      "firstSeenAt": "2026-12-25T15:32:35.520Z",
       "isNew": true,
       "existing": true
     },
@@ -672,7 +717,7 @@
       },
       "createdAt": "2026-04-18T04:03:24Z",
       "updatedAt": "2026-12-22T12:35:10Z",
-      "firstSeenAt": "2026-12-24T15:29:13.266Z",
+      "firstSeenAt": "2026-12-25T15:32:35.520Z",
       "isNew": true,
       "existing": false
     },
@@ -685,7 +730,7 @@
       "url": "https://github.com/naodeng/awesome-qa-skills",
       "homepage": "https://inaodeng.com/qaskills/",
       "stars": 353,
-      "forks": 54,
+      "forks": 55,
       "watchers": 353,
       "language": "Python",
       "topics": [
@@ -715,7 +760,7 @@
       },
       "createdAt": "2026-02-04T10:12:49Z",
       "updatedAt": "2026-12-24T10:20:35Z",
-      "firstSeenAt": "2026-12-24T15:29:13.266Z",
+      "firstSeenAt": "2026-12-25T15:32:35.520Z",
       "isNew": true,
       "existing": true
     },
@@ -754,7 +799,7 @@
       },
       "createdAt": "2023-10-30T14:25:22Z",
       "updatedAt": "2026-12-19T14:57:45Z",
-      "firstSeenAt": "2026-12-24T15:29:13.266Z",
+      "firstSeenAt": "2026-12-25T15:32:35.520Z",
       "isNew": true,
       "existing": false
     },
@@ -792,7 +837,7 @@
       },
       "createdAt": "2016-12-30T12:00:40Z",
       "updatedAt": "2026-12-11T03:06:28Z",
-      "firstSeenAt": "2026-12-24T15:29:13.266Z",
+      "firstSeenAt": "2026-12-25T15:32:35.520Z",
       "isNew": true,
       "existing": false
     },
@@ -804,9 +849,9 @@
       "description": "codexqa: 11 local-first Agent Skills for Cursor, Claude Code, Codex & OpenClaw — change impact analysis, AI code review, defect scan, testcase generation, browser replay & RCA.",
       "url": "https://github.com/openqa-cn/codexqa",
       "homepage": "https://openqa.cn",
-      "stars": 307,
+      "stars": 308,
       "forks": 5,
-      "watchers": 307,
+      "watchers": 308,
       "language": "Python",
       "topics": [
         "agent-skills",
@@ -836,8 +881,8 @@
         "url": "https://github.com/openqa-cn"
       },
       "createdAt": "2026-09-05T06:21:19Z",
-      "updatedAt": "2026-12-24T05:56:20Z",
-      "firstSeenAt": "2026-12-24T15:29:13.266Z",
+      "updatedAt": "2026-12-25T02:10:31Z",
+      "firstSeenAt": "2026-12-25T15:32:35.520Z",
       "isNew": true,
       "existing": false
     },
@@ -869,7 +914,7 @@
       },
       "createdAt": "2024-06-21T20:49:59Z",
       "updatedAt": "2026-12-19T10:28:24Z",
-      "firstSeenAt": "2026-12-24T15:29:13.266Z",
+      "firstSeenAt": "2026-12-25T15:32:35.520Z",
       "isNew": true,
       "existing": false
     },
@@ -912,7 +957,7 @@
       },
       "createdAt": "2023-03-01T02:53:22Z",
       "updatedAt": "2026-11-30T19:36:14Z",
-      "firstSeenAt": "2026-12-24T15:29:13.266Z",
+      "firstSeenAt": "2026-12-25T15:32:35.520Z",
       "isNew": true,
       "existing": false
     },
@@ -939,7 +984,7 @@
       },
       "createdAt": "2020-03-25T08:11:52Z",
       "updatedAt": "2026-12-14T01:22:01Z",
-      "firstSeenAt": "2026-12-24T15:29:13.266Z",
+      "firstSeenAt": "2026-12-25T15:32:35.520Z",
       "isNew": true,
       "existing": false
     },
@@ -951,9 +996,9 @@
       "description": "A curated list of AI-powered testing tools, frameworks, and resources for QA engineers. From test generation to self-healing automation, MCP-based testing, LLM evaluation, and more.",
       "url": "https://github.com/tugkanboz/awesome-ai-testing",
       "homepage": null,
-      "stars": 234,
+      "stars": 235,
       "forks": 126,
-      "watchers": 234,
+      "watchers": 235,
       "language": null,
       "topics": [
         "ai-test-automation",
@@ -973,8 +1018,8 @@
         "url": "https://github.com/tugkanboz"
       },
       "createdAt": "2026-05-02T11:20:21Z",
-      "updatedAt": "2026-12-24T14:10:40Z",
-      "firstSeenAt": "2026-12-24T15:29:13.266Z",
+      "updatedAt": "2026-12-24T15:35:24Z",
+      "firstSeenAt": "2026-12-25T15:32:35.520Z",
       "isNew": true,
       "existing": false
     },
@@ -1006,7 +1051,7 @@
       },
       "createdAt": "2017-05-04T12:13:45Z",
       "updatedAt": "2026-11-26T13:12:41Z",
-      "firstSeenAt": "2026-12-24T15:29:13.266Z",
+      "firstSeenAt": "2026-12-25T15:32:35.520Z",
       "isNew": true,
       "existing": false
     },
@@ -1049,7 +1094,7 @@
       },
       "createdAt": "2020-05-01T11:05:44Z",
       "updatedAt": "2026-12-01T22:29:54Z",
-      "firstSeenAt": "2026-12-24T15:29:13.266Z",
+      "firstSeenAt": "2026-12-25T15:32:35.520Z",
       "isNew": true,
       "existing": true
     },
@@ -1093,7 +1138,7 @@
       },
       "createdAt": "2016-02-05T13:58:25Z",
       "updatedAt": "2026-11-29T21:57:29Z",
-      "firstSeenAt": "2026-12-24T15:29:13.266Z",
+      "firstSeenAt": "2026-12-25T15:32:35.520Z",
       "isNew": true,
       "existing": false
     },
@@ -1128,7 +1173,7 @@
       },
       "createdAt": "2026-09-02T03:09:44Z",
       "updatedAt": "2026-12-19T02:30:16Z",
-      "firstSeenAt": "2026-12-24T15:29:13.266Z",
+      "firstSeenAt": "2026-12-25T15:32:35.520Z",
       "isNew": true,
       "existing": false
     },
@@ -1163,7 +1208,7 @@
       },
       "createdAt": "2020-11-03T13:09:22Z",
       "updatedAt": "2026-10-20T19:07:06Z",
-      "firstSeenAt": "2026-12-24T15:29:13.266Z",
+      "firstSeenAt": "2026-12-25T15:32:35.520Z",
       "isNew": true,
       "existing": false
     },
@@ -1204,7 +1249,7 @@
       },
       "createdAt": "2026-01-24T04:56:55Z",
       "updatedAt": "2026-12-20T11:06:42Z",
-      "firstSeenAt": "2026-12-24T15:29:13.266Z",
+      "firstSeenAt": "2026-12-25T15:32:35.520Z",
       "isNew": true,
       "existing": false
     },
@@ -1237,7 +1282,7 @@
       },
       "createdAt": "2025-04-12T11:20:26Z",
       "updatedAt": "2026-10-03T00:59:28Z",
-      "firstSeenAt": "2026-12-24T15:29:13.266Z",
+      "firstSeenAt": "2026-12-25T15:32:35.520Z",
       "isNew": true,
       "existing": false
     },
@@ -1269,7 +1314,7 @@
       },
       "createdAt": "2022-12-10T12:05:18Z",
       "updatedAt": "2026-11-08T17:26:24Z",
-      "firstSeenAt": "2026-12-24T15:29:13.266Z",
+      "firstSeenAt": "2026-12-25T15:32:35.520Z",
       "isNew": true,
       "existing": false
     },
@@ -1314,7 +1359,7 @@
       },
       "createdAt": "2024-02-26T06:54:08Z",
       "updatedAt": "2026-12-23T08:50:29Z",
-      "firstSeenAt": "2026-12-24T15:29:13.266Z",
+      "firstSeenAt": "2026-12-25T15:32:35.520Z",
       "isNew": true,
       "existing": false
     },
@@ -1350,7 +1395,7 @@
       },
       "createdAt": "2022-02-16T16:41:14Z",
       "updatedAt": "2026-11-15T15:36:38Z",
-      "firstSeenAt": "2026-12-24T15:29:13.266Z",
+      "firstSeenAt": "2026-12-25T15:32:35.520Z",
       "isNew": true,
       "existing": false
     },
@@ -1395,7 +1440,7 @@
       },
       "createdAt": "2013-01-05T23:51:38Z",
       "updatedAt": "2026-12-20T04:18:36Z",
-      "firstSeenAt": "2026-12-24T15:29:13.266Z",
+      "firstSeenAt": "2026-12-25T15:32:35.520Z",
       "isNew": true,
       "existing": false
     },
@@ -1424,7 +1469,7 @@
       },
       "createdAt": "2015-04-21T19:23:06Z",
       "updatedAt": "2026-11-23T05:52:04Z",
-      "firstSeenAt": "2026-12-24T15:29:13.266Z",
+      "firstSeenAt": "2026-12-25T15:32:35.520Z",
       "isNew": true,
       "existing": false
     },
@@ -1456,7 +1501,7 @@
       },
       "createdAt": "2024-12-13T11:11:04Z",
       "updatedAt": "2026-12-21T07:27:41Z",
-      "firstSeenAt": "2026-12-24T15:29:13.266Z",
+      "firstSeenAt": "2026-12-25T15:32:35.520Z",
       "isNew": true,
       "existing": false
     },
@@ -1493,7 +1538,43 @@
       },
       "createdAt": "2018-12-25T12:11:23Z",
       "updatedAt": "2026-11-28T14:27:55Z",
-      "firstSeenAt": "2026-12-24T15:29:13.266Z",
+      "firstSeenAt": "2026-12-25T15:32:35.520Z",
+      "isNew": true,
+      "existing": false
+    },
+    {
+      "id": "gh-topic-971815977",
+      "repoId": 971815977,
+      "fullName": "Hazrat-Ali9/Software-Engineering-at-University",
+      "name": "Software-Engineering-at-University",
+      "description": "🐲 University-level Software 🐳 Engineering courses 🦁 theory to practical 🍅 implementation this 🫑 repo bridges the 🍔 gap between academia 🚂 and real-world 🚞 development Software 🚒 Development Life Cycle Agile 🚞 UML Design Patterns 🚘 Testing and Maintenance 🚁 notes assignments studies ✈ and project templates analysis software design team🚤",
+      "url": "https://github.com/Hazrat-Ali9/Software-Engineering-at-University",
+      "homepage": "https://github.com/Hazrat-Ali9/Software-Engineering-at-University",
+      "stars": 100,
+      "forks": 0,
+      "watchers": 100,
+      "language": null,
+      "topics": [
+        "programming",
+        "python",
+        "software",
+        "software-development",
+        "software-engineer",
+        "software-engineering",
+        "software-testing",
+        "testing",
+        "university",
+        "university-course",
+        "university-project"
+      ],
+      "owner": {
+        "login": "Hazrat-Ali9",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/122374893?v=4",
+        "url": "https://github.com/Hazrat-Ali9"
+      },
+      "createdAt": "2025-04-24T05:23:04Z",
+      "updatedAt": "2026-12-25T13:10:39Z",
+      "firstSeenAt": "2026-12-25T15:32:35.520Z",
       "isNew": true,
       "existing": false
     },
@@ -1525,43 +1606,41 @@
       },
       "createdAt": "2021-06-28T16:12:38Z",
       "updatedAt": "2026-10-24T18:09:45Z",
-      "firstSeenAt": "2026-12-24T15:29:13.266Z",
+      "firstSeenAt": "2026-12-25T15:32:35.520Z",
       "isNew": true,
       "existing": false
     },
     {
-      "id": "gh-topic-971815977",
-      "repoId": 971815977,
-      "fullName": "Hazrat-Ali9/Software-Engineering-at-University",
-      "name": "Software-Engineering-at-University",
-      "description": "🐲 University-level Software 🐳 Engineering courses 🦁 theory to practical 🍅 implementation this 🫑 repo bridges the 🍔 gap between academia 🚂 and real-world 🚞 development Software 🚒 Development Life Cycle Agile 🚞 UML Design Patterns 🚘 Testing and Maintenance 🚁 notes assignments studies ✈ and project templates analysis software design team🚤",
-      "url": "https://github.com/Hazrat-Ali9/Software-Engineering-at-University",
-      "homepage": "https://github.com/Hazrat-Ali9/Software-Engineering-at-University",
-      "stars": 96,
+      "id": "gh-topic-898254118",
+      "repoId": 898254118,
+      "fullName": "Hazrat-Ali9/Software-Engineering",
+      "name": "Software-Engineering",
+      "description": "✈ Software 🤡 Engineering 👹 Ideal 🚁students ⚽ aspiring ⚾ engineers 🚂 and professionals 🥎 Core concepts 🚀 SDLC Design 🏀 Patterns 🚟 OOP Testing 🏐 DevOps 📘 Covers 🎳 Agile 🏈 Scrum 🚢 Clean 🎮 Version 🏡 Control 🏫 Architecture 🍑 Includes real 🚞 world diagrams 🦁 and best 🏦 practices 🏨 project 🐬 design and 🦁 professional development 🐧",
+      "url": "https://github.com/Hazrat-Ali9/Software-Engineering",
+      "homepage": "https://github.com/Hazrat-Ali9/Software-Engineering",
+      "stars": 98,
       "forks": 0,
-      "watchers": 96,
-      "language": null,
+      "watchers": 98,
+      "language": "JavaScript",
       "topics": [
+        "engine",
+        "engineering",
+        "javascript",
+        "oop",
         "programming",
-        "python",
         "software",
         "software-development",
-        "software-engineer",
         "software-engineering",
-        "software-testing",
-        "testing",
-        "university",
-        "university-course",
-        "university-project"
+        "software-testing"
       ],
       "owner": {
         "login": "Hazrat-Ali9",
         "avatarUrl": "https://avatars.githubusercontent.com/u/122374893?v=4",
         "url": "https://github.com/Hazrat-Ali9"
       },
-      "createdAt": "2025-04-24T05:23:04Z",
-      "updatedAt": "2026-12-18T14:21:02Z",
-      "firstSeenAt": "2026-12-24T15:29:13.266Z",
+      "createdAt": "2024-12-04T04:13:47Z",
+      "updatedAt": "2026-12-25T13:11:26Z",
+      "firstSeenAt": "2026-12-25T15:32:35.520Z",
       "isNew": true,
       "existing": false
     },
@@ -1593,41 +1672,42 @@
       },
       "createdAt": "2017-09-01T08:50:32Z",
       "updatedAt": "2026-03-23T13:31:41Z",
-      "firstSeenAt": "2026-12-24T15:29:13.266Z",
+      "firstSeenAt": "2026-12-25T15:32:35.520Z",
       "isNew": true,
       "existing": false
     },
     {
-      "id": "gh-topic-898254118",
-      "repoId": 898254118,
-      "fullName": "Hazrat-Ali9/Software-Engineering",
-      "name": "Software-Engineering",
-      "description": "✈ Software 🤡 Engineering 👹 Ideal 🚁students ⚽ aspiring ⚾ engineers 🚂 and professionals 🥎 Core concepts 🚀 SDLC Design 🏀 Patterns 🚟 OOP Testing 🏐 DevOps 📘 Covers 🎳 Agile 🏈 Scrum 🚢 Clean 🎮 Version 🏡 Control 🏫 Architecture 🍑 Includes real 🚞 world diagrams 🦁 and best 🏦 practices 🏨 project 🐬 design and 🦁 professional development 🐧",
-      "url": "https://github.com/Hazrat-Ali9/Software-Engineering",
-      "homepage": "https://github.com/Hazrat-Ali9/Software-Engineering",
-      "stars": 94,
+      "id": "gh-topic-967048024",
+      "repoId": 967048024,
+      "fullName": "Hazrat-Ali9/Software-Development-by-Microsoft",
+      "name": "Software-Development-by-Microsoft",
+      "description": "🚢 Microsoft’s software development ✈  principles tools and 🚁  technologies Perfect for 🛸 developers aiming to 🚀 learn build and scale 🛼 world-class software 🚞 NET C# Azure Visual Studio 🚒 and DevOps best 🏟 practices Includes project 🏟 templates clean architecture 🏘 patterns CI/CD workflows  Guides 🕍 on Agile development testing debugging",
+      "url": "https://github.com/Hazrat-Ali9/Software-Development-by-Microsoft",
+      "homepage": "https://github.com/Hazrat-Ali9/Software-Development-by-Microsoft",
+      "stars": 92,
       "forks": 0,
-      "watchers": 94,
-      "language": "JavaScript",
+      "watchers": 92,
+      "language": "Python",
       "topics": [
-        "engine",
-        "engineering",
+        "dart",
         "javascript",
-        "oop",
+        "microsoft",
         "programming",
-        "software",
+        "python",
+        "react",
         "software-development",
         "software-engineering",
-        "software-testing"
+        "software-testing",
+        "zip"
       ],
       "owner": {
         "login": "Hazrat-Ali9",
         "avatarUrl": "https://avatars.githubusercontent.com/u/122374893?v=4",
         "url": "https://github.com/Hazrat-Ali9"
       },
-      "createdAt": "2024-12-04T04:13:47Z",
-      "updatedAt": "2026-12-18T14:21:42Z",
-      "firstSeenAt": "2026-12-24T15:29:13.266Z",
+      "createdAt": "2025-04-15T21:07:27Z",
+      "updatedAt": "2026-12-25T13:14:24Z",
+      "firstSeenAt": "2026-12-25T15:32:35.520Z",
       "isNew": true,
       "existing": false
     },
@@ -1657,7 +1737,7 @@
       },
       "createdAt": "2023-10-21T21:14:37Z",
       "updatedAt": "2026-11-10T03:02:30Z",
-      "firstSeenAt": "2026-12-24T15:29:13.266Z",
+      "firstSeenAt": "2026-12-25T15:32:35.520Z",
       "isNew": true,
       "existing": false
     },
@@ -1687,42 +1767,7 @@
       },
       "createdAt": "2016-11-16T05:50:22Z",
       "updatedAt": "2026-04-08T16:41:27Z",
-      "firstSeenAt": "2026-12-24T15:29:13.266Z",
-      "isNew": true,
-      "existing": false
-    },
-    {
-      "id": "gh-topic-967048024",
-      "repoId": 967048024,
-      "fullName": "Hazrat-Ali9/Software-Development-by-Microsoft",
-      "name": "Software-Development-by-Microsoft",
-      "description": "🚢 Microsoft’s software development ✈  principles tools and 🚁  technologies Perfect for 🛸 developers aiming to 🚀 learn build and scale 🛼 world-class software 🚞 NET C# Azure Visual Studio 🚒 and DevOps best 🏟 practices Includes project 🏟 templates clean architecture 🏘 patterns CI/CD workflows  Guides 🕍 on Agile development testing debugging",
-      "url": "https://github.com/Hazrat-Ali9/Software-Development-by-Microsoft",
-      "homepage": "https://github.com/Hazrat-Ali9/Software-Development-by-Microsoft",
-      "stars": 88,
-      "forks": 0,
-      "watchers": 88,
-      "language": "Python",
-      "topics": [
-        "dart",
-        "javascript",
-        "microsoft",
-        "programming",
-        "python",
-        "react",
-        "software-development",
-        "software-engineering",
-        "software-testing",
-        "zip"
-      ],
-      "owner": {
-        "login": "Hazrat-Ali9",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/122374893?v=4",
-        "url": "https://github.com/Hazrat-Ali9"
-      },
-      "createdAt": "2025-04-15T21:07:27Z",
-      "updatedAt": "2026-12-18T14:24:59Z",
-      "firstSeenAt": "2026-12-24T15:29:13.266Z",
+      "firstSeenAt": "2026-12-25T15:32:35.520Z",
       "isNew": true,
       "existing": false
     },
@@ -1756,7 +1801,7 @@
       },
       "createdAt": "2021-01-01T17:21:14Z",
       "updatedAt": "2025-12-18T22:40:49Z",
-      "firstSeenAt": "2026-12-24T15:29:13.266Z",
+      "firstSeenAt": "2026-12-25T15:32:35.520Z",
       "isNew": true,
       "existing": false
     },
@@ -1800,7 +1845,7 @@
       },
       "createdAt": "2023-12-24T07:00:36Z",
       "updatedAt": "2026-12-12T05:07:39Z",
-      "firstSeenAt": "2026-12-24T15:29:13.266Z",
+      "firstSeenAt": "2026-12-25T15:32:35.520Z",
       "isNew": true,
       "existing": false
     },
@@ -1835,36 +1880,7 @@
       },
       "createdAt": "2018-04-25T14:45:17Z",
       "updatedAt": "2026-07-22T03:57:42Z",
-      "firstSeenAt": "2026-12-24T15:29:13.266Z",
-      "isNew": true,
-      "existing": false
-    },
-    {
-      "id": "gh-topic-89195522",
-      "repoId": 89195522,
-      "fullName": "ckenst/testing-guides",
-      "name": "testing-guides",
-      "description": "A set of guides and catalogs to help test software",
-      "url": "https://github.com/ckenst/testing-guides",
-      "homepage": "https://guides.kenst.com",
-      "stars": 75,
-      "forks": 16,
-      "watchers": 75,
-      "language": null,
-      "topics": [
-        "boundary-conditions",
-        "catalog",
-        "software-testing",
-        "testing"
-      ],
-      "owner": {
-        "login": "ckenst",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/6896787?v=4",
-        "url": "https://github.com/ckenst"
-      },
-      "createdAt": "2017-04-24T03:49:29Z",
-      "updatedAt": "2026-09-13T16:13:42Z",
-      "firstSeenAt": "2026-12-24T15:29:13.266Z",
+      "firstSeenAt": "2026-12-25T15:32:35.520Z",
       "isNew": true,
       "existing": false
     }
