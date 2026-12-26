@@ -1,6 +1,6 @@
 {
   "topic": "transformer",
-  "fetchedAt": "2026-12-25T15:27:53.981Z",
+  "fetchedAt": "2026-12-26T14:40:08.089Z",
   "count": 50,
   "newCount": 42,
   "existingCount": 8,
@@ -13,9 +13,9 @@
       "description": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. ",
       "url": "https://github.com/huggingface/transformers",
       "homepage": "https://huggingface.co/transformers",
-      "stars": 170277,
-      "forks": 35603,
-      "watchers": 170277,
+      "stars": 170328,
+      "forks": 35605,
+      "watchers": 170328,
       "language": "Python",
       "topics": [
         "audio",
@@ -44,8 +44,8 @@
         "url": "https://github.com/huggingface"
       },
       "createdAt": "2018-10-29T13:56:00Z",
-      "updatedAt": "2026-12-25T14:31:44Z",
-      "firstSeenAt": "2026-12-25T15:27:53.981Z",
+      "updatedAt": "2026-12-26T14:33:53Z",
+      "firstSeenAt": "2026-12-26T14:40:08.089Z",
       "isNew": true,
       "existing": true
     },
@@ -57,9 +57,9 @@
       "description": "A high-throughput and memory-efficient inference and serving engine for LLMs",
       "url": "https://github.com/vllm-project/vllm",
       "homepage": "https://vllm.ai",
-      "stars": 99571,
-      "forks": 26810,
-      "watchers": 99571,
+      "stars": 99631,
+      "forks": 26843,
+      "watchers": 99631,
       "language": "Python",
       "topics": [
         "amd",
@@ -89,8 +89,8 @@
         "url": "https://github.com/vllm-project"
       },
       "createdAt": "2023-02-09T11:23:20Z",
-      "updatedAt": "2026-12-25T15:06:02Z",
-      "firstSeenAt": "2026-12-25T15:27:53.981Z",
+      "updatedAt": "2026-12-26T14:32:13Z",
+      "firstSeenAt": "2026-12-26T14:40:08.089Z",
       "isNew": true,
       "existing": true
     },
@@ -102,9 +102,9 @@
       "description": "🧑‍🏫 60+ Implementations/tutorials of deep learning papers with side-by-side notes 📝; including transformers (original, xl, switch, feedback, vit, ...), optimizers (adam, adabelief, sophia, ...), gans(cyclegan, stylegan2, ...), 🎮 reinforcement learning (ppo, dqn), capsnet, distillation, ... 🧠",
       "url": "https://github.com/labmlai/annotated_deep_learning_paper_implementations",
       "homepage": "https://nn.labml.ai",
-      "stars": 67865,
-      "forks": 6756,
-      "watchers": 67865,
+      "stars": 67870,
+      "forks": 6755,
+      "watchers": 67870,
       "language": "Python",
       "topics": [
         "attention",
@@ -127,8 +127,8 @@
         "url": "https://github.com/labmlai"
       },
       "createdAt": "2020-08-25T02:29:34Z",
-      "updatedAt": "2026-12-25T14:00:39Z",
-      "firstSeenAt": "2026-12-25T15:27:53.981Z",
+      "updatedAt": "2026-12-26T13:01:19Z",
+      "firstSeenAt": "2026-12-26T14:40:08.089Z",
       "isNew": true,
       "existing": false
     },
@@ -140,9 +140,9 @@
       "description": "Port of OpenAI's Whisper model in C/C++",
       "url": "https://github.com/ggml-org/whisper.cpp",
       "homepage": null,
-      "stars": 56444,
-      "forks": 6452,
-      "watchers": 56444,
+      "stars": 56475,
+      "forks": 6461,
+      "watchers": 56475,
       "language": "C++",
       "topics": [
         "inference",
@@ -158,8 +158,8 @@
         "url": "https://github.com/ggml-org"
       },
       "createdAt": "2022-09-25T18:26:37Z",
-      "updatedAt": "2026-12-25T14:39:51Z",
-      "firstSeenAt": "2026-12-25T15:27:53.981Z",
+      "updatedAt": "2026-12-26T13:49:49Z",
+      "firstSeenAt": "2026-12-26T14:40:08.089Z",
       "isNew": true,
       "existing": false
     },
@@ -171,9 +171,9 @@
       "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
       "url": "https://github.com/p-e-w/heretic",
       "homepage": "https://heretic-project.org",
-      "stars": 49896,
-      "forks": 11371,
-      "watchers": 49896,
+      "stars": 49977,
+      "forks": 11416,
+      "watchers": 49977,
       "language": "Python",
       "topics": [
         "abliteration",
@@ -190,8 +190,8 @@
         "url": "https://github.com/p-e-w"
       },
       "createdAt": "2025-09-21T05:46:16Z",
-      "updatedAt": "2026-12-25T15:26:51Z",
-      "firstSeenAt": "2026-12-25T15:27:53.981Z",
+      "updatedAt": "2026-12-26T14:36:47Z",
+      "firstSeenAt": "2026-12-26T14:40:08.089Z",
       "isNew": true,
       "existing": true
     },
@@ -203,9 +203,9 @@
       "description": "SGLang is a high-performance serving framework for large language models and multimodal models.",
       "url": "https://github.com/sgl-project/sglang",
       "homepage": "https://sglang.io",
-      "stars": 40204,
-      "forks": 11975,
-      "watchers": 40204,
+      "stars": 40223,
+      "forks": 12011,
+      "watchers": 40223,
       "language": "Python",
       "topics": [
         "attention",
@@ -233,8 +233,8 @@
         "url": "https://github.com/sgl-project"
       },
       "createdAt": "2024-01-08T04:15:52Z",
-      "updatedAt": "2026-12-25T15:02:07Z",
-      "firstSeenAt": "2026-12-25T15:27:53.981Z",
+      "updatedAt": "2026-12-26T14:11:27Z",
+      "firstSeenAt": "2026-12-26T14:40:08.089Z",
       "isNew": true,
       "existing": false
     },
@@ -246,9 +246,9 @@
       "description": "SOTA Open Source TTS",
       "url": "https://github.com/fishaudio/fish-speech",
       "homepage": "https://speech.fish.audio",
-      "stars": 34344,
-      "forks": 3006,
-      "watchers": 34344,
+      "stars": 34358,
+      "forks": 3009,
+      "watchers": 34358,
       "language": "Python",
       "topics": [
         "llama",
@@ -265,8 +265,8 @@
         "url": "https://github.com/fishaudio"
       },
       "createdAt": "2023-10-10T03:16:51Z",
-      "updatedAt": "2026-12-25T15:13:12Z",
-      "firstSeenAt": "2026-12-25T15:27:53.981Z",
+      "updatedAt": "2026-12-26T12:34:20Z",
+      "firstSeenAt": "2026-12-26T14:40:08.089Z",
       "isNew": true,
       "existing": false
     },
@@ -278,9 +278,9 @@
       "description": "OpenMMLab Detection Toolbox and Benchmark",
       "url": "https://github.com/open-mmlab/mmdetection",
       "homepage": "https://mmdetection.readthedocs.io",
-      "stars": 33074,
-      "forks": 9817,
-      "watchers": 33074,
+      "stars": 33071,
+      "forks": 9816,
+      "watchers": 33071,
       "language": "Python",
       "topics": [
         "cascade-rcnn",
@@ -310,8 +310,8 @@
         "url": "https://github.com/open-mmlab"
       },
       "createdAt": "2018-08-22T07:06:06Z",
-      "updatedAt": "2026-12-25T08:20:35Z",
-      "firstSeenAt": "2026-12-25T15:27:53.981Z",
+      "updatedAt": "2026-12-26T11:29:31Z",
+      "firstSeenAt": "2026-12-26T14:40:08.089Z",
       "isNew": true,
       "existing": false
     },
@@ -323,9 +323,9 @@
       "description": "Faster Whisper transcription with CTranslate2",
       "url": "https://github.com/SYSTRAN/faster-whisper",
       "homepage": null,
-      "stars": 27800,
-      "forks": 2458,
-      "watchers": 27800,
+      "stars": 27827,
+      "forks": 2467,
+      "watchers": 27827,
       "language": "Python",
       "topics": [
         "deep-learning",
@@ -343,8 +343,8 @@
         "url": "https://github.com/SYSTRAN"
       },
       "createdAt": "2023-02-11T09:17:27Z",
-      "updatedAt": "2026-12-25T14:40:30Z",
-      "firstSeenAt": "2026-12-25T15:27:53.981Z",
+      "updatedAt": "2026-12-26T13:50:40Z",
+      "firstSeenAt": "2026-12-26T14:40:08.089Z",
       "isNew": true,
       "existing": false
     },
@@ -356,9 +356,9 @@
       "description": "🏆 A ranked list of awesome machine learning Python libraries. Updated weekly.",
       "url": "https://github.com/lukasmasuch/best-of-ml-python",
       "homepage": "https://ml-python.best-of.org",
-      "stars": 23892,
+      "stars": 23893,
       "forks": 3150,
-      "watchers": 23892,
+      "watchers": 23893,
       "language": null,
       "topics": [
         "automl",
@@ -387,8 +387,8 @@
         "url": "https://github.com/lukasmasuch"
       },
       "createdAt": "2020-11-29T19:41:36Z",
-      "updatedAt": "2026-12-25T05:54:59Z",
-      "firstSeenAt": "2026-12-25T15:27:53.981Z",
+      "updatedAt": "2026-12-26T02:09:00Z",
+      "firstSeenAt": "2026-12-26T14:40:08.089Z",
       "isNew": true,
       "existing": false
     },
@@ -400,9 +400,9 @@
       "description": "CVPR 2026 论文和开源项目合集",
       "url": "https://github.com/amusi/CVPR2026-Papers-with-Code",
       "homepage": null,
-      "stars": 22992,
-      "forks": 2776,
-      "watchers": 22992,
+      "stars": 22994,
+      "forks": 2775,
+      "watchers": 22994,
       "language": null,
       "topics": [
         "computer-vision",
@@ -432,8 +432,8 @@
         "url": "https://github.com/amusi"
       },
       "createdAt": "2020-02-26T06:04:25Z",
-      "updatedAt": "2026-12-25T10:37:33Z",
-      "firstSeenAt": "2026-12-25T15:27:53.981Z",
+      "updatedAt": "2026-12-26T11:10:34Z",
+      "firstSeenAt": "2026-12-26T14:40:08.089Z",
       "isNew": true,
       "existing": false
     },
@@ -446,7 +446,7 @@
       "url": "https://github.com/nndl/nndl",
       "homepage": "https://nndl.ai/",
       "stars": 19722,
-      "forks": 3695,
+      "forks": 3694,
       "watchers": 19722,
       "language": null,
       "topics": [
@@ -465,7 +465,7 @@
       },
       "createdAt": "2016-09-06T08:09:06Z",
       "updatedAt": "2026-12-25T12:38:49Z",
-      "firstSeenAt": "2026-12-25T15:27:53.981Z",
+      "firstSeenAt": "2026-12-26T14:40:08.089Z",
       "isNew": true,
       "existing": false
     },
@@ -477,9 +477,9 @@
       "description": "FreeToken brings datacenter-scale model serving to your desktop. Run massive models locally, fast and efficiently.",
       "url": "https://github.com/FlashML-org/FreeToken",
       "homepage": "flashml.ai",
-      "stars": 18144,
-      "forks": 1801,
-      "watchers": 18144,
+      "stars": 18146,
+      "forks": 1799,
+      "watchers": 18146,
       "language": "Python",
       "topics": [
         "deepseek-v4",
@@ -497,8 +497,8 @@
         "url": "https://github.com/FlashML-org"
       },
       "createdAt": "2026-07-20T20:44:11Z",
-      "updatedAt": "2026-12-25T14:21:17Z",
-      "firstSeenAt": "2026-12-25T15:27:53.981Z",
+      "updatedAt": "2026-12-26T10:59:48Z",
+      "firstSeenAt": "2026-12-26T14:40:08.089Z",
       "isNew": true,
       "existing": true
     },
@@ -510,9 +510,9 @@
       "description": "Nano vLLM",
       "url": "https://github.com/GeeeekExplorer/nano-vllm",
       "homepage": null,
-      "stars": 16956,
+      "stars": 16960,
       "forks": 2986,
-      "watchers": 16956,
+      "watchers": 16960,
       "language": "Python",
       "topics": [
         "deep-learning",
@@ -528,8 +528,8 @@
         "url": "https://github.com/GeeeekExplorer"
       },
       "createdAt": "2025-06-09T16:22:14Z",
-      "updatedAt": "2026-12-25T14:35:37Z",
-      "firstSeenAt": "2026-12-25T15:27:53.981Z",
+      "updatedAt": "2026-12-26T13:35:41Z",
+      "firstSeenAt": "2026-12-26T14:40:08.089Z",
       "isNew": true,
       "existing": false
     },
@@ -541,9 +541,9 @@
       "description": "《李宏毅深度学习教程》（李宏毅老师推荐👍，苹果书🍎），PDF下载地址：https://github.com/datawhalechina/leedl-tutorial/releases",
       "url": "https://github.com/datawhalechina/leedl-tutorial",
       "homepage": null,
-      "stars": 16917,
+      "stars": 16919,
       "forks": 3105,
-      "watchers": 16917,
+      "watchers": 16919,
       "language": "Jupyter Notebook",
       "topics": [
         "bert",
@@ -569,8 +569,8 @@
         "url": "https://github.com/datawhalechina"
       },
       "createdAt": "2019-07-02T01:05:11Z",
-      "updatedAt": "2026-12-24T09:55:08Z",
-      "firstSeenAt": "2026-12-25T15:27:53.981Z",
+      "updatedAt": "2026-12-26T05:30:24Z",
+      "firstSeenAt": "2026-12-26T14:40:08.089Z",
       "isNew": true,
       "existing": false
     },
@@ -582,9 +582,9 @@
       "description": "MNN: A blazing-fast, lightweight inference engine battle-tested by Alibaba, powering high-performance on-device LLMs and Edge AI.",
       "url": "https://github.com/alibaba/MNN",
       "homepage": null,
-      "stars": 16850,
-      "forks": 2591,
-      "watchers": 16850,
+      "stars": 16853,
+      "forks": 2594,
+      "watchers": 16853,
       "language": "C++",
       "topics": [
         "arm",
@@ -605,8 +605,8 @@
         "url": "https://github.com/alibaba"
       },
       "createdAt": "2019-04-15T07:40:18Z",
-      "updatedAt": "2026-12-25T14:42:38Z",
-      "firstSeenAt": "2026-12-25T15:27:53.981Z",
+      "updatedAt": "2026-12-26T14:09:44Z",
+      "firstSeenAt": "2026-12-26T14:40:08.089Z",
       "isNew": true,
       "existing": true
     },
@@ -618,9 +618,9 @@
       "description": "pix2tex: Using a ViT to convert images of equations into LaTeX code.",
       "url": "https://github.com/lukas-blecher/LaTeX-OCR",
       "homepage": "https://lukas-blecher.github.io/LaTeX-OCR/",
-      "stars": 16652,
-      "forks": 1301,
-      "watchers": 16652,
+      "stars": 16654,
+      "forks": 1302,
+      "watchers": 16654,
       "language": "Python",
       "topics": [
         "dataset",
@@ -647,8 +647,8 @@
         "url": "https://github.com/lukas-blecher"
       },
       "createdAt": "2020-12-11T16:35:13Z",
-      "updatedAt": "2026-12-25T14:10:54Z",
-      "firstSeenAt": "2026-12-25T15:27:53.981Z",
+      "updatedAt": "2026-12-26T13:31:45Z",
+      "firstSeenAt": "2026-12-26T14:40:08.089Z",
       "isNew": true,
       "existing": false
     },
@@ -660,9 +660,9 @@
       "description": "Natural Language Processing Tutorial for Deep Learning Researchers",
       "url": "https://github.com/graykode/nlp-tutorial",
       "homepage": "https://www.reddit.com/r/MachineLearning/comments/amfinl/project_nlptutoral_repository_who_is_studying/",
-      "stars": 14935,
-      "forks": 3909,
-      "watchers": 14935,
+      "stars": 14934,
+      "forks": 3908,
+      "watchers": 14934,
       "language": "Jupyter Notebook",
       "topics": [
         "attention",
@@ -681,8 +681,8 @@
         "url": "https://github.com/graykode"
       },
       "createdAt": "2019-01-09T11:44:20Z",
-      "updatedAt": "2026-12-23T23:14:31Z",
-      "firstSeenAt": "2026-12-25T15:27:53.981Z",
+      "updatedAt": "2026-12-26T08:12:35Z",
+      "firstSeenAt": "2026-12-26T14:40:08.089Z",
       "isNew": true,
       "existing": false
     },
@@ -694,9 +694,9 @@
       "description": "RWKV (pronounced RwaKuv) is an RNN with great LLM performance, which can also be directly trained like a GPT transformer (parallelizable). We are at RWKV-7 \"Goose\". So it's combining the best of RNN and transformer - great performance, linear time, constant space (no kv-cache), fast training, infinite ctx_len, and free sentence embedding.",
       "url": "https://github.com/BlinkDL/RWKV-LM",
       "homepage": null,
-      "stars": 14816,
-      "forks": 1026,
-      "watchers": 14816,
+      "stars": 14817,
+      "forks": 1025,
+      "watchers": 14817,
       "language": "Python",
       "topics": [
         "attention-mechanism",
@@ -720,8 +720,8 @@
         "url": "https://github.com/BlinkDL"
       },
       "createdAt": "2021-08-08T06:05:27Z",
-      "updatedAt": "2026-12-25T07:45:02Z",
-      "firstSeenAt": "2026-12-25T15:27:53.981Z",
+      "updatedAt": "2026-12-26T06:06:28Z",
+      "firstSeenAt": "2026-12-26T14:40:08.089Z",
       "isNew": true,
       "existing": false
     },
@@ -733,9 +733,9 @@
       "description": "A framework for few-shot evaluation of language models.",
       "url": "https://github.com/EleutherAI/lm-evaluation-harness",
       "homepage": "https://www.eleuther.ai",
-      "stars": 14749,
-      "forks": 4007,
-      "watchers": 14749,
+      "stars": 14756,
+      "forks": 4013,
+      "watchers": 14756,
       "language": "Python",
       "topics": [
         "evaluation-framework",
@@ -748,8 +748,8 @@
         "url": "https://github.com/EleutherAI"
       },
       "createdAt": "2020-08-28T00:09:15Z",
-      "updatedAt": "2026-12-25T09:22:01Z",
-      "firstSeenAt": "2026-12-25T15:27:53.981Z",
+      "updatedAt": "2026-12-26T12:10:45Z",
+      "firstSeenAt": "2026-12-26T14:40:08.089Z",
       "isNew": true,
       "existing": false
     },
@@ -761,9 +761,9 @@
       "description": "A 2.78-trillion-parameter Kimi K3 running inference on a single CPU in 8.24 GB of RAM. Portable C99: no BLAS, no framework, no GPU.",
       "url": "https://github.com/FareedKhan-dev/kimi-k3-in-c",
       "homepage": "https://medium.com/@fareedkhandev/building-kimi-k3-in-c-to-run-a-2-8t-model-on-consumer-hardware-a5792cbf3b59",
-      "stars": 13662,
-      "forks": 2121,
-      "watchers": 13662,
+      "stars": 13705,
+      "forks": 2129,
+      "watchers": 13705,
       "language": "C",
       "topics": [
         "avx2",
@@ -793,8 +793,8 @@
         "url": "https://github.com/FareedKhan-dev"
       },
       "createdAt": "2026-08-01T09:29:38Z",
-      "updatedAt": "2026-12-25T15:26:38Z",
-      "firstSeenAt": "2026-12-25T15:27:53.981Z",
+      "updatedAt": "2026-12-26T14:23:39Z",
+      "firstSeenAt": "2026-12-26T14:40:08.089Z",
       "isNew": true,
       "existing": true
     },
@@ -806,9 +806,9 @@
       "description": "A powerful HTTP client for Dart and Flutter, which supports global settings, Interceptors, FormData, aborting and canceling a request, files uploading and downloading, requests timeout, custom adapters, etc.",
       "url": "https://github.com/cfug/dio",
       "homepage": "https://dio.pub",
-      "stars": 12836,
+      "stars": 12837,
       "forks": 1576,
-      "watchers": 12836,
+      "watchers": 12837,
       "language": "Dart",
       "topics": [
         "adapter",
@@ -829,8 +829,8 @@
         "url": "https://github.com/cfug"
       },
       "createdAt": "2018-04-20T04:33:43Z",
-      "updatedAt": "2026-12-24T08:18:42Z",
-      "firstSeenAt": "2026-12-25T15:27:53.981Z",
+      "updatedAt": "2026-12-26T09:39:16Z",
+      "firstSeenAt": "2026-12-26T14:40:08.089Z",
       "isNew": true,
       "existing": false
     },
@@ -843,7 +843,7 @@
       "url": "https://github.com/PaddlePaddle/PaddleSpeech",
       "homepage": "https://paddlespeech.readthedocs.io",
       "stars": 12704,
-      "forks": 1950,
+      "forks": 1949,
       "watchers": 12704,
       "language": "Python",
       "topics": [
@@ -875,7 +875,7 @@
       },
       "createdAt": "2017-11-14T12:36:30Z",
       "updatedAt": "2026-12-25T13:25:38Z",
-      "firstSeenAt": "2026-12-25T15:27:53.981Z",
+      "firstSeenAt": "2026-12-26T14:40:08.089Z",
       "isNew": true,
       "existing": false
     },
@@ -887,9 +887,9 @@
       "description": "Large Language Model Text Generation Inference",
       "url": "https://github.com/huggingface/text-generation-inference",
       "homepage": "http://hf.co/docs/text-generation-inference",
-      "stars": 10865,
-      "forks": 1294,
-      "watchers": 10865,
+      "stars": 10863,
+      "forks": 1293,
+      "watchers": 10863,
       "language": "Python",
       "topics": [
         "bloom",
@@ -908,8 +908,8 @@
         "url": "https://github.com/huggingface"
       },
       "createdAt": "2022-10-08T10:26:28Z",
-      "updatedAt": "2026-12-25T04:27:11Z",
-      "firstSeenAt": "2026-12-25T15:27:53.981Z",
+      "updatedAt": "2026-12-26T10:26:58Z",
+      "firstSeenAt": "2026-12-26T14:40:08.089Z",
       "isNew": true,
       "existing": false
     },
@@ -921,9 +921,9 @@
       "description": "Translate manga/image 一键翻译各类图片内文字 https://cotrans.touhou.ai/ https://greasyfork.org/en/scripts/437569-cotrans-manga-image-translator-regular-edition",
       "url": "https://github.com/zyddnys/manga-image-translator",
       "homepage": "https://cotrans.touhou.ai/",
-      "stars": 10824,
-      "forks": 1109,
-      "watchers": 10824,
+      "stars": 10826,
+      "forks": 1110,
+      "watchers": 10826,
       "language": "Python",
       "topics": [
         "anime",
@@ -948,8 +948,8 @@
         "url": "https://github.com/zyddnys"
       },
       "createdAt": "2021-02-18T03:03:23Z",
-      "updatedAt": "2026-12-25T09:01:41Z",
-      "firstSeenAt": "2026-12-25T15:27:53.981Z",
+      "updatedAt": "2026-12-26T13:24:53Z",
+      "firstSeenAt": "2026-12-26T14:40:08.089Z",
       "isNew": true,
       "existing": false
     },
@@ -961,9 +961,9 @@
       "description": "🌸 Run LLMs at home, BitTorrent-style. Fine-tuning and inference up to 10x faster than offloading",
       "url": "https://github.com/bigscience-workshop/petals",
       "homepage": "https://petals.dev",
-      "stars": 10770,
+      "stars": 10771,
       "forks": 659,
-      "watchers": 10770,
+      "watchers": 10771,
       "language": "Python",
       "topics": [
         "bloom",
@@ -993,8 +993,8 @@
         "url": "https://github.com/bigscience-workshop"
       },
       "createdAt": "2022-06-12T00:10:27Z",
-      "updatedAt": "2026-12-24T22:50:05Z",
-      "firstSeenAt": "2026-12-25T15:27:53.981Z",
+      "updatedAt": "2026-12-25T15:56:10Z",
+      "firstSeenAt": "2026-12-26T14:40:08.089Z",
       "isNew": true,
       "existing": false
     },
@@ -1030,7 +1030,7 @@
       },
       "createdAt": "2020-06-14T04:32:33Z",
       "updatedAt": "2026-12-25T01:02:33Z",
-      "firstSeenAt": "2026-12-25T15:27:53.981Z",
+      "firstSeenAt": "2026-12-26T14:40:08.089Z",
       "isNew": true,
       "existing": false
     },
@@ -1042,9 +1042,9 @@
       "description": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
       "url": "https://github.com/alesha-pro/llm.asm",
       "homepage": null,
-      "stars": 9512,
-      "forks": 1414,
-      "watchers": 9512,
+      "stars": 9592,
+      "forks": 1421,
+      "watchers": 9592,
       "language": "Assembly",
       "topics": [
         "assembly",
@@ -1068,8 +1068,8 @@
         "url": "https://github.com/alesha-pro"
       },
       "createdAt": "2026-11-25T07:28:51Z",
-      "updatedAt": "2026-12-25T14:15:56Z",
-      "firstSeenAt": "2026-12-25T15:27:53.981Z",
+      "updatedAt": "2026-12-26T14:31:27Z",
+      "firstSeenAt": "2026-12-26T14:40:08.089Z",
       "isNew": true,
       "existing": false
     },
@@ -1105,7 +1105,7 @@
       },
       "createdAt": "2019-08-26T02:32:22Z",
       "updatedAt": "2026-12-23T00:56:21Z",
-      "firstSeenAt": "2026-12-25T15:27:53.981Z",
+      "firstSeenAt": "2026-12-26T14:40:08.089Z",
       "isNew": true,
       "existing": false
     },
@@ -1117,9 +1117,9 @@
       "description": "A framework for efficient model inference with omni-modality models",
       "url": "https://github.com/vllm-project/vllm-omni",
       "homepage": "https://docs.vllm.ai/projects/vllm-omni",
-      "stars": 8578,
-      "forks": 2470,
-      "watchers": 8578,
+      "stars": 8603,
+      "forks": 2474,
+      "watchers": 8603,
       "language": "Python",
       "topics": [
         "audio-generation",
@@ -1139,8 +1139,8 @@
         "url": "https://github.com/vllm-project"
       },
       "createdAt": "2025-09-11T00:34:43Z",
-      "updatedAt": "2026-12-25T15:12:16Z",
-      "firstSeenAt": "2026-12-25T15:27:53.981Z",
+      "updatedAt": "2026-12-26T14:10:41Z",
+      "firstSeenAt": "2026-12-26T14:40:08.089Z",
       "isNew": true,
       "existing": false
     },
@@ -1153,7 +1153,7 @@
       "url": "https://github.com/OptimalScale/LMFlow",
       "homepage": "https://optimalscale.github.io/LMFlow/",
       "stars": 8475,
-      "forks": 818,
+      "forks": 817,
       "watchers": 8475,
       "language": "Python",
       "topics": [
@@ -1172,7 +1172,7 @@
       },
       "createdAt": "2023-03-27T13:56:29Z",
       "updatedAt": "2026-12-25T07:30:15Z",
-      "firstSeenAt": "2026-12-25T15:27:53.981Z",
+      "firstSeenAt": "2026-12-26T14:40:08.089Z",
       "isNew": true,
       "existing": false
     },
@@ -1184,9 +1184,9 @@
       "description": "Trax — Deep Learning with Clear Code and Speed",
       "url": "https://github.com/google/trax",
       "homepage": null,
-      "stars": 8298,
+      "stars": 8297,
       "forks": 817,
-      "watchers": 8298,
+      "watchers": 8297,
       "language": "Python",
       "topics": [
         "deep-learning",
@@ -1203,8 +1203,8 @@
         "url": "https://github.com/google"
       },
       "createdAt": "2019-10-05T15:09:14Z",
-      "updatedAt": "2026-12-18T20:37:15Z",
-      "firstSeenAt": "2026-12-25T15:27:53.981Z",
+      "updatedAt": "2026-12-26T12:31:43Z",
+      "firstSeenAt": "2026-12-26T14:40:08.089Z",
       "isNew": true,
       "existing": false
     },
@@ -1216,9 +1216,9 @@
       "description": "BertViz: Visualize Attention in Transformer Models",
       "url": "https://github.com/jessevig/bertviz",
       "homepage": null,
-      "stars": 8237,
+      "stars": 8238,
       "forks": 884,
-      "watchers": 8237,
+      "watchers": 8238,
       "language": "Python",
       "topics": [
         "bert",
@@ -1239,8 +1239,8 @@
         "url": "https://github.com/jessevig"
       },
       "createdAt": "2018-12-16T16:50:42Z",
-      "updatedAt": "2026-12-25T08:18:26Z",
-      "firstSeenAt": "2026-12-25T15:27:53.981Z",
+      "updatedAt": "2026-12-26T03:05:28Z",
+      "firstSeenAt": "2026-12-26T14:40:08.089Z",
       "isNew": true,
       "existing": false
     },
@@ -1272,7 +1272,7 @@
       },
       "createdAt": "2020-04-29T17:16:12Z",
       "updatedAt": "2026-12-24T15:18:05Z",
-      "firstSeenAt": "2026-12-25T15:27:53.981Z",
+      "firstSeenAt": "2026-12-26T14:40:08.089Z",
       "isNew": true,
       "existing": false
     },
@@ -1284,9 +1284,9 @@
       "description": "Chinese version of GPT2 training code, using BERT tokenizer.",
       "url": "https://github.com/Morizeyao/GPT2-Chinese",
       "homepage": null,
-      "stars": 7592,
-      "forks": 1666,
-      "watchers": 7592,
+      "stars": 7591,
+      "forks": 1665,
+      "watchers": 7591,
       "language": "Python",
       "topics": [
         "chinese",
@@ -1301,10 +1301,46 @@
         "url": "https://github.com/Morizeyao"
       },
       "createdAt": "2019-05-31T02:07:50Z",
-      "updatedAt": "2026-12-23T00:13:13Z",
-      "firstSeenAt": "2026-12-25T15:27:53.981Z",
+      "updatedAt": "2026-12-26T03:55:01Z",
+      "firstSeenAt": "2026-12-26T14:40:08.089Z",
       "isNew": true,
       "existing": false
+    },
+    {
+      "id": "gh-topic-1045247072",
+      "repoId": 1045247072,
+      "fullName": "vllm-project/semantic-router",
+      "name": "semantic-router",
+      "description": "An open, programmable decision layer for models and compute.",
+      "url": "https://github.com/vllm-project/semantic-router",
+      "homepage": "https://vllm-sr.ai",
+      "stars": 6941,
+      "forks": 1283,
+      "watchers": 6941,
+      "language": "Go",
+      "topics": [
+        "ai-gateway",
+        "guardrails",
+        "inference",
+        "kubernetes",
+        "llm",
+        "llmrouter",
+        "mixture-of-models",
+        "pytorch",
+        "semantic-router",
+        "transformer",
+        "vllm"
+      ],
+      "owner": {
+        "login": "vllm-project",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/136984999?v=4",
+        "url": "https://github.com/vllm-project"
+      },
+      "createdAt": "2025-08-26T21:49:50Z",
+      "updatedAt": "2026-12-26T13:32:50Z",
+      "firstSeenAt": "2026-12-26T14:40:08.089Z",
+      "isNew": true,
+      "existing": true
     },
     {
       "id": "gh-topic-834688418",
@@ -1336,46 +1372,10 @@
         "url": "https://github.com/InternLM"
       },
       "createdAt": "2024-07-28T03:54:50Z",
-      "updatedAt": "2026-12-23T16:18:06Z",
-      "firstSeenAt": "2026-12-25T15:27:53.981Z",
+      "updatedAt": "2026-12-26T11:57:40Z",
+      "firstSeenAt": "2026-12-26T14:40:08.089Z",
       "isNew": true,
       "existing": false
-    },
-    {
-      "id": "gh-topic-1045247072",
-      "repoId": 1045247072,
-      "fullName": "vllm-project/semantic-router",
-      "name": "semantic-router",
-      "description": "An open, programmable decision layer for models and compute.",
-      "url": "https://github.com/vllm-project/semantic-router",
-      "homepage": "https://vllm-sr.ai",
-      "stars": 6920,
-      "forks": 1277,
-      "watchers": 6920,
-      "language": "Go",
-      "topics": [
-        "ai-gateway",
-        "guardrails",
-        "inference",
-        "kubernetes",
-        "llm",
-        "llmrouter",
-        "mixture-of-models",
-        "pytorch",
-        "semantic-router",
-        "transformer",
-        "vllm"
-      ],
-      "owner": {
-        "login": "vllm-project",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/136984999?v=4",
-        "url": "https://github.com/vllm-project"
-      },
-      "createdAt": "2025-08-26T21:49:50Z",
-      "updatedAt": "2026-12-25T15:23:43Z",
-      "firstSeenAt": "2026-12-25T15:27:53.981Z",
-      "isNew": true,
-      "existing": true
     },
     {
       "id": "gh-topic-319265460",
@@ -1385,9 +1385,9 @@
       "description": "The GitHub repository for the paper \"Informer\" accepted by AAAI 2021.",
       "url": "https://github.com/zhouhaoyi/Informer2020",
       "homepage": null,
-      "stars": 6545,
+      "stars": 6546,
       "forks": 1294,
-      "watchers": 6545,
+      "watchers": 6546,
       "language": "Python",
       "topics": [
         "deep-learning",
@@ -1403,8 +1403,8 @@
         "url": "https://github.com/zhouhaoyi"
       },
       "createdAt": "2020-12-07T09:18:24Z",
-      "updatedAt": "2026-12-25T15:13:39Z",
-      "firstSeenAt": "2026-12-25T15:27:53.981Z",
+      "updatedAt": "2026-12-26T03:28:15Z",
+      "firstSeenAt": "2026-12-26T14:40:08.089Z",
       "isNew": true,
       "existing": false
     },
@@ -1434,7 +1434,7 @@
       },
       "createdAt": "2018-10-15T12:58:15Z",
       "updatedAt": "2026-12-24T15:11:31Z",
-      "firstSeenAt": "2026-12-25T15:27:53.981Z",
+      "firstSeenAt": "2026-12-26T14:40:08.089Z",
       "isNew": true,
       "existing": false
     },
@@ -1447,7 +1447,7 @@
       "url": "https://github.com/NVIDIA/FasterTransformer",
       "homepage": null,
       "stars": 6457,
-      "forks": 930,
+      "forks": 929,
       "watchers": 6457,
       "language": "C++",
       "topics": [
@@ -1462,8 +1462,8 @@
         "url": "https://github.com/NVIDIA"
       },
       "createdAt": "2021-04-02T21:36:33Z",
-      "updatedAt": "2026-12-25T04:27:12Z",
-      "firstSeenAt": "2026-12-25T15:27:53.981Z",
+      "updatedAt": "2026-12-26T09:39:46Z",
+      "firstSeenAt": "2026-12-26T14:40:08.089Z",
       "isNew": true,
       "existing": false
     },
@@ -1475,9 +1475,9 @@
       "description": "ML framework for Rust via XLA/PJRT for all backends.",
       "url": "https://github.com/cactus-compute/jacobi",
       "homepage": "https://cactus-compute.github.io/jacobi/",
-      "stars": 6218,
+      "stars": 6220,
       "forks": 518,
-      "watchers": 6218,
+      "watchers": 6220,
       "language": "Rust",
       "topics": [
         "ai",
@@ -1507,8 +1507,8 @@
         "url": "https://github.com/cactus-compute"
       },
       "createdAt": "2025-04-23T14:33:43Z",
-      "updatedAt": "2026-12-25T04:25:42Z",
-      "firstSeenAt": "2026-12-25T15:27:53.981Z",
+      "updatedAt": "2026-12-26T09:41:50Z",
+      "firstSeenAt": "2026-12-26T14:40:08.089Z",
       "isNew": true,
       "existing": false
     },
@@ -1521,7 +1521,7 @@
       "url": "https://github.com/timeseriesAI/tsai",
       "homepage": "https://timeseriesai.github.io/tsai/",
       "stars": 6167,
-      "forks": 725,
+      "forks": 724,
       "watchers": 6167,
       "language": "Jupyter Notebook",
       "topics": [
@@ -1553,7 +1553,7 @@
       },
       "createdAt": "2019-09-30T09:18:31Z",
       "updatedAt": "2026-12-23T13:11:11Z",
-      "firstSeenAt": "2026-12-25T15:27:53.981Z",
+      "firstSeenAt": "2026-12-26T14:40:08.089Z",
       "isNew": true,
       "existing": false
     },
@@ -1566,7 +1566,7 @@
       "url": "https://github.com/bentrevett/pytorch-seq2seq",
       "homepage": null,
       "stars": 5705,
-      "forks": 1346,
+      "forks": 1345,
       "watchers": 5705,
       "language": "Jupyter Notebook",
       "topics": [
@@ -1598,7 +1598,7 @@
       },
       "createdAt": "2018-07-17T12:26:59Z",
       "updatedAt": "2026-12-25T08:45:29Z",
-      "firstSeenAt": "2026-12-25T15:27:53.981Z",
+      "firstSeenAt": "2026-12-26T14:40:08.089Z",
       "isNew": true,
       "existing": false
     },
@@ -1611,7 +1611,7 @@
       "url": "https://github.com/JingyunLiang/SwinIR",
       "homepage": "https://arxiv.org/abs/2108.10257",
       "stars": 5657,
-      "forks": 670,
+      "forks": 669,
       "watchers": 5657,
       "language": "Python",
       "topics": [
@@ -1638,8 +1638,8 @@
         "url": "https://github.com/JingyunLiang"
       },
       "createdAt": "2021-08-16T11:50:30Z",
-      "updatedAt": "2026-12-25T02:46:48Z",
-      "firstSeenAt": "2026-12-25T15:27:53.981Z",
+      "updatedAt": "2026-12-26T06:35:50Z",
+      "firstSeenAt": "2026-12-26T14:40:08.089Z",
       "isNew": true,
       "existing": false
     },
@@ -1651,9 +1651,9 @@
       "description": "【三年面试五年模拟】AIGC/LLM/AI Agent算法工程师面试资源平台。涵盖AIGC、LLM大模型、AI Agent、具身智能、传统深度学习、计算机视觉、自然语言处理、自动驾驶、机器学习、强化学习、大数据挖掘、世界模型、元宇宙、AGI等AI行业面试笔试干货经验与核心跨周期知识。",
       "url": "https://github.com/WeThinkIn/AIGC-Interview-Book",
       "homepage": "https://wethinkin.github.io/AIGC-Interview-Book/",
-      "stars": 5484,
+      "stars": 5485,
       "forks": 512,
-      "watchers": 5484,
+      "watchers": 5485,
       "language": "Python",
       "topics": [
         "ai-agent",
@@ -1677,8 +1677,8 @@
         "url": "https://github.com/WeThinkIn"
       },
       "createdAt": "2023-10-14T16:15:40Z",
-      "updatedAt": "2026-12-25T11:45:00Z",
-      "firstSeenAt": "2026-12-25T15:27:53.981Z",
+      "updatedAt": "2026-12-26T09:11:40Z",
+      "firstSeenAt": "2026-12-26T14:40:08.089Z",
       "isNew": true,
       "existing": false
     },
@@ -1690,9 +1690,9 @@
       "description": "Production First and Production Ready End-to-End Speech Recognition Toolkit",
       "url": "https://github.com/wenet-e2e/wenet",
       "homepage": "https://wenet-e2e.github.io/wenet/",
-      "stars": 5262,
-      "forks": 1208,
-      "watchers": 5262,
+      "stars": 5264,
+      "forks": 1209,
+      "watchers": 5264,
       "language": "Python",
       "topics": [
         "asr",
@@ -1711,8 +1711,8 @@
         "url": "https://github.com/wenet-e2e"
       },
       "createdAt": "2020-11-17T03:57:23Z",
-      "updatedAt": "2026-12-24T04:14:55Z",
-      "firstSeenAt": "2026-12-25T15:27:53.981Z",
+      "updatedAt": "2026-12-26T13:01:58Z",
+      "firstSeenAt": "2026-12-26T14:40:08.089Z",
       "isNew": true,
       "existing": true
     },
@@ -1746,7 +1746,7 @@
       },
       "createdAt": "2023-04-13T02:18:11Z",
       "updatedAt": "2026-12-17T22:12:57Z",
-      "firstSeenAt": "2026-12-25T15:27:53.981Z",
+      "firstSeenAt": "2026-12-26T14:40:08.089Z",
       "isNew": true,
       "existing": false
     },
@@ -1789,7 +1789,7 @@
       },
       "createdAt": "2021-09-15T07:16:24Z",
       "updatedAt": "2026-12-23T16:47:48Z",
-      "firstSeenAt": "2026-12-25T15:27:53.981Z",
+      "firstSeenAt": "2026-12-26T14:40:08.089Z",
       "isNew": true,
       "existing": false
     },
@@ -1801,9 +1801,9 @@
       "description": "An Open-Source Framework for Prompt-Learning.",
       "url": "https://github.com/thunlp/OpenPrompt",
       "homepage": "https://thunlp.github.io/OpenPrompt/",
-      "stars": 4918,
-      "forks": 478,
-      "watchers": 4918,
+      "stars": 4919,
+      "forks": 479,
+      "watchers": 4919,
       "language": "Python",
       "topics": [
         "ai",
@@ -1829,8 +1829,8 @@
         "url": "https://github.com/thunlp"
       },
       "createdAt": "2021-09-30T09:38:45Z",
-      "updatedAt": "2026-12-24T12:48:13Z",
-      "firstSeenAt": "2026-12-25T15:27:53.981Z",
+      "updatedAt": "2026-12-26T11:14:03Z",
+      "firstSeenAt": "2026-12-26T14:40:08.089Z",
       "isNew": true,
       "existing": false
     },
@@ -1842,9 +1842,9 @@
       "description": "不玩晦涩不搞少数派的 AI 入门圣经，从学生到工程师都能轻松掌握。涵盖神经网络到大模型、顶层设计到微观原理、工程实现到算法基础。 学完后，大家能彻底看懂为什么下一 token 预测这个看似不起眼的能力可以改变世界，也能发现原来 AI 并没有想象中那么神秘、那么高不可攀。 Let's just beat it !",
       "url": "https://github.com/origin-brain/beat-ai",
       "homepage": "https://beatai.org",
-      "stars": 4748,
+      "stars": 4749,
       "forks": 269,
-      "watchers": 4748,
+      "watchers": 4749,
       "language": "JavaScript",
       "topics": [
         "ai",
@@ -1860,8 +1860,8 @@
         "url": "https://github.com/origin-brain"
       },
       "createdAt": "2021-12-29T04:52:04Z",
-      "updatedAt": "2026-12-25T09:23:36Z",
-      "firstSeenAt": "2026-12-25T15:27:53.981Z",
+      "updatedAt": "2026-12-26T08:27:13Z",
+      "firstSeenAt": "2026-12-26T14:40:08.089Z",
       "isNew": true,
       "existing": false
     }

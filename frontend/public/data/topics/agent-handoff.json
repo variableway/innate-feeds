@@ -1,6 +1,6 @@
 {
   "topic": "agent-handoff",
-  "fetchedAt": "2026-12-25T15:32:50.300Z",
+  "fetchedAt": "2026-12-26T14:45:06.764Z",
   "count": 50,
   "newCount": 50,
   "existingCount": 0,
@@ -46,7 +46,7 @@
       },
       "createdAt": "2026-05-31T08:26:11Z",
       "updatedAt": "2026-12-25T04:27:16Z",
-      "firstSeenAt": "2026-12-25T15:32:50.300Z",
+      "firstSeenAt": "2026-12-26T14:45:06.764Z",
       "isNew": true,
       "existing": false
     },
@@ -89,7 +89,7 @@
       },
       "createdAt": "2026-08-11T10:14:00Z",
       "updatedAt": "2026-12-24T05:58:48Z",
-      "firstSeenAt": "2026-12-25T15:32:50.300Z",
+      "firstSeenAt": "2026-12-26T14:45:06.764Z",
       "isNew": true,
       "existing": false
     },
@@ -126,7 +126,7 @@
       },
       "createdAt": "2026-07-01T17:13:44Z",
       "updatedAt": "2026-12-19T02:13:09Z",
-      "firstSeenAt": "2026-12-25T15:32:50.300Z",
+      "firstSeenAt": "2026-12-26T14:45:06.764Z",
       "isNew": true,
       "existing": false
     },
@@ -159,7 +159,7 @@
       },
       "createdAt": "2025-05-02T16:28:22Z",
       "updatedAt": "2026-12-23T17:40:42Z",
-      "firstSeenAt": "2026-12-25T15:32:50.300Z",
+      "firstSeenAt": "2026-12-26T14:45:06.764Z",
       "isNew": true,
       "existing": false
     },
@@ -195,7 +195,7 @@
       },
       "createdAt": "2026-04-05T09:33:25Z",
       "updatedAt": "2026-10-21T23:34:07Z",
-      "firstSeenAt": "2026-12-25T15:32:50.300Z",
+      "firstSeenAt": "2026-12-26T14:45:06.764Z",
       "isNew": true,
       "existing": false
     },
@@ -229,7 +229,7 @@
       },
       "createdAt": "2026-05-05T17:45:17Z",
       "updatedAt": "2026-12-23T05:49:00Z",
-      "firstSeenAt": "2026-12-25T15:32:50.300Z",
+      "firstSeenAt": "2026-12-26T14:45:06.764Z",
       "isNew": true,
       "existing": false
     },
@@ -241,9 +241,9 @@
       "description": "Senior Architect Agent: AI architecture skill for existing system mapping, software architecture documentation, Mermaid diagrams, and AI agent handoff.",
       "url": "https://github.com/aetox-skills/senior-architect-agent",
       "homepage": null,
-      "stars": 26,
+      "stars": 28,
       "forks": 6,
-      "watchers": 26,
+      "watchers": 28,
       "language": "Python",
       "topics": [
         "aetox-skills",
@@ -273,8 +273,50 @@
         "url": "https://github.com/aetox-skills"
       },
       "createdAt": "2026-06-04T19:56:53Z",
-      "updatedAt": "2026-12-21T23:23:51Z",
-      "firstSeenAt": "2026-12-25T15:32:50.300Z",
+      "updatedAt": "2026-12-26T06:43:50Z",
+      "firstSeenAt": "2026-12-26T14:45:06.764Z",
+      "isNew": true,
+      "existing": false
+    },
+    {
+      "id": "gh-topic-1460540779",
+      "repoId": 1460540779,
+      "fullName": "Wanqiu12345/dsh-session-matrix",
+      "name": "dsh-session-matrix",
+      "description": "A multi-session console for DeepSeek Harness 0.3.0: create native sessions in-pane, run panes side by side with an agent graph, peak/off-peak cost badge, compaction warnings, in-pane preview, and a handoff protocol.",
+      "url": "https://github.com/Wanqiu12345/dsh-session-matrix",
+      "homepage": "https://www.npmjs.com/package/dsh-session-matrix",
+      "stars": 23,
+      "forks": 1,
+      "watchers": 23,
+      "language": "JavaScript",
+      "topics": [
+        "agent-graph",
+        "agent-handoff",
+        "agent-orchestration",
+        "agent-workspaces",
+        "ai-agents",
+        "context-monitoring",
+        "context-rot",
+        "deepseek-harness",
+        "dsh",
+        "dsh-0-3-0",
+        "dsh-plugin",
+        "in-pane-new-session",
+        "multi-agent",
+        "multi-session",
+        "peak-off-peak",
+        "session-management",
+        "token-cost"
+      ],
+      "owner": {
+        "login": "Wanqiu12345",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/45258606?v=4",
+        "url": "https://github.com/Wanqiu12345"
+      },
+      "createdAt": "2026-11-16T20:34:10Z",
+      "updatedAt": "2026-12-26T11:19:17Z",
+      "firstSeenAt": "2026-12-26T14:45:06.764Z",
       "isNew": true,
       "existing": false
     },
@@ -307,49 +349,7 @@
       },
       "createdAt": "2026-07-26T15:28:45Z",
       "updatedAt": "2026-10-21T06:24:09Z",
-      "firstSeenAt": "2026-12-25T15:32:50.300Z",
-      "isNew": true,
-      "existing": false
-    },
-    {
-      "id": "gh-topic-1460540779",
-      "repoId": 1460540779,
-      "fullName": "Wanqiu12345/dsh-session-matrix",
-      "name": "dsh-session-matrix",
-      "description": "A multi-session console for DeepSeek Harness 0.3.0: create native sessions in-pane, run panes side by side with an agent graph, peak/off-peak cost badge, compaction warnings, in-pane preview, and a handoff protocol.",
-      "url": "https://github.com/Wanqiu12345/dsh-session-matrix",
-      "homepage": "https://www.npmjs.com/package/dsh-session-matrix",
-      "stars": 22,
-      "forks": 1,
-      "watchers": 22,
-      "language": "JavaScript",
-      "topics": [
-        "agent-graph",
-        "agent-handoff",
-        "agent-orchestration",
-        "agent-workspaces",
-        "ai-agents",
-        "context-monitoring",
-        "context-rot",
-        "deepseek-harness",
-        "dsh",
-        "dsh-0-3-0",
-        "dsh-plugin",
-        "in-pane-new-session",
-        "multi-agent",
-        "multi-session",
-        "peak-off-peak",
-        "session-management",
-        "token-cost"
-      ],
-      "owner": {
-        "login": "Wanqiu12345",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/45258606?v=4",
-        "url": "https://github.com/Wanqiu12345"
-      },
-      "createdAt": "2026-11-16T20:34:10Z",
-      "updatedAt": "2026-12-22T02:36:13Z",
-      "firstSeenAt": "2026-12-25T15:32:50.300Z",
+      "firstSeenAt": "2026-12-26T14:45:06.764Z",
       "isNew": true,
       "existing": false
     },
@@ -394,7 +394,7 @@
       },
       "createdAt": "2026-07-09T20:02:35Z",
       "updatedAt": "2026-12-17T04:24:39Z",
-      "firstSeenAt": "2026-12-25T15:32:50.300Z",
+      "firstSeenAt": "2026-12-26T14:45:06.764Z",
       "isNew": true,
       "existing": false
     },
@@ -439,7 +439,7 @@
       },
       "createdAt": "2026-03-01T12:02:26Z",
       "updatedAt": "2026-11-20T03:41:58Z",
-      "firstSeenAt": "2026-12-25T15:32:50.300Z",
+      "firstSeenAt": "2026-12-26T14:45:06.764Z",
       "isNew": true,
       "existing": false
     },
@@ -484,7 +484,7 @@
       },
       "createdAt": "2026-05-19T19:51:26Z",
       "updatedAt": "2026-11-07T11:54:56Z",
-      "firstSeenAt": "2026-12-25T15:32:50.300Z",
+      "firstSeenAt": "2026-12-26T14:45:06.764Z",
       "isNew": true,
       "existing": false
     },
@@ -529,7 +529,7 @@
       },
       "createdAt": "2026-02-08T08:10:39Z",
       "updatedAt": "2026-10-17T18:49:35Z",
-      "firstSeenAt": "2026-12-25T15:32:50.300Z",
+      "firstSeenAt": "2026-12-26T14:45:06.764Z",
       "isNew": true,
       "existing": false
     },
@@ -566,7 +566,7 @@
       },
       "createdAt": "2026-01-30T09:16:10Z",
       "updatedAt": "2026-10-14T05:29:17Z",
-      "firstSeenAt": "2026-12-25T15:32:50.300Z",
+      "firstSeenAt": "2026-12-26T14:45:06.764Z",
       "isNew": true,
       "existing": false
     },
@@ -596,7 +596,7 @@
       },
       "createdAt": "2026-07-10T12:29:48Z",
       "updatedAt": "2026-11-29T05:22:24Z",
-      "firstSeenAt": "2026-12-25T15:32:50.300Z",
+      "firstSeenAt": "2026-12-26T14:45:06.764Z",
       "isNew": true,
       "existing": false
     },
@@ -631,7 +631,7 @@
       },
       "createdAt": "2026-05-29T00:43:11Z",
       "updatedAt": "2026-09-17T18:46:51Z",
-      "firstSeenAt": "2026-12-25T15:32:50.300Z",
+      "firstSeenAt": "2026-12-26T14:45:06.764Z",
       "isNew": true,
       "existing": false
     },
@@ -665,7 +665,7 @@
       },
       "createdAt": "2026-08-23T03:00:55Z",
       "updatedAt": "2026-09-20T07:48:20Z",
-      "firstSeenAt": "2026-12-25T15:32:50.300Z",
+      "firstSeenAt": "2026-12-26T14:45:06.764Z",
       "isNew": true,
       "existing": false
     },
@@ -698,7 +698,7 @@
       },
       "createdAt": "2026-02-26T16:59:25Z",
       "updatedAt": "2026-11-16T12:11:52Z",
-      "firstSeenAt": "2026-12-25T15:32:50.300Z",
+      "firstSeenAt": "2026-12-26T14:45:06.764Z",
       "isNew": true,
       "existing": false
     },
@@ -733,7 +733,7 @@
       },
       "createdAt": "2026-05-06T22:54:18Z",
       "updatedAt": "2026-11-16T09:02:43Z",
-      "firstSeenAt": "2026-12-25T15:32:50.300Z",
+      "firstSeenAt": "2026-12-26T14:45:06.764Z",
       "isNew": true,
       "existing": false
     },
@@ -773,7 +773,7 @@
       },
       "createdAt": "2026-09-13T20:11:00Z",
       "updatedAt": "2026-12-08T08:14:24Z",
-      "firstSeenAt": "2026-12-25T15:32:50.300Z",
+      "firstSeenAt": "2026-12-26T14:45:06.764Z",
       "isNew": true,
       "existing": false
     },
@@ -818,7 +818,7 @@
       },
       "createdAt": "2026-09-19T10:37:56Z",
       "updatedAt": "2026-11-27T08:51:59Z",
-      "firstSeenAt": "2026-12-25T15:32:50.300Z",
+      "firstSeenAt": "2026-12-26T14:45:06.764Z",
       "isNew": true,
       "existing": false
     },
@@ -859,7 +859,7 @@
       },
       "createdAt": "2026-05-16T21:43:12Z",
       "updatedAt": "2026-10-15T10:51:01Z",
-      "firstSeenAt": "2026-12-25T15:32:50.300Z",
+      "firstSeenAt": "2026-12-26T14:45:06.764Z",
       "isNew": true,
       "existing": false
     },
@@ -892,7 +892,7 @@
       },
       "createdAt": "2023-03-28T08:38:16Z",
       "updatedAt": "2026-10-20T11:56:19Z",
-      "firstSeenAt": "2026-12-25T15:32:50.300Z",
+      "firstSeenAt": "2026-12-26T14:45:06.764Z",
       "isNew": true,
       "existing": false
     },
@@ -933,7 +933,7 @@
       },
       "createdAt": "2026-08-23T06:36:23Z",
       "updatedAt": "2026-12-24T03:31:59Z",
-      "firstSeenAt": "2026-12-25T15:32:50.300Z",
+      "firstSeenAt": "2026-12-26T14:45:06.764Z",
       "isNew": true,
       "existing": false
     },
@@ -968,7 +968,7 @@
       },
       "createdAt": "2026-12-06T19:46:14Z",
       "updatedAt": "2026-12-13T04:30:13Z",
-      "firstSeenAt": "2026-12-25T15:32:50.300Z",
+      "firstSeenAt": "2026-12-26T14:45:06.764Z",
       "isNew": true,
       "existing": false
     },
@@ -1013,7 +1013,7 @@
       },
       "createdAt": "2026-06-05T06:24:32Z",
       "updatedAt": "2026-12-08T17:41:46Z",
-      "firstSeenAt": "2026-12-25T15:32:50.300Z",
+      "firstSeenAt": "2026-12-26T14:45:06.764Z",
       "isNew": true,
       "existing": false
     },
@@ -1048,7 +1048,7 @@
       },
       "createdAt": "2026-09-15T23:19:47Z",
       "updatedAt": "2026-12-23T00:39:50Z",
-      "firstSeenAt": "2026-12-25T15:32:50.300Z",
+      "firstSeenAt": "2026-12-26T14:45:06.764Z",
       "isNew": true,
       "existing": false
     },
@@ -1082,7 +1082,7 @@
       },
       "createdAt": "2026-04-27T01:46:49Z",
       "updatedAt": "2026-07-31T10:07:27Z",
-      "firstSeenAt": "2026-12-25T15:32:50.300Z",
+      "firstSeenAt": "2026-12-26T14:45:06.764Z",
       "isNew": true,
       "existing": false
     },
@@ -1119,7 +1119,7 @@
       },
       "createdAt": "2026-10-31T18:34:58Z",
       "updatedAt": "2026-11-30T18:27:38Z",
-      "firstSeenAt": "2026-12-25T15:32:50.300Z",
+      "firstSeenAt": "2026-12-26T14:45:06.764Z",
       "isNew": true,
       "existing": false
     },
@@ -1164,7 +1164,7 @@
       },
       "createdAt": "2026-08-03T15:17:18Z",
       "updatedAt": "2026-11-11T18:36:21Z",
-      "firstSeenAt": "2026-12-25T15:32:50.300Z",
+      "firstSeenAt": "2026-12-26T14:45:06.764Z",
       "isNew": true,
       "existing": false
     },
@@ -1199,7 +1199,7 @@
       },
       "createdAt": "2026-08-11T19:33:04Z",
       "updatedAt": "2026-08-13T08:43:32Z",
-      "firstSeenAt": "2026-12-25T15:32:50.300Z",
+      "firstSeenAt": "2026-12-26T14:45:06.764Z",
       "isNew": true,
       "existing": false
     },
@@ -1233,7 +1233,7 @@
       },
       "createdAt": "2026-10-21T22:55:40Z",
       "updatedAt": "2026-10-30T01:09:19Z",
-      "firstSeenAt": "2026-12-25T15:32:50.300Z",
+      "firstSeenAt": "2026-12-26T14:45:06.764Z",
       "isNew": true,
       "existing": false
     },
@@ -1274,7 +1274,46 @@
       },
       "createdAt": "2026-10-07T12:56:47Z",
       "updatedAt": "2026-11-16T10:41:03Z",
-      "firstSeenAt": "2026-12-25T15:32:50.300Z",
+      "firstSeenAt": "2026-12-26T14:45:06.764Z",
+      "isNew": true,
+      "existing": false
+    },
+    {
+      "id": "gh-topic-1404125259",
+      "repoId": 1404125259,
+      "fullName": "HarryHeYu/dsh-sessionflow",
+      "name": "dsh-sessionflow",
+      "description": "DSH integration for sessionFlow: seven sessionflow_* tools for local cross-agent work continuity — search sessions, inspect current work, compile continuations, merge WorkThreads and verify evidence. Requires the Core and a DSH model provider.",
+      "url": "https://github.com/HarryHeYu/dsh-sessionflow",
+      "homepage": "https://github.com/HarryHeYu/sessionFlow",
+      "stars": 4,
+      "forks": 1,
+      "watchers": 4,
+      "language": "TypeScript",
+      "topics": [
+        "agent-handoff",
+        "ai-agent",
+        "claude-code",
+        "codex",
+        "coding-agent",
+        "deepseek",
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin",
+        "mcp",
+        "plugin",
+        "session",
+        "session-management",
+        "sessionflow"
+      ],
+      "owner": {
+        "login": "HarryHeYu",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/177948574?v=4",
+        "url": "https://github.com/HarryHeYu"
+      },
+      "createdAt": "2026-10-04T08:14:23Z",
+      "updatedAt": "2026-12-12T08:01:49Z",
+      "firstSeenAt": "2026-12-26T14:45:06.764Z",
       "isNew": true,
       "existing": false
     },
@@ -1318,7 +1357,7 @@
       },
       "createdAt": "2026-10-01T05:25:36Z",
       "updatedAt": "2026-10-25T18:25:03Z",
-      "firstSeenAt": "2026-12-25T15:32:50.300Z",
+      "firstSeenAt": "2026-12-26T14:45:06.764Z",
       "isNew": true,
       "existing": false
     },
@@ -1354,46 +1393,7 @@
       },
       "createdAt": "2026-12-19T16:16:18Z",
       "updatedAt": "2026-12-21T04:10:24Z",
-      "firstSeenAt": "2026-12-25T15:32:50.300Z",
-      "isNew": true,
-      "existing": false
-    },
-    {
-      "id": "gh-topic-1404125259",
-      "repoId": 1404125259,
-      "fullName": "HarryHeYu/dsh-sessionflow",
-      "name": "dsh-sessionflow",
-      "description": "DSH integration for sessionFlow: seven sessionflow_* tools for local cross-agent work continuity — search sessions, inspect current work, compile continuations, merge WorkThreads and verify evidence. Requires the Core and a DSH model provider.",
-      "url": "https://github.com/HarryHeYu/dsh-sessionflow",
-      "homepage": "https://github.com/HarryHeYu/sessionFlow",
-      "stars": 4,
-      "forks": 1,
-      "watchers": 4,
-      "language": "TypeScript",
-      "topics": [
-        "agent-handoff",
-        "ai-agent",
-        "claude-code",
-        "codex",
-        "coding-agent",
-        "deepseek",
-        "deepseek-harness",
-        "dsh",
-        "dsh-plugin",
-        "mcp",
-        "plugin",
-        "session",
-        "session-management",
-        "sessionflow"
-      ],
-      "owner": {
-        "login": "HarryHeYu",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/177948574?v=4",
-        "url": "https://github.com/HarryHeYu"
-      },
-      "createdAt": "2026-10-04T08:14:23Z",
-      "updatedAt": "2026-12-12T08:01:49Z",
-      "firstSeenAt": "2026-12-25T15:32:50.300Z",
+      "firstSeenAt": "2026-12-26T14:45:06.764Z",
       "isNew": true,
       "existing": false
     },
@@ -1432,7 +1432,7 @@
       },
       "createdAt": "2026-08-05T07:55:29Z",
       "updatedAt": "2026-08-13T13:09:57Z",
-      "firstSeenAt": "2026-12-25T15:32:50.300Z",
+      "firstSeenAt": "2026-12-26T14:45:06.764Z",
       "isNew": true,
       "existing": false
     },
@@ -1475,7 +1475,7 @@
       },
       "createdAt": "2026-04-19T17:55:22Z",
       "updatedAt": "2026-11-02T18:41:08Z",
-      "firstSeenAt": "2026-12-25T15:32:50.300Z",
+      "firstSeenAt": "2026-12-26T14:45:06.764Z",
       "isNew": true,
       "existing": false
     },
@@ -1506,7 +1506,7 @@
       },
       "createdAt": "2026-10-12T01:42:00Z",
       "updatedAt": "2026-11-10T02:09:04Z",
-      "firstSeenAt": "2026-12-25T15:32:50.300Z",
+      "firstSeenAt": "2026-12-26T14:45:06.764Z",
       "isNew": true,
       "existing": false
     },
@@ -1536,7 +1536,7 @@
       },
       "createdAt": "2026-07-09T01:03:32Z",
       "updatedAt": "2026-08-19T17:03:22Z",
-      "firstSeenAt": "2026-12-25T15:32:50.300Z",
+      "firstSeenAt": "2026-12-26T14:45:06.764Z",
       "isNew": true,
       "existing": false
     },
@@ -1580,7 +1580,7 @@
       },
       "createdAt": "2026-09-05T18:49:24Z",
       "updatedAt": "2026-10-17T21:49:25Z",
-      "firstSeenAt": "2026-12-25T15:32:50.300Z",
+      "firstSeenAt": "2026-12-26T14:45:06.764Z",
       "isNew": true,
       "existing": false
     },
@@ -1625,7 +1625,7 @@
       },
       "createdAt": "2026-03-13T05:04:57Z",
       "updatedAt": "2026-05-12T14:39:58Z",
-      "firstSeenAt": "2026-12-25T15:32:50.300Z",
+      "firstSeenAt": "2026-12-26T14:45:06.764Z",
       "isNew": true,
       "existing": false
     },
@@ -1658,7 +1658,7 @@
       },
       "createdAt": "2026-06-04T07:45:17Z",
       "updatedAt": "2026-06-04T15:32:51Z",
-      "firstSeenAt": "2026-12-25T15:32:50.300Z",
+      "firstSeenAt": "2026-12-26T14:45:06.764Z",
       "isNew": true,
       "existing": false
     },
@@ -1701,7 +1701,7 @@
       },
       "createdAt": "2026-09-22T02:38:03Z",
       "updatedAt": "2026-09-29T23:02:13Z",
-      "firstSeenAt": "2026-12-25T15:32:50.300Z",
+      "firstSeenAt": "2026-12-26T14:45:06.764Z",
       "isNew": true,
       "existing": false
     },
@@ -1746,7 +1746,7 @@
       },
       "createdAt": "2026-03-26T00:38:24Z",
       "updatedAt": "2026-10-12T04:48:32Z",
-      "firstSeenAt": "2026-12-25T15:32:50.300Z",
+      "firstSeenAt": "2026-12-26T14:45:06.764Z",
       "isNew": true,
       "existing": false
     },
@@ -1783,7 +1783,7 @@
       },
       "createdAt": "2026-08-03T03:52:55Z",
       "updatedAt": "2026-10-24T03:36:54Z",
-      "firstSeenAt": "2026-12-25T15:32:50.300Z",
+      "firstSeenAt": "2026-12-26T14:45:06.764Z",
       "isNew": true,
       "existing": false
     },
@@ -1828,7 +1828,7 @@
       },
       "createdAt": "2026-05-19T22:05:29Z",
       "updatedAt": "2026-11-23T13:16:53Z",
-      "firstSeenAt": "2026-12-25T15:32:50.300Z",
+      "firstSeenAt": "2026-12-26T14:45:06.764Z",
       "isNew": true,
       "existing": false
     },
@@ -1861,7 +1861,7 @@
       },
       "createdAt": "2026-09-30T22:25:28Z",
       "updatedAt": "2026-10-24T15:22:30Z",
-      "firstSeenAt": "2026-12-25T15:32:50.300Z",
+      "firstSeenAt": "2026-12-26T14:45:06.764Z",
       "isNew": true,
       "existing": false
     },
@@ -1894,7 +1894,7 @@
       },
       "createdAt": "2026-10-28T22:35:24Z",
       "updatedAt": "2026-11-20T18:10:45Z",
-      "firstSeenAt": "2026-12-25T15:32:50.300Z",
+      "firstSeenAt": "2026-12-26T14:45:06.764Z",
       "isNew": true,
       "existing": false
     },
@@ -1927,7 +1927,7 @@
       },
       "createdAt": "2026-10-18T14:07:16Z",
       "updatedAt": "2026-11-06T14:52:49Z",
-      "firstSeenAt": "2026-12-25T15:32:50.300Z",
+      "firstSeenAt": "2026-12-26T14:45:06.764Z",
       "isNew": true,
       "existing": false
     }
