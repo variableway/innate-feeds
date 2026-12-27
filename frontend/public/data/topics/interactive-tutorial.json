@@ -1,6 +1,6 @@
 {
   "topic": "interactive-tutorial",
-  "fetchedAt": "2026-12-26T14:41:42.630Z",
+  "fetchedAt": "2026-12-27T15:03:39.860Z",
   "count": 50,
   "newCount": 49,
   "existingCount": 1,
@@ -32,7 +32,7 @@
       },
       "createdAt": "2017-09-21T23:11:36Z",
       "updatedAt": "2026-12-22T16:26:29Z",
-      "firstSeenAt": "2026-12-26T14:41:42.630Z",
+      "firstSeenAt": "2026-12-27T15:03:39.860Z",
       "isNew": true,
       "existing": false
     },
@@ -62,7 +62,7 @@
       },
       "createdAt": "2023-11-21T15:07:05Z",
       "updatedAt": "2026-12-21T17:47:20Z",
-      "firstSeenAt": "2026-12-26T14:41:42.630Z",
+      "firstSeenAt": "2026-12-27T15:03:39.860Z",
       "isNew": true,
       "existing": false
     },
@@ -91,7 +91,7 @@
       },
       "createdAt": "2015-04-16T14:20:57Z",
       "updatedAt": "2026-11-26T10:53:21Z",
-      "firstSeenAt": "2026-12-26T14:41:42.630Z",
+      "firstSeenAt": "2026-12-27T15:03:39.860Z",
       "isNew": true,
       "existing": false
     },
@@ -130,7 +130,7 @@
       },
       "createdAt": "2024-09-21T17:20:42Z",
       "updatedAt": "2026-12-26T11:16:35Z",
-      "firstSeenAt": "2026-12-26T14:41:42.630Z",
+      "firstSeenAt": "2026-12-27T15:03:39.860Z",
       "isNew": true,
       "existing": false
     },
@@ -172,7 +172,7 @@
       },
       "createdAt": "2019-07-22T19:20:27Z",
       "updatedAt": "2026-12-08T10:59:59Z",
-      "firstSeenAt": "2026-12-26T14:41:42.630Z",
+      "firstSeenAt": "2026-12-27T15:03:39.860Z",
       "isNew": true,
       "existing": false
     },
@@ -213,7 +213,7 @@
       },
       "createdAt": "2020-01-15T05:55:58Z",
       "updatedAt": "2026-11-25T02:04:41Z",
-      "firstSeenAt": "2026-12-26T14:41:42.630Z",
+      "firstSeenAt": "2026-12-27T15:03:39.860Z",
       "isNew": true,
       "existing": false
     },
@@ -258,7 +258,7 @@
       },
       "createdAt": "2019-08-01T07:44:44Z",
       "updatedAt": "2026-10-31T17:22:21Z",
-      "firstSeenAt": "2026-12-26T14:41:42.630Z",
+      "firstSeenAt": "2026-12-27T15:03:39.860Z",
       "isNew": true,
       "existing": false
     },
@@ -299,7 +299,7 @@
       },
       "createdAt": "2019-08-21T05:50:43Z",
       "updatedAt": "2026-11-24T04:09:11Z",
-      "firstSeenAt": "2026-12-26T14:41:42.630Z",
+      "firstSeenAt": "2026-12-27T15:03:39.860Z",
       "isNew": true,
       "existing": false
     },
@@ -335,7 +335,7 @@
       },
       "createdAt": "2026-12-21T02:31:18Z",
       "updatedAt": "2026-12-26T06:55:36Z",
-      "firstSeenAt": "2026-12-26T14:41:42.630Z",
+      "firstSeenAt": "2026-12-27T15:03:39.860Z",
       "isNew": true,
       "existing": false
     },
@@ -378,7 +378,7 @@
       },
       "createdAt": "2026-04-07T03:37:02Z",
       "updatedAt": "2026-12-17T16:19:41Z",
-      "firstSeenAt": "2026-12-26T14:41:42.630Z",
+      "firstSeenAt": "2026-12-27T15:03:39.860Z",
       "isNew": true,
       "existing": true
     },
@@ -390,9 +390,9 @@
       "description": "面向开发者与初学者的 nano-vLLM 交互式源码教程 - 通过 13 个 HTML 互动实验 + 13 章中文教程理解大模型推理引擎",
       "url": "https://github.com/lora-sys/nano-vllm-interactive-guide",
       "homepage": "https://lora-sys.github.io/nano-vllm-interactive-guide/",
-      "stars": 45,
+      "stars": 46,
       "forks": 1,
-      "watchers": 45,
+      "watchers": 46,
       "language": "JavaScript",
       "topics": [
         "chinese",
@@ -412,8 +412,40 @@
         "url": "https://github.com/lora-sys"
       },
       "createdAt": "2026-08-02T14:49:28Z",
-      "updatedAt": "2026-12-07T11:41:45Z",
-      "firstSeenAt": "2026-12-26T14:41:42.630Z",
+      "updatedAt": "2026-12-26T18:16:45Z",
+      "firstSeenAt": "2026-12-27T15:03:39.860Z",
+      "isNew": true,
+      "existing": false
+    },
+    {
+      "id": "gh-topic-1511895876",
+      "repoId": 1511895876,
+      "fullName": "brunnojob/Star-badges",
+      "name": "Star-badges",
+      "description": "⭐ From a single star to a full contribution calendar. Explore Starstruck and Freebadges in two interactive demos with clickable chapters.",
+      "url": "https://github.com/brunnojob/Star-badges",
+      "homepage": "https://brunnojob.github.io/Star-badges/",
+      "stars": 43,
+      "forks": 0,
+      "watchers": 43,
+      "language": "JavaScript",
+      "topics": [
+        "contribution-graph",
+        "freebadges",
+        "github-achievements",
+        "github-pages",
+        "github-stars",
+        "interactive-tutorial",
+        "starstruck"
+      ],
+      "owner": {
+        "login": "brunnojob",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/169157603?v=4",
+        "url": "https://github.com/brunnojob"
+      },
+      "createdAt": "2026-12-25T23:04:25Z",
+      "updatedAt": "2026-12-27T12:21:10Z",
+      "firstSeenAt": "2026-12-27T15:03:39.860Z",
       "isNew": true,
       "existing": false
     },
@@ -447,7 +479,7 @@
       },
       "createdAt": "2026-10-24T06:51:23Z",
       "updatedAt": "2026-12-22T02:17:51Z",
-      "firstSeenAt": "2026-12-26T14:41:42.630Z",
+      "firstSeenAt": "2026-12-27T15:03:39.860Z",
       "isNew": true,
       "existing": false
     },
@@ -492,7 +524,7 @@
       },
       "createdAt": "2020-04-28T04:31:14Z",
       "updatedAt": "2026-10-22T10:48:53Z",
-      "firstSeenAt": "2026-12-26T14:41:42.630Z",
+      "firstSeenAt": "2026-12-27T15:03:39.860Z",
       "isNew": true,
       "existing": false
     },
@@ -528,7 +560,7 @@
       },
       "createdAt": "2019-08-20T08:22:29Z",
       "updatedAt": "2025-12-07T15:06:53Z",
-      "firstSeenAt": "2026-12-26T14:41:42.630Z",
+      "firstSeenAt": "2026-12-27T15:03:39.860Z",
       "isNew": true,
       "existing": false
     },
@@ -573,39 +605,7 @@
       },
       "createdAt": "2026-09-24T02:57:57Z",
       "updatedAt": "2026-12-21T00:35:51Z",
-      "firstSeenAt": "2026-12-26T14:41:42.630Z",
-      "isNew": true,
-      "existing": false
-    },
-    {
-      "id": "gh-topic-1511895876",
-      "repoId": 1511895876,
-      "fullName": "brunnojob/Star-badges",
-      "name": "Star-badges",
-      "description": "⭐ From a single star to a full contribution calendar. Explore Starstruck and Freebadges in two interactive demos with clickable chapters.",
-      "url": "https://github.com/brunnojob/Star-badges",
-      "homepage": "https://brunnojob.github.io/Star-badges/",
-      "stars": 31,
-      "forks": 0,
-      "watchers": 31,
-      "language": "JavaScript",
-      "topics": [
-        "contribution-graph",
-        "freebadges",
-        "github-achievements",
-        "github-pages",
-        "github-stars",
-        "interactive-tutorial",
-        "starstruck"
-      ],
-      "owner": {
-        "login": "brunnojob",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/169157603?v=4",
-        "url": "https://github.com/brunnojob"
-      },
-      "createdAt": "2026-12-25T23:04:25Z",
-      "updatedAt": "2026-12-26T14:17:16Z",
-      "firstSeenAt": "2026-12-26T14:41:42.630Z",
+      "firstSeenAt": "2026-12-27T15:03:39.860Z",
       "isNew": true,
       "existing": false
     },
@@ -636,7 +636,7 @@
       },
       "createdAt": "2016-10-15T21:40:10Z",
       "updatedAt": "2026-11-17T15:31:46Z",
-      "firstSeenAt": "2026-12-26T14:41:42.630Z",
+      "firstSeenAt": "2026-12-27T15:03:39.860Z",
       "isNew": true,
       "existing": false
     },
@@ -674,7 +674,7 @@
       },
       "createdAt": "2025-12-03T13:47:50Z",
       "updatedAt": "2026-12-11T04:46:31Z",
-      "firstSeenAt": "2026-12-26T14:41:42.630Z",
+      "firstSeenAt": "2026-12-27T15:03:39.860Z",
       "isNew": true,
       "existing": false
     },
@@ -705,7 +705,7 @@
       },
       "createdAt": "2020-10-11T02:14:51Z",
       "updatedAt": "2026-12-24T00:45:35Z",
-      "firstSeenAt": "2026-12-26T14:41:42.630Z",
+      "firstSeenAt": "2026-12-27T15:03:39.860Z",
       "isNew": true,
       "existing": false
     },
@@ -741,7 +741,7 @@
       },
       "createdAt": "2018-10-30T05:01:35Z",
       "updatedAt": "2026-12-12T15:54:35Z",
-      "firstSeenAt": "2026-12-26T14:41:42.630Z",
+      "firstSeenAt": "2026-12-27T15:03:39.860Z",
       "isNew": true,
       "existing": false
     },
@@ -773,7 +773,7 @@
       },
       "createdAt": "2024-08-13T06:54:31Z",
       "updatedAt": "2026-10-02T08:04:53Z",
-      "firstSeenAt": "2026-12-26T14:41:42.630Z",
+      "firstSeenAt": "2026-12-27T15:03:39.860Z",
       "isNew": true,
       "existing": false
     },
@@ -806,7 +806,7 @@
       },
       "createdAt": "2017-04-10T17:58:14Z",
       "updatedAt": "2026-12-26T00:02:20Z",
-      "firstSeenAt": "2026-12-26T14:41:42.630Z",
+      "firstSeenAt": "2026-12-27T15:03:39.860Z",
       "isNew": true,
       "existing": false
     },
@@ -836,7 +836,7 @@
       },
       "createdAt": "2026-10-09T10:26:00Z",
       "updatedAt": "2026-12-06T19:50:54Z",
-      "firstSeenAt": "2026-12-26T14:41:42.630Z",
+      "firstSeenAt": "2026-12-27T15:03:39.860Z",
       "isNew": true,
       "existing": false
     },
@@ -877,7 +877,7 @@
       },
       "createdAt": "2026-10-05T14:35:40Z",
       "updatedAt": "2026-11-16T10:19:10Z",
-      "firstSeenAt": "2026-12-26T14:41:42.630Z",
+      "firstSeenAt": "2026-12-27T15:03:39.860Z",
       "isNew": true,
       "existing": false
     },
@@ -909,7 +909,7 @@
       },
       "createdAt": "2017-09-26T17:33:23Z",
       "updatedAt": "2026-11-29T06:39:07Z",
-      "firstSeenAt": "2026-12-26T14:41:42.630Z",
+      "firstSeenAt": "2026-12-27T15:03:39.860Z",
       "isNew": true,
       "existing": false
     },
@@ -944,7 +944,7 @@
       },
       "createdAt": "2026-12-05T16:56:06Z",
       "updatedAt": "2026-12-24T08:37:20Z",
-      "firstSeenAt": "2026-12-26T14:41:42.630Z",
+      "firstSeenAt": "2026-12-27T15:03:39.860Z",
       "isNew": true,
       "existing": false
     },
@@ -988,7 +988,7 @@
       },
       "createdAt": "2026-04-01T17:23:21Z",
       "updatedAt": "2026-12-19T00:52:31Z",
-      "firstSeenAt": "2026-12-26T14:41:42.630Z",
+      "firstSeenAt": "2026-12-27T15:03:39.860Z",
       "isNew": true,
       "existing": false
     },
@@ -1016,7 +1016,7 @@
       },
       "createdAt": "2017-04-01T20:28:49Z",
       "updatedAt": "2025-10-05T15:02:28Z",
-      "firstSeenAt": "2026-12-26T14:41:42.630Z",
+      "firstSeenAt": "2026-12-27T15:03:39.860Z",
       "isNew": true,
       "existing": false
     },
@@ -1058,7 +1058,7 @@
       },
       "createdAt": "2026-12-09T16:22:38Z",
       "updatedAt": "2026-12-22T22:52:32Z",
-      "firstSeenAt": "2026-12-26T14:41:42.630Z",
+      "firstSeenAt": "2026-12-27T15:03:39.860Z",
       "isNew": true,
       "existing": false
     },
@@ -1091,7 +1091,7 @@
       },
       "createdAt": "2016-02-05T20:29:41Z",
       "updatedAt": "2026-06-22T15:42:39Z",
-      "firstSeenAt": "2026-12-26T14:41:42.630Z",
+      "firstSeenAt": "2026-12-27T15:03:39.860Z",
       "isNew": true,
       "existing": false
     },
@@ -1126,7 +1126,7 @@
       },
       "createdAt": "2026-10-13T09:21:04Z",
       "updatedAt": "2026-11-28T09:19:37Z",
-      "firstSeenAt": "2026-12-26T14:41:42.630Z",
+      "firstSeenAt": "2026-12-27T15:03:39.860Z",
       "isNew": true,
       "existing": false
     },
@@ -1161,7 +1161,7 @@
       },
       "createdAt": "2026-08-22T17:48:02Z",
       "updatedAt": "2026-12-23T20:51:37Z",
-      "firstSeenAt": "2026-12-26T14:41:42.630Z",
+      "firstSeenAt": "2026-12-27T15:03:39.860Z",
       "isNew": true,
       "existing": false
     },
@@ -1204,7 +1204,7 @@
       },
       "createdAt": "2026-10-19T06:08:29Z",
       "updatedAt": "2026-11-23T21:08:10Z",
-      "firstSeenAt": "2026-12-26T14:41:42.630Z",
+      "firstSeenAt": "2026-12-27T15:03:39.860Z",
       "isNew": true,
       "existing": false
     },
@@ -1249,7 +1249,7 @@
       },
       "createdAt": "2026-11-02T18:05:18Z",
       "updatedAt": "2026-11-21T14:54:35Z",
-      "firstSeenAt": "2026-12-26T14:41:42.630Z",
+      "firstSeenAt": "2026-12-27T15:03:39.860Z",
       "isNew": true,
       "existing": false
     },
@@ -1286,7 +1286,7 @@
       },
       "createdAt": "2026-12-19T03:36:28Z",
       "updatedAt": "2026-12-22T14:30:05Z",
-      "firstSeenAt": "2026-12-26T14:41:42.630Z",
+      "firstSeenAt": "2026-12-27T15:03:39.860Z",
       "isNew": true,
       "existing": false
     },
@@ -1314,7 +1314,7 @@
       },
       "createdAt": "2026-12-01T15:50:03Z",
       "updatedAt": "2026-12-05T09:32:09Z",
-      "firstSeenAt": "2026-12-26T14:41:42.630Z",
+      "firstSeenAt": "2026-12-27T15:03:39.860Z",
       "isNew": true,
       "existing": false
     },
@@ -1350,7 +1350,37 @@
       },
       "createdAt": "2026-10-06T08:58:19Z",
       "updatedAt": "2026-12-24T07:20:03Z",
-      "firstSeenAt": "2026-12-26T14:41:42.630Z",
+      "firstSeenAt": "2026-12-27T15:03:39.860Z",
+      "isNew": true,
+      "existing": false
+    },
+    {
+      "id": "gh-topic-1116655073",
+      "repoId": 1116655073,
+      "fullName": "muellerberndt/starklab",
+      "name": "starklab",
+      "description": "Interactive lessons on STARK proof concepts, finite fields, commitments and FRI. An educational toy implementation from Pragma Research.",
+      "url": "https://github.com/muellerberndt/starklab",
+      "homepage": "https://floatingpragma.ai/starklab/",
+      "stars": 4,
+      "forks": 2,
+      "watchers": 4,
+      "language": "TypeScript",
+      "topics": [
+        "cryptography",
+        "education",
+        "interactive-tutorial",
+        "stark",
+        "zero-knowledge-proofs"
+      ],
+      "owner": {
+        "login": "muellerberndt",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/5194767?v=4",
+        "url": "https://github.com/muellerberndt"
+      },
+      "createdAt": "2025-12-15T07:33:17Z",
+      "updatedAt": "2026-11-11T05:18:32Z",
+      "firstSeenAt": "2026-12-27T15:03:39.860Z",
       "isNew": true,
       "existing": false
     },
@@ -1395,37 +1425,7 @@
       },
       "createdAt": "2026-06-19T07:27:14Z",
       "updatedAt": "2026-10-29T09:55:07Z",
-      "firstSeenAt": "2026-12-26T14:41:42.630Z",
-      "isNew": true,
-      "existing": false
-    },
-    {
-      "id": "gh-topic-1116655073",
-      "repoId": 1116655073,
-      "fullName": "muellerberndt/starklab",
-      "name": "starklab",
-      "description": "Interactive lessons on STARK proof concepts, finite fields, commitments and FRI. An educational toy implementation from Pragma Research.",
-      "url": "https://github.com/muellerberndt/starklab",
-      "homepage": "https://floatingpragma.ai/starklab/",
-      "stars": 4,
-      "forks": 2,
-      "watchers": 4,
-      "language": "TypeScript",
-      "topics": [
-        "cryptography",
-        "education",
-        "interactive-tutorial",
-        "stark",
-        "zero-knowledge-proofs"
-      ],
-      "owner": {
-        "login": "muellerberndt",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/5194767?v=4",
-        "url": "https://github.com/muellerberndt"
-      },
-      "createdAt": "2025-12-15T07:33:17Z",
-      "updatedAt": "2026-11-11T05:18:32Z",
-      "firstSeenAt": "2026-12-26T14:41:42.630Z",
+      "firstSeenAt": "2026-12-27T15:03:39.860Z",
       "isNew": true,
       "existing": false
     },
@@ -1464,7 +1464,7 @@
       },
       "createdAt": "2026-10-10T03:44:39Z",
       "updatedAt": "2026-12-05T23:24:17Z",
-      "firstSeenAt": "2026-12-26T14:41:42.630Z",
+      "firstSeenAt": "2026-12-27T15:03:39.860Z",
       "isNew": true,
       "existing": false
     },
@@ -1500,7 +1500,7 @@
       },
       "createdAt": "2026-09-28T06:51:14Z",
       "updatedAt": "2026-11-21T20:36:59Z",
-      "firstSeenAt": "2026-12-26T14:41:42.630Z",
+      "firstSeenAt": "2026-12-27T15:03:39.860Z",
       "isNew": true,
       "existing": false
     },
@@ -1529,7 +1529,7 @@
       },
       "createdAt": "2020-10-12T08:16:05Z",
       "updatedAt": "2025-07-25T07:50:52Z",
-      "firstSeenAt": "2026-12-26T14:41:42.630Z",
+      "firstSeenAt": "2026-12-27T15:03:39.860Z",
       "isNew": true,
       "existing": false
     },
@@ -1560,7 +1560,7 @@
       },
       "createdAt": "2016-03-15T20:59:35Z",
       "updatedAt": "2021-09-14T16:41:40Z",
-      "firstSeenAt": "2026-12-26T14:41:42.630Z",
+      "firstSeenAt": "2026-12-27T15:03:39.860Z",
       "isNew": true,
       "existing": false
     },
@@ -1598,7 +1598,7 @@
       },
       "createdAt": "2018-01-15T02:47:53Z",
       "updatedAt": "2026-07-16T02:41:28Z",
-      "firstSeenAt": "2026-12-26T14:41:42.630Z",
+      "firstSeenAt": "2026-12-27T15:03:39.860Z",
       "isNew": true,
       "existing": false
     },
@@ -1638,7 +1638,7 @@
       },
       "createdAt": "2026-03-22T16:13:28Z",
       "updatedAt": "2026-10-31T05:19:46Z",
-      "firstSeenAt": "2026-12-26T14:41:42.630Z",
+      "firstSeenAt": "2026-12-27T15:03:39.860Z",
       "isNew": true,
       "existing": false
     },
@@ -1673,7 +1673,7 @@
       },
       "createdAt": "2026-10-08T15:04:03Z",
       "updatedAt": "2026-10-29T10:35:57Z",
-      "firstSeenAt": "2026-12-26T14:41:42.630Z",
+      "firstSeenAt": "2026-12-27T15:03:39.860Z",
       "isNew": true,
       "existing": false
     },
@@ -1708,40 +1708,7 @@
       },
       "createdAt": "2026-05-15T03:18:38Z",
       "updatedAt": "2026-05-15T03:40:42Z",
-      "firstSeenAt": "2026-12-26T14:41:42.630Z",
-      "isNew": true,
-      "existing": false
-    },
-    {
-      "id": "gh-topic-1335286465",
-      "repoId": 1335286465,
-      "fullName": "MrBaoboer/3D-Bike-Builder",
-      "name": "3D-Bike-Builder",
-      "description": "「3D分步交互平台」数字化说明书系列：组装一台山地自行车",
-      "url": "https://github.com/MrBaoboer/3D-Bike-Builder",
-      "homepage": "https://build-bike.vercel.app",
-      "stars": 2,
-      "forks": 1,
-      "watchers": 2,
-      "language": "JavaScript",
-      "topics": [
-        "3d",
-        "assembly",
-        "bicycle",
-        "education",
-        "interactive-tutorial",
-        "threejs",
-        "vite",
-        "webgl"
-      ],
-      "owner": {
-        "login": "MrBaoboer",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/272576744?v=4",
-        "url": "https://github.com/MrBaoboer"
-      },
-      "createdAt": "2026-08-15T17:36:59Z",
-      "updatedAt": "2026-11-06T10:03:38Z",
-      "firstSeenAt": "2026-12-26T14:41:42.630Z",
+      "firstSeenAt": "2026-12-27T15:03:39.860Z",
       "isNew": true,
       "existing": false
     },
@@ -1771,7 +1738,7 @@
       },
       "createdAt": "2026-02-18T15:21:05Z",
       "updatedAt": "2026-11-11T03:00:57Z",
-      "firstSeenAt": "2026-12-26T14:41:42.630Z",
+      "firstSeenAt": "2026-12-27T15:03:39.860Z",
       "isNew": true,
       "existing": false
     },
@@ -1801,7 +1768,39 @@
       },
       "createdAt": "2026-12-04T16:54:48Z",
       "updatedAt": "2026-12-16T07:35:51Z",
-      "firstSeenAt": "2026-12-26T14:41:42.630Z",
+      "firstSeenAt": "2026-12-27T15:03:39.860Z",
+      "isNew": true,
+      "existing": false
+    },
+    {
+      "id": "gh-topic-980736932",
+      "repoId": 980736932,
+      "fullName": "tact-lang/tour",
+      "name": "tour",
+      "description": "WIP: 🎓 Learn Tact in your browser with an interactive tour",
+      "url": "https://github.com/tact-lang/tour",
+      "homepage": "https://tour.tact-lang.org",
+      "stars": 2,
+      "forks": 0,
+      "watchers": 2,
+      "language": "TypeScript",
+      "topics": [
+        "interactive-tutorial",
+        "onboarding",
+        "tact",
+        "tact-by-example",
+        "ton-blockchain",
+        "tour",
+        "tutorial"
+      ],
+      "owner": {
+        "login": "tact-lang",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/104382459?v=4",
+        "url": "https://github.com/tact-lang"
+      },
+      "createdAt": "2025-05-09T16:15:59Z",
+      "updatedAt": "2026-07-08T14:54:44Z",
+      "firstSeenAt": "2026-12-27T15:03:39.860Z",
       "isNew": true,
       "existing": false
     }
