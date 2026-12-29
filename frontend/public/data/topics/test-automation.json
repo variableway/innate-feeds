@@ -1,6 +1,6 @@
 {
   "topic": "test-automation",
-  "fetchedAt": "2026-12-28T18:35:40.868Z",
+  "fetchedAt": "2026-12-29T16:17:18.725Z",
   "count": 50,
   "newCount": 43,
   "existingCount": 7,
@@ -13,9 +13,9 @@
       "description": "Playwright is a framework for Web Testing and Automation. It allows testing Chromium, Firefox and WebKit with a single API. ",
       "url": "https://github.com/microsoft/playwright",
       "homepage": "https://playwright.dev",
-      "stars": 103716,
-      "forks": 7354,
-      "watchers": 103716,
+      "stars": 103811,
+      "forks": 7366,
+      "watchers": 103811,
       "language": "TypeScript",
       "topics": [
         "automation",
@@ -40,8 +40,8 @@
         "url": "https://github.com/microsoft"
       },
       "createdAt": "2019-11-15T18:32:42Z",
-      "updatedAt": "2026-12-28T18:33:41Z",
-      "firstSeenAt": "2026-12-28T18:35:40.868Z",
+      "updatedAt": "2026-12-29T16:10:00Z",
+      "firstSeenAt": "2026-12-29T16:17:18.725Z",
       "isNew": true,
       "existing": false
     },
@@ -53,9 +53,9 @@
       "description": "Fast, easy and reliable testing for anything that runs in a browser.",
       "url": "https://github.com/cypress-io/cypress",
       "homepage": "https://cypress.io",
-      "stars": 51127,
-      "forks": 3555,
-      "watchers": 51127,
+      "stars": 51126,
+      "forks": 3556,
+      "watchers": 51126,
       "language": "TypeScript",
       "topics": [
         "ai-testing",
@@ -85,8 +85,8 @@
         "url": "https://github.com/cypress-io"
       },
       "createdAt": "2015-03-04T00:46:28Z",
-      "updatedAt": "2026-12-28T17:45:00Z",
-      "firstSeenAt": "2026-12-28T18:35:40.868Z",
+      "updatedAt": "2026-12-29T16:16:25Z",
+      "firstSeenAt": "2026-12-29T16:17:18.725Z",
       "isNew": true,
       "existing": true
     },
@@ -98,9 +98,9 @@
       "description": "Cross-platform automation framework for all kinds of apps, built on top of the W3C WebDriver protocol",
       "url": "https://github.com/appium/appium",
       "homepage": "http://appium.io/",
-      "stars": 22391,
-      "forks": 6321,
-      "watchers": 22391,
+      "stars": 22392,
+      "forks": 6323,
+      "watchers": 22392,
       "language": "TypeScript",
       "topics": [
         "android",
@@ -118,8 +118,8 @@
         "url": "https://github.com/appium"
       },
       "createdAt": "2013-01-09T22:49:50Z",
-      "updatedAt": "2026-12-28T13:34:23Z",
-      "firstSeenAt": "2026-12-28T18:35:40.868Z",
+      "updatedAt": "2026-12-28T21:01:51Z",
+      "firstSeenAt": "2026-12-29T16:17:18.725Z",
       "isNew": true,
       "existing": false
     },
@@ -131,9 +131,9 @@
       "description": "Open-source platform for creating safe, isolated production sandboxes for API, integration, and E2E testing.",
       "url": "https://github.com/keploy/keploy",
       "homepage": "https://keploy.io",
-      "stars": 20501,
-      "forks": 2530,
-      "watchers": 20501,
+      "stars": 20502,
+      "forks": 2535,
+      "watchers": 20502,
       "language": "Go",
       "topics": [
         "agentic-ai",
@@ -157,8 +157,8 @@
         "url": "https://github.com/keploy"
       },
       "createdAt": "2022-01-19T10:40:31Z",
-      "updatedAt": "2026-12-28T16:48:38Z",
-      "firstSeenAt": "2026-12-28T18:35:40.868Z",
+      "updatedAt": "2026-12-29T13:55:32Z",
+      "firstSeenAt": "2026-12-29T16:17:18.725Z",
       "isNew": true,
       "existing": true
     },
@@ -170,9 +170,9 @@
       "description": "ARTEMIS turns natural-language instructions into reliable Android automation. It automates end-to-end workflows, captures logs, and integrates seamlessly with AI coding assistants such as Antigravity, Codex, and Claude Code.  It also achieves 99%+ success rate on AndroidWorld Benchmark.",
       "url": "https://github.com/google/artemis",
       "homepage": null,
-      "stars": 19879,
-      "forks": 2254,
-      "watchers": 19879,
+      "stars": 19905,
+      "forks": 2260,
+      "watchers": 19905,
       "language": "Python",
       "topics": [
         "ai-agents",
@@ -187,45 +187,8 @@
         "url": "https://github.com/google"
       },
       "createdAt": "2026-08-13T17:59:37Z",
-      "updatedAt": "2026-12-28T18:27:12Z",
-      "firstSeenAt": "2026-12-28T18:35:40.868Z",
-      "isNew": true,
-      "existing": false
-    },
-    {
-      "id": "gh-topic-6207167",
-      "repoId": 6207167,
-      "fullName": "mockito/mockito",
-      "name": "mockito",
-      "description": "Most popular Mocking framework for unit tests written in Java",
-      "url": "https://github.com/mockito/mockito",
-      "homepage": "http://mockito.org",
-      "stars": 15447,
-      "forks": 2697,
-      "watchers": 15447,
-      "language": "Java",
-      "topics": [
-        "java",
-        "java-library",
-        "mock",
-        "mock-library",
-        "mocking",
-        "mocking-framework",
-        "mockito",
-        "mocks",
-        "test-automation",
-        "test-driven-development",
-        "testing",
-        "testing-tools"
-      ],
-      "owner": {
-        "login": "mockito",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/2054056?v=4",
-        "url": "https://github.com/mockito"
-      },
-      "createdAt": "2012-10-13T20:27:12Z",
-      "updatedAt": "2026-12-24T17:13:14Z",
-      "firstSeenAt": "2026-12-28T18:35:40.868Z",
+      "updatedAt": "2026-12-29T15:54:10Z",
+      "firstSeenAt": "2026-12-29T16:17:18.725Z",
       "isNew": true,
       "existing": false
     },
@@ -237,9 +200,9 @@
       "description": "e2e (e2e.com) is an open source testing framework for web, mobile and desktop. Use precise locators, plain-language steps, or mix both in one test.",
       "url": "https://github.com/e2e-inc/e2e",
       "homepage": "https://e2e.com",
-      "stars": 15426,
+      "stars": 15451,
       "forks": 917,
-      "watchers": 15426,
+      "watchers": 15451,
       "language": "TypeScript",
       "topics": [
         "agentic-testing",
@@ -265,8 +228,45 @@
         "url": "https://github.com/e2e-inc"
       },
       "createdAt": "2026-07-22T09:29:04Z",
-      "updatedAt": "2026-12-28T18:35:35Z",
-      "firstSeenAt": "2026-12-28T18:35:40.868Z",
+      "updatedAt": "2026-12-29T15:07:14Z",
+      "firstSeenAt": "2026-12-29T16:17:18.725Z",
+      "isNew": true,
+      "existing": false
+    },
+    {
+      "id": "gh-topic-6207167",
+      "repoId": 6207167,
+      "fullName": "mockito/mockito",
+      "name": "mockito",
+      "description": "Most popular Mocking framework for unit tests written in Java",
+      "url": "https://github.com/mockito/mockito",
+      "homepage": "http://mockito.org",
+      "stars": 15445,
+      "forks": 2698,
+      "watchers": 15445,
+      "language": "Java",
+      "topics": [
+        "java",
+        "java-library",
+        "mock",
+        "mock-library",
+        "mocking",
+        "mocking-framework",
+        "mockito",
+        "mocks",
+        "test-automation",
+        "test-driven-development",
+        "testing",
+        "testing-tools"
+      ],
+      "owner": {
+        "login": "mockito",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/2054056?v=4",
+        "url": "https://github.com/mockito"
+      },
+      "createdAt": "2012-10-13T20:27:12Z",
+      "updatedAt": "2026-12-29T16:04:52Z",
+      "firstSeenAt": "2026-12-29T16:17:18.725Z",
       "isNew": true,
       "existing": false
     },
@@ -278,9 +278,9 @@
       "description": "MeterSphere 是新一代的开源持续测试工具，内置 AI 助手，让软件测试工作更简单、更高效，不再成为持续交付的瓶颈。",
       "url": "https://github.com/metersphere/metersphere",
       "homepage": "https://metersphere.io/",
-      "stars": 13699,
-      "forks": 2850,
-      "watchers": 13699,
+      "stars": 13700,
+      "forks": 2849,
+      "watchers": 13700,
       "language": "Java",
       "topics": [
         "api-testing",
@@ -301,8 +301,8 @@
         "url": "https://github.com/metersphere"
       },
       "createdAt": "2020-02-03T02:06:12Z",
-      "updatedAt": "2026-12-28T01:56:36Z",
-      "firstSeenAt": "2026-12-28T18:35:40.868Z",
+      "updatedAt": "2026-12-29T11:25:16Z",
+      "firstSeenAt": "2026-12-29T16:17:18.725Z",
       "isNew": true,
       "existing": false
     },
@@ -314,9 +314,9 @@
       "description": "APIs for browser automation, E2E testing, and evading bot-detection. Includes CDP Mode: Stealthy config for chromium-based browsers that passes every bot-detection test.",
       "url": "https://github.com/seleniumbase/SeleniumBase",
       "homepage": "https://seleniumbase.io",
-      "stars": 13355,
+      "stars": 13357,
       "forks": 1618,
-      "watchers": 13355,
+      "watchers": 13357,
       "language": "Python",
       "topics": [
         "bot-detection",
@@ -342,8 +342,8 @@
         "url": "https://github.com/seleniumbase"
       },
       "createdAt": "2014-03-04T23:07:33Z",
-      "updatedAt": "2026-12-28T14:05:13Z",
-      "firstSeenAt": "2026-12-28T18:35:40.868Z",
+      "updatedAt": "2026-12-29T15:45:27Z",
+      "firstSeenAt": "2026-12-29T16:17:18.725Z",
       "isNew": true,
       "existing": false
     },
@@ -356,7 +356,7 @@
       "url": "https://github.com/wix/Detox",
       "homepage": "https://wix.github.io/Detox/",
       "stars": 12067,
-      "forks": 1897,
+      "forks": 1896,
       "watchers": 12067,
       "language": "JavaScript",
       "topics": [
@@ -379,7 +379,7 @@
       },
       "createdAt": "2016-06-15T11:58:01Z",
       "updatedAt": "2026-12-28T11:17:04Z",
-      "firstSeenAt": "2026-12-28T18:35:40.868Z",
+      "firstSeenAt": "2026-12-29T16:17:18.725Z",
       "isNew": true,
       "existing": false
     },
@@ -414,7 +414,7 @@
       },
       "createdAt": "2015-04-20T13:43:28Z",
       "updatedAt": "2026-12-24T08:26:36Z",
-      "firstSeenAt": "2026-12-28T18:35:40.868Z",
+      "firstSeenAt": "2026-12-29T16:17:18.725Z",
       "isNew": true,
       "existing": false
     },
@@ -426,9 +426,9 @@
       "description": "UI Automation Framework for Games and Apps",
       "url": "https://github.com/AirtestProject/Airtest",
       "homepage": "http://airtest.netease.com/",
-      "stars": 9716,
+      "stars": 9717,
       "forks": 1462,
-      "watchers": 9716,
+      "watchers": 9717,
       "language": "Python",
       "topics": [
         "android",
@@ -447,8 +447,8 @@
         "url": "https://github.com/AirtestProject"
       },
       "createdAt": "2018-01-24T04:00:35Z",
-      "updatedAt": "2026-12-27T12:10:23Z",
-      "firstSeenAt": "2026-12-28T18:35:40.868Z",
+      "updatedAt": "2026-12-29T01:26:24Z",
+      "firstSeenAt": "2026-12-29T16:17:18.725Z",
       "isNew": true,
       "existing": true
     },
@@ -461,7 +461,7 @@
       "url": "https://github.com/karatelabs/karate",
       "homepage": "https://docs.karatelabs.io",
       "stars": 9037,
-      "forks": 2053,
+      "forks": 2054,
       "watchers": 9037,
       "language": "Java",
       "topics": [
@@ -489,7 +489,7 @@
       },
       "createdAt": "2017-02-07T15:59:17Z",
       "updatedAt": "2026-12-26T14:28:16Z",
-      "firstSeenAt": "2026-12-28T18:35:40.868Z",
+      "firstSeenAt": "2026-12-29T16:17:18.725Z",
       "isNew": true,
       "existing": false
     },
@@ -501,9 +501,9 @@
       "description": "Testcontainers is a Java library that supports JUnit tests, providing lightweight, throwaway instances of common databases, Selenium web browsers, or anything else that can run in a Docker container.",
       "url": "https://github.com/testcontainers/testcontainers-java",
       "homepage": "https://testcontainers.org",
-      "stars": 8811,
+      "stars": 8810,
       "forks": 1991,
-      "watchers": 8811,
+      "watchers": 8810,
       "language": "Java",
       "topics": [
         "docker",
@@ -522,8 +522,8 @@
         "url": "https://github.com/testcontainers"
       },
       "createdAt": "2015-04-12T12:44:59Z",
-      "updatedAt": "2026-12-28T16:20:03Z",
-      "firstSeenAt": "2026-12-28T18:35:40.868Z",
+      "updatedAt": "2026-12-29T13:49:43Z",
+      "firstSeenAt": "2026-12-29T16:17:18.725Z",
       "isNew": true,
       "existing": false
     },
@@ -535,9 +535,9 @@
       "description": "A curated list of awesome test automation frameworks, tools, libraries, and software for different programming languages. Sponsored by https://zapple.tech and https://automated-testing.info",
       "url": "https://github.com/atinfo/awesome-test-automation",
       "homepage": "https://testomat.io",
-      "stars": 7250,
-      "forks": 1603,
-      "watchers": 7250,
+      "stars": 7251,
+      "forks": 1606,
+      "watchers": 7251,
       "language": null,
       "topics": [
         "android",
@@ -567,8 +567,8 @@
         "url": "https://github.com/atinfo"
       },
       "createdAt": "2015-01-28T16:56:00Z",
-      "updatedAt": "2026-12-28T04:15:26Z",
-      "firstSeenAt": "2026-12-28T18:35:40.868Z",
+      "updatedAt": "2026-12-29T08:30:51Z",
+      "firstSeenAt": "2026-12-29T16:17:18.725Z",
       "isNew": true,
       "existing": false
     },
@@ -580,9 +580,9 @@
       "description": "SoloPi 自动化测试工具",
       "url": "https://github.com/alipay/SoloPi",
       "homepage": "https://www.solopi.cn/",
-      "stars": 7213,
-      "forks": 1271,
-      "watchers": 7213,
+      "stars": 7240,
+      "forks": 1272,
+      "watchers": 7240,
       "language": "Kotlin",
       "topics": [
         "adb",
@@ -601,8 +601,8 @@
         "url": "https://github.com/alipay"
       },
       "createdAt": "2019-03-14T15:32:49Z",
-      "updatedAt": "2026-12-28T18:01:52Z",
-      "firstSeenAt": "2026-12-28T18:35:40.868Z",
+      "updatedAt": "2026-12-29T15:39:10Z",
+      "firstSeenAt": "2026-12-29T16:17:18.725Z",
       "isNew": true,
       "existing": false
     },
@@ -614,9 +614,9 @@
       "description": "Java DSL for easy testing of REST services",
       "url": "https://github.com/rest-assured/rest-assured",
       "homepage": null,
-      "stars": 7150,
-      "forks": 1949,
-      "watchers": 7150,
+      "stars": 7151,
+      "forks": 1950,
+      "watchers": 7151,
       "language": "Java",
       "topics": [
         "groovy",
@@ -636,8 +636,8 @@
         "url": "https://github.com/rest-assured"
       },
       "createdAt": "2010-10-21T08:35:43Z",
-      "updatedAt": "2026-12-25T02:23:37Z",
-      "firstSeenAt": "2026-12-28T18:35:40.868Z",
+      "updatedAt": "2026-12-29T14:04:33Z",
+      "firstSeenAt": "2026-12-29T16:17:18.725Z",
       "isNew": true,
       "existing": false
     },
@@ -650,7 +650,7 @@
       "url": "https://github.com/web-platform-tests/wpt",
       "homepage": "https://web-platform-tests.org/",
       "stars": 6376,
-      "forks": 4131,
+      "forks": 4133,
       "watchers": 6376,
       "language": "HTML",
       "topics": [
@@ -681,7 +681,52 @@
       },
       "createdAt": "2012-03-04T12:58:11Z",
       "updatedAt": "2026-12-28T17:12:33Z",
-      "firstSeenAt": "2026-12-28T18:35:40.868Z",
+      "firstSeenAt": "2026-12-29T16:17:18.725Z",
+      "isNew": true,
+      "existing": false
+    },
+    {
+      "id": "gh-topic-1460452633",
+      "repoId": 1460452633,
+      "fullName": "pierridotite/mobile-agent-testers",
+      "name": "mobile-agent-testers",
+      "description": "AI testers that use your mobile app like real users. 20 Claude Code agents on 20 iOS and Android phones, in parallel, on GitHub Actions. They report broken flows, translation, layout and accessibility bugs.",
+      "url": "https://github.com/pierridotite/mobile-agent-testers",
+      "homepage": "https://pierridotite.github.io/explore-compile-replay/",
+      "stars": 5774,
+      "forks": 685,
+      "watchers": 5774,
+      "language": "Python",
+      "topics": [
+        "accessibility-testing",
+        "ai-agents",
+        "ai-testing",
+        "android",
+        "android-emulator",
+        "claude",
+        "claude-code",
+        "e2e-testing",
+        "exploratory-testing",
+        "expo",
+        "flutter",
+        "github-actions",
+        "ios",
+        "ios-simulator",
+        "llm",
+        "mobile-testing",
+        "qa",
+        "react-native",
+        "test-automation",
+        "ui-testing"
+      ],
+      "owner": {
+        "login": "pierridotite",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/132000863?v=4",
+        "url": "https://github.com/pierridotite"
+      },
+      "createdAt": "2026-11-16T19:11:44Z",
+      "updatedAt": "2026-12-29T16:16:01Z",
+      "firstSeenAt": "2026-12-29T16:17:18.725Z",
       "isNew": true,
       "existing": false
     },
@@ -708,8 +753,8 @@
         "url": "https://github.com/eradman"
       },
       "createdAt": "2018-03-27T12:32:31Z",
-      "updatedAt": "2026-12-28T09:11:10Z",
-      "firstSeenAt": "2026-12-28T18:35:40.868Z",
+      "updatedAt": "2026-12-29T14:57:09Z",
+      "firstSeenAt": "2026-12-29T16:17:18.725Z",
       "isNew": true,
       "existing": false
     },
@@ -747,7 +792,7 @@
       },
       "createdAt": "2024-09-18T20:44:05Z",
       "updatedAt": "2026-12-25T21:23:29Z",
-      "firstSeenAt": "2026-12-28T18:35:40.868Z",
+      "firstSeenAt": "2026-12-29T16:17:18.725Z",
       "isNew": true,
       "existing": true
     },
@@ -759,9 +804,9 @@
       "description": "Qodo-Cover: An AI-Powered Tool for Automated Test Generation and Code Coverage Enhancement! 💻🤖🧪🐞",
       "url": "https://github.com/qodo-ai/qodo-cover",
       "homepage": "https://qodo.ai/",
-      "stars": 5698,
+      "stars": 5697,
       "forks": 580,
-      "watchers": 5698,
+      "watchers": 5697,
       "language": "Python",
       "topics": [
         "agents",
@@ -775,53 +820,8 @@
         "url": "https://github.com/qodo-ai"
       },
       "createdAt": "2024-05-18T09:34:18Z",
-      "updatedAt": "2026-12-28T12:16:55Z",
-      "firstSeenAt": "2026-12-28T18:35:40.868Z",
-      "isNew": true,
-      "existing": false
-    },
-    {
-      "id": "gh-topic-1460452633",
-      "repoId": 1460452633,
-      "fullName": "pierridotite/mobile-agent-testers",
-      "name": "mobile-agent-testers",
-      "description": "AI testers that use your mobile app like real users. 20 Claude Code agents on 20 iOS and Android phones, in parallel, on GitHub Actions. They report broken flows, translation, layout and accessibility bugs.",
-      "url": "https://github.com/pierridotite/mobile-agent-testers",
-      "homepage": "https://pierridotite.github.io/explore-compile-replay/",
-      "stars": 5615,
-      "forks": 677,
-      "watchers": 5615,
-      "language": "Python",
-      "topics": [
-        "accessibility-testing",
-        "ai-agents",
-        "ai-testing",
-        "android",
-        "android-emulator",
-        "claude",
-        "claude-code",
-        "e2e-testing",
-        "exploratory-testing",
-        "expo",
-        "flutter",
-        "github-actions",
-        "ios",
-        "ios-simulator",
-        "llm",
-        "mobile-testing",
-        "qa",
-        "react-native",
-        "test-automation",
-        "ui-testing"
-      ],
-      "owner": {
-        "login": "pierridotite",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/132000863?v=4",
-        "url": "https://github.com/pierridotite"
-      },
-      "createdAt": "2026-11-16T19:11:44Z",
-      "updatedAt": "2026-12-28T18:28:30Z",
-      "firstSeenAt": "2026-12-28T18:35:40.868Z",
+      "updatedAt": "2026-12-28T21:54:55Z",
+      "firstSeenAt": "2026-12-29T16:17:18.725Z",
       "isNew": true,
       "existing": false
     },
@@ -833,9 +833,9 @@
       "description": "Official TestSprite CLI — AI-powered automated testing from your terminal",
       "url": "https://github.com/TestSprite/testsprite-cli",
       "homepage": "https://www.testsprite.com",
-      "stars": 5221,
+      "stars": 5222,
       "forks": 308,
-      "watchers": 5221,
+      "watchers": 5222,
       "language": "TypeScript",
       "topics": [
         "ai",
@@ -852,8 +852,8 @@
         "url": "https://github.com/TestSprite"
       },
       "createdAt": "2026-06-11T10:44:15Z",
-      "updatedAt": "2026-12-25T19:07:35Z",
-      "firstSeenAt": "2026-12-28T18:35:40.868Z",
+      "updatedAt": "2026-12-29T09:45:20Z",
+      "firstSeenAt": "2026-12-29T16:17:18.725Z",
       "isNew": true,
       "existing": true
     },
@@ -882,7 +882,7 @@
       },
       "createdAt": "2016-03-20T08:48:45Z",
       "updatedAt": "2026-12-26T06:24:25Z",
-      "firstSeenAt": "2026-12-28T18:35:40.868Z",
+      "firstSeenAt": "2026-12-29T16:17:18.725Z",
       "isNew": true,
       "existing": false
     },
@@ -894,9 +894,9 @@
       "description": "Mutation testing for JavaScript and friends",
       "url": "https://github.com/stryker-mutator/stryker-js",
       "homepage": "https://stryker-mutator.io",
-      "stars": 3555,
+      "stars": 3558,
       "forks": 346,
-      "watchers": 3555,
+      "watchers": 3558,
       "language": "TypeScript",
       "topics": [
         "hacktoberfest",
@@ -914,8 +914,8 @@
         "url": "https://github.com/stryker-mutator"
       },
       "createdAt": "2016-02-12T13:14:28Z",
-      "updatedAt": "2026-12-28T15:13:59Z",
-      "firstSeenAt": "2026-12-28T18:35:40.868Z",
+      "updatedAt": "2026-12-29T06:59:42Z",
+      "firstSeenAt": "2026-12-29T16:17:18.725Z",
       "isNew": true,
       "existing": false
     },
@@ -949,7 +949,7 @@
       },
       "createdAt": "2019-09-17T20:45:48Z",
       "updatedAt": "2026-12-28T02:49:42Z",
-      "firstSeenAt": "2026-12-28T18:35:40.868Z",
+      "firstSeenAt": "2026-12-29T16:17:18.725Z",
       "isNew": true,
       "existing": false
     },
@@ -983,7 +983,7 @@
       },
       "createdAt": "2014-03-24T08:06:58Z",
       "updatedAt": "2026-12-26T05:00:24Z",
-      "firstSeenAt": "2026-12-28T18:35:40.868Z",
+      "firstSeenAt": "2026-12-29T16:17:18.725Z",
       "isNew": true,
       "existing": false
     },
@@ -1017,7 +1017,7 @@
       },
       "createdAt": "2018-08-21T21:27:13Z",
       "updatedAt": "2026-12-26T11:18:39Z",
-      "firstSeenAt": "2026-12-28T18:35:40.868Z",
+      "firstSeenAt": "2026-12-29T16:17:18.725Z",
       "isNew": true,
       "existing": false
     },
@@ -1029,9 +1029,9 @@
       "description": "Open-source, self-hosted iOS and Android app testing for the whole team, on your own Macs. Manual testing in the browser, AI agent testing through MCP, and automated regression testing in CI.",
       "url": "https://github.com/jo-duchan/tapflow",
       "homepage": "https://www.tapflow.dev",
-      "stars": 2732,
-      "forks": 289,
-      "watchers": 2732,
+      "stars": 2740,
+      "forks": 290,
+      "watchers": 2740,
       "language": "TypeScript",
       "topics": [
         "android",
@@ -1061,8 +1061,8 @@
         "url": "https://github.com/jo-duchan"
       },
       "createdAt": "2026-05-07T15:34:29Z",
-      "updatedAt": "2026-12-28T17:02:32Z",
-      "firstSeenAt": "2026-12-28T18:35:40.868Z",
+      "updatedAt": "2026-12-29T14:21:54Z",
+      "firstSeenAt": "2026-12-29T16:17:18.725Z",
       "isNew": true,
       "existing": false
     },
@@ -1097,7 +1097,7 @@
       },
       "createdAt": "2012-03-07T14:39:13Z",
       "updatedAt": "2026-12-25T10:11:57Z",
-      "firstSeenAt": "2026-12-28T18:35:40.868Z",
+      "firstSeenAt": "2026-12-29T16:17:18.725Z",
       "isNew": true,
       "existing": false
     },
@@ -1110,7 +1110,7 @@
       "url": "https://github.com/mojoaxel/awesome-regression-testing",
       "homepage": null,
       "stars": 2430,
-      "forks": 277,
+      "forks": 278,
       "watchers": 2430,
       "language": null,
       "topics": [
@@ -1126,7 +1126,7 @@
       },
       "createdAt": "2017-06-28T07:50:54Z",
       "updatedAt": "2026-12-25T17:04:49Z",
-      "firstSeenAt": "2026-12-28T18:35:40.868Z",
+      "firstSeenAt": "2026-12-29T16:17:18.725Z",
       "isNew": true,
       "existing": false
     },
@@ -1138,9 +1138,9 @@
       "description": "☔ 敏捷开发最强大易用的接口工具，机器学习零代码测试与 AI 问答、生成代码与静态检查、生成文档与光标悬浮注释，腾讯、华为、SHEIN、传音、工行等使用 ☔ The most advanced tool for HTTP API. Machine learning no-code testing and AI assistant, generating codes and static analysis, generating comments and floating hints. Used by Tencent, Huawei, SHEIN, TRANSSION, ICBC, etc.",
       "url": "https://github.com/TommyLemon/APIAuto",
       "homepage": "http://apijson.cn/api",
-      "stars": 2225,
+      "stars": 2224,
       "forks": 276,
-      "watchers": 2225,
+      "watchers": 2224,
       "language": "JavaScript",
       "topics": [
         "aitesting",
@@ -1169,8 +1169,8 @@
         "url": "https://github.com/TommyLemon"
       },
       "createdAt": "2017-10-21T16:24:27Z",
-      "updatedAt": "2026-12-28T14:14:41Z",
-      "firstSeenAt": "2026-12-28T18:35:40.868Z",
+      "updatedAt": "2026-12-29T07:28:45Z",
+      "firstSeenAt": "2026-12-29T16:17:18.725Z",
       "isNew": true,
       "existing": false
     },
@@ -1206,7 +1206,7 @@
       },
       "createdAt": "2016-09-26T02:47:43Z",
       "updatedAt": "2026-12-23T09:41:09Z",
-      "firstSeenAt": "2026-12-28T18:35:40.868Z",
+      "firstSeenAt": "2026-12-29T16:17:18.725Z",
       "isNew": true,
       "existing": false
     },
@@ -1239,7 +1239,7 @@
       },
       "createdAt": "2013-10-27T00:48:22Z",
       "updatedAt": "2026-12-25T15:14:24Z",
-      "firstSeenAt": "2026-12-28T18:35:40.868Z",
+      "firstSeenAt": "2026-12-29T16:17:18.725Z",
       "isNew": true,
       "existing": false
     },
@@ -1271,7 +1271,7 @@
       },
       "createdAt": "2018-01-24T03:24:01Z",
       "updatedAt": "2026-12-27T13:57:51Z",
-      "firstSeenAt": "2026-12-28T18:35:40.868Z",
+      "firstSeenAt": "2026-12-29T16:17:18.725Z",
       "isNew": true,
       "existing": false
     },
@@ -1316,7 +1316,7 @@
       },
       "createdAt": "2022-09-16T14:48:21Z",
       "updatedAt": "2026-12-24T12:55:06Z",
-      "firstSeenAt": "2026-12-28T18:35:40.868Z",
+      "firstSeenAt": "2026-12-29T16:17:18.725Z",
       "isNew": true,
       "existing": false
     },
@@ -1348,7 +1348,7 @@
       },
       "createdAt": "2018-09-08T11:33:38Z",
       "updatedAt": "2026-12-07T22:02:54Z",
-      "firstSeenAt": "2026-12-28T18:35:40.868Z",
+      "firstSeenAt": "2026-12-29T16:17:18.725Z",
       "isNew": true,
       "existing": false
     },
@@ -1360,9 +1360,9 @@
       "description": "☸️ The Testing Platform for the agentic SDLC",
       "url": "https://github.com/kubeshop/testkube",
       "homepage": "https://testkube.io",
-      "stars": 1695,
-      "forks": 196,
-      "watchers": 1695,
+      "stars": 1696,
+      "forks": 197,
+      "watchers": 1696,
       "language": "Go",
       "topics": [
         "ai",
@@ -1385,8 +1385,8 @@
         "url": "https://github.com/kubeshop"
       },
       "createdAt": "2021-07-01T07:47:49Z",
-      "updatedAt": "2026-12-28T02:50:14Z",
-      "firstSeenAt": "2026-12-28T18:35:40.868Z",
+      "updatedAt": "2026-12-29T08:26:01Z",
+      "firstSeenAt": "2026-12-29T16:17:18.725Z",
       "isNew": true,
       "existing": false
     },
@@ -1429,7 +1429,7 @@
       },
       "createdAt": "2021-12-20T21:29:32Z",
       "updatedAt": "2026-12-26T21:25:59Z",
-      "firstSeenAt": "2026-12-28T18:35:40.868Z",
+      "firstSeenAt": "2026-12-29T16:17:18.725Z",
       "isNew": true,
       "existing": false
     },
@@ -1459,7 +1459,7 @@
       },
       "createdAt": "2016-02-25T14:54:35Z",
       "updatedAt": "2026-12-17T19:06:22Z",
-      "firstSeenAt": "2026-12-28T18:35:40.868Z",
+      "firstSeenAt": "2026-12-29T16:17:18.725Z",
       "isNew": true,
       "existing": false
     },
@@ -1471,9 +1471,9 @@
       "description": "Embedded unit testing framework for Godot 4 supporting GDScript and C#. Features test-driven development, embedded test inspector, extensive assertions, mocking, scene testing.",
       "url": "https://github.com/godot-gdunit-labs/gdUnit4",
       "homepage": "https://godot-gdunit-labs.github.io/gdUnit4/latest/",
-      "stars": 1364,
+      "stars": 1365,
       "forks": 88,
-      "watchers": 1364,
+      "watchers": 1365,
       "language": "GDScript",
       "topics": [
         "game-development",
@@ -1495,8 +1495,8 @@
         "url": "https://github.com/godot-gdunit-labs"
       },
       "createdAt": "2022-10-05T18:09:10Z",
-      "updatedAt": "2026-12-28T01:42:25Z",
-      "firstSeenAt": "2026-12-28T18:35:40.868Z",
+      "updatedAt": "2026-12-29T10:52:41Z",
+      "firstSeenAt": "2026-12-29T16:17:18.725Z",
       "isNew": true,
       "existing": false
     },
@@ -1508,9 +1508,9 @@
       "description": "A curated list of awesome learning resources for a Software Test Automation Engineer ",
       "url": "https://github.com/mfaisalkhatri/awesome-learning",
       "homepage": null,
-      "stars": 1310,
-      "forks": 295,
-      "watchers": 1310,
+      "stars": 1309,
+      "forks": 296,
+      "watchers": 1309,
       "language": null,
       "topics": [
         "awesome",
@@ -1539,8 +1539,8 @@
         "url": "https://github.com/mfaisalkhatri"
       },
       "createdAt": "2023-01-17T14:35:55Z",
-      "updatedAt": "2026-12-28T05:33:33Z",
-      "firstSeenAt": "2026-12-28T18:35:40.868Z",
+      "updatedAt": "2026-12-29T08:30:55Z",
+      "firstSeenAt": "2026-12-29T16:17:18.725Z",
       "isNew": true,
       "existing": false
     },
@@ -1552,9 +1552,9 @@
       "description": "Hercules is the world’s first open-source testing agent, enabling UI, API, Security, Accessibility, and Visual validations – all without code or maintenance. Automate testing effortlessly and let Hercules handle the heavy lifting! ⚡",
       "url": "https://github.com/test-zeus-ai/testzeus-hercules",
       "homepage": "https://testzeus.com/hercules",
-      "stars": 1299,
-      "forks": 227,
-      "watchers": 1299,
+      "stars": 1301,
+      "forks": 229,
+      "watchers": 1301,
       "language": "Python",
       "topics": [
         "agent",
@@ -1582,8 +1582,8 @@
         "url": "https://github.com/test-zeus-ai"
       },
       "createdAt": "2024-11-14T21:19:10Z",
-      "updatedAt": "2026-12-28T09:35:27Z",
-      "firstSeenAt": "2026-12-28T18:35:40.868Z",
+      "updatedAt": "2026-12-29T03:01:57Z",
+      "firstSeenAt": "2026-12-29T16:17:18.725Z",
       "isNew": true,
       "existing": true
     },
@@ -1614,7 +1614,7 @@
       },
       "createdAt": "2018-08-31T16:16:18Z",
       "updatedAt": "2026-12-28T09:17:16Z",
-      "firstSeenAt": "2026-12-28T18:35:40.868Z",
+      "firstSeenAt": "2026-12-29T16:17:18.725Z",
       "isNew": true,
       "existing": false
     },
@@ -1648,7 +1648,7 @@
       },
       "createdAt": "2017-05-12T06:49:12Z",
       "updatedAt": "2026-12-22T08:43:44Z",
-      "firstSeenAt": "2026-12-28T18:35:40.868Z",
+      "firstSeenAt": "2026-12-29T16:17:18.725Z",
       "isNew": true,
       "existing": false
     },
@@ -1693,7 +1693,7 @@
       },
       "createdAt": "2021-12-27T08:20:06Z",
       "updatedAt": "2026-12-25T05:02:51Z",
-      "firstSeenAt": "2026-12-28T18:35:40.868Z",
+      "firstSeenAt": "2026-12-29T16:17:18.725Z",
       "isNew": true,
       "existing": false
     },
@@ -1738,7 +1738,7 @@
       },
       "createdAt": "2013-02-17T04:13:19Z",
       "updatedAt": "2026-12-09T15:06:28Z",
-      "firstSeenAt": "2026-12-28T18:35:40.868Z",
+      "firstSeenAt": "2026-12-29T16:17:18.725Z",
       "isNew": true,
       "existing": false
     },
@@ -1774,7 +1774,7 @@
       },
       "createdAt": "2023-02-28T09:18:00Z",
       "updatedAt": "2026-12-13T06:11:34Z",
-      "firstSeenAt": "2026-12-28T18:35:40.868Z",
+      "firstSeenAt": "2026-12-29T16:17:18.725Z",
       "isNew": true,
       "existing": false
     },
@@ -1810,7 +1810,7 @@
       },
       "createdAt": "2022-03-03T06:42:29Z",
       "updatedAt": "2026-12-28T16:38:27Z",
-      "firstSeenAt": "2026-12-28T18:35:40.868Z",
+      "firstSeenAt": "2026-12-29T16:17:18.725Z",
       "isNew": true,
       "existing": true
     },
@@ -1851,7 +1851,7 @@
       },
       "createdAt": "2010-08-03T03:58:46Z",
       "updatedAt": "2026-12-08T10:19:11Z",
-      "firstSeenAt": "2026-12-28T18:35:40.868Z",
+      "firstSeenAt": "2026-12-29T16:17:18.725Z",
       "isNew": true,
       "existing": false
     }

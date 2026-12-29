@@ -1,6 +1,6 @@
 {
   "topic": "fine-tuning",
-  "fetchedAt": "2026-12-28T18:30:49.097Z",
+  "fetchedAt": "2026-12-29T16:12:25.210Z",
   "count": 50,
   "newCount": 45,
   "existingCount": 5,
@@ -13,9 +13,9 @@
       "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
       "url": "https://github.com/unslothai/unsloth",
       "homepage": "https://unsloth.ai",
-      "stars": 85569,
-      "forks": 8034,
-      "watchers": 85569,
+      "stars": 85707,
+      "forks": 8049,
+      "watchers": 85707,
       "language": "Python",
       "topics": [
         "agent",
@@ -45,8 +45,8 @@
         "url": "https://github.com/unslothai"
       },
       "createdAt": "2023-11-29T16:50:09Z",
-      "updatedAt": "2026-12-28T18:27:08Z",
-      "firstSeenAt": "2026-12-28T18:30:49.097Z",
+      "updatedAt": "2026-12-29T16:09:19Z",
+      "firstSeenAt": "2026-12-29T16:12:25.210Z",
       "isNew": true,
       "existing": true
     },
@@ -58,9 +58,9 @@
       "description": "Unified Efficient Fine-Tuning of 100+ LLMs & VLMs (ACL 2024)",
       "url": "https://github.com/hiyouga/LlamaFactory",
       "homepage": "https://llamafactory.readthedocs.io",
-      "stars": 76736,
-      "forks": 9500,
-      "watchers": 76736,
+      "stars": 76747,
+      "forks": 9505,
+      "watchers": 76747,
       "language": "Python",
       "topics": [
         "agent",
@@ -90,8 +90,8 @@
         "url": "https://github.com/hiyouga"
       },
       "createdAt": "2023-05-28T10:09:12Z",
-      "updatedAt": "2026-12-28T16:14:34Z",
-      "firstSeenAt": "2026-12-28T18:30:49.097Z",
+      "updatedAt": "2026-12-29T16:09:24Z",
+      "firstSeenAt": "2026-12-29T16:12:25.210Z",
       "isNew": true,
       "existing": false
     },
@@ -103,9 +103,9 @@
       "description": "LlamaIndex is the document processing platform for AI",
       "url": "https://github.com/run-llama/llama_index",
       "homepage": "https://developers.llamaindex.ai",
-      "stars": 53414,
-      "forks": 8961,
-      "watchers": 53414,
+      "stars": 53425,
+      "forks": 8968,
+      "watchers": 53425,
       "language": "Python",
       "topics": [
         "agents",
@@ -125,8 +125,8 @@
         "url": "https://github.com/run-llama"
       },
       "createdAt": "2022-11-02T04:24:54Z",
-      "updatedAt": "2026-12-28T18:30:32Z",
-      "firstSeenAt": "2026-12-28T18:30:49.097Z",
+      "updatedAt": "2026-12-29T14:19:07Z",
+      "firstSeenAt": "2026-12-29T16:12:25.210Z",
       "isNew": true,
       "existing": false
     },
@@ -138,9 +138,9 @@
       "description": "Multi-lingual large voice generation model, providing inference, training and deployment full-stack ability.",
       "url": "https://github.com/QwenAudio/CosyVoice",
       "homepage": "https://funaudiollm.github.io/cosyvoice3",
-      "stars": 25036,
-      "forks": 2895,
-      "watchers": 25036,
+      "stars": 25062,
+      "forks": 2901,
+      "watchers": 25062,
       "language": "Python",
       "topics": [
         "audio-generation",
@@ -169,8 +169,8 @@
         "url": "https://github.com/QwenAudio"
       },
       "createdAt": "2024-07-03T02:59:22Z",
-      "updatedAt": "2026-12-28T17:21:22Z",
-      "firstSeenAt": "2026-12-28T18:30:49.097Z",
+      "updatedAt": "2026-12-29T15:20:50Z",
+      "firstSeenAt": "2026-12-29T16:12:25.210Z",
       "isNew": true,
       "existing": false
     },
@@ -182,9 +182,9 @@
       "description": "🚀 A curated collection of AI engineering resources, roadmaps, tools, and projects covering LLMs, RAG, AI Agents, MCP, fine-tuning, evaluations, and production AI systems.",
       "url": "https://github.com/dipakkr/awesome-ai-engineering",
       "homepage": null,
-      "stars": 22792,
+      "stars": 22797,
       "forks": 4936,
-      "watchers": 22792,
+      "watchers": 22797,
       "language": null,
       "topics": [
         "agentic-ai",
@@ -213,8 +213,8 @@
         "url": "https://github.com/dipakkr"
       },
       "createdAt": "2018-09-17T11:15:29Z",
-      "updatedAt": "2026-12-28T17:12:21Z",
-      "firstSeenAt": "2026-12-28T18:30:49.097Z",
+      "updatedAt": "2026-12-29T08:46:47Z",
+      "firstSeenAt": "2026-12-29T16:12:25.210Z",
       "isNew": true,
       "existing": false
     },
@@ -226,9 +226,9 @@
       "description": "🤗 PEFT: State-of-the-art Parameter-Efficient Fine-Tuning.",
       "url": "https://github.com/huggingface/peft",
       "homepage": "https://huggingface.co/docs/peft",
-      "stars": 22082,
-      "forks": 2776,
-      "watchers": 22082,
+      "stars": 22085,
+      "forks": 2777,
+      "watchers": 22085,
       "language": "Python",
       "topics": [
         "adapter",
@@ -248,8 +248,8 @@
         "url": "https://github.com/huggingface"
       },
       "createdAt": "2022-11-25T03:51:09Z",
-      "updatedAt": "2026-12-28T13:55:46Z",
-      "firstSeenAt": "2026-12-28T18:30:49.097Z",
+      "updatedAt": "2026-12-29T15:19:31Z",
+      "firstSeenAt": "2026-12-29T16:12:25.210Z",
       "isNew": true,
       "existing": false
     },
@@ -261,9 +261,9 @@
       "description": "A powerful tool for creating datasets for LLM fine-tuning 、RAG and Eval",
       "url": "https://github.com/ConardLi/easy-dataset",
       "homepage": "https://docs.easy-dataset.com",
-      "stars": 15199,
+      "stars": 15206,
       "forks": 1562,
-      "watchers": 15199,
+      "watchers": 15206,
       "language": "JavaScript",
       "topics": [
         "dataset",
@@ -278,8 +278,8 @@
         "url": "https://github.com/ConardLi"
       },
       "createdAt": "2025-03-04T16:14:14Z",
-      "updatedAt": "2026-12-28T17:55:46Z",
-      "firstSeenAt": "2026-12-28T18:30:49.097Z",
+      "updatedAt": "2026-12-29T14:46:24Z",
+      "firstSeenAt": "2026-12-29T16:12:25.210Z",
       "isNew": true,
       "existing": false
     },
@@ -291,9 +291,9 @@
       "description": "Go ahead and axolotl questions",
       "url": "https://github.com/axolotl-ai-cloud/axolotl",
       "homepage": "https://docs.axolotl.ai",
-      "stars": 12829,
+      "stars": 12830,
       "forks": 1516,
-      "watchers": 12829,
+      "watchers": 12830,
       "language": "Python",
       "topics": [
         "fine-tuning",
@@ -305,8 +305,8 @@
         "url": "https://github.com/axolotl-ai-cloud"
       },
       "createdAt": "2023-04-14T04:25:47Z",
-      "updatedAt": "2026-12-28T17:03:09Z",
-      "firstSeenAt": "2026-12-28T18:30:49.097Z",
+      "updatedAt": "2026-12-28T19:42:47Z",
+      "firstSeenAt": "2026-12-29T16:12:25.210Z",
       "isNew": true,
       "existing": false
     },
@@ -318,9 +318,9 @@
       "description": "Run any open-source LLMs, such as DeepSeek and Llama, as OpenAI compatible API endpoint in the cloud.",
       "url": "https://github.com/bentoml/OpenLLM",
       "homepage": "https://bentoml.com",
-      "stars": 12638,
-      "forks": 855,
-      "watchers": 12638,
+      "stars": 12640,
+      "forks": 856,
+      "watchers": 12640,
       "language": "Python",
       "topics": [
         "bentoml",
@@ -348,8 +348,8 @@
         "url": "https://github.com/bentoml"
       },
       "createdAt": "2023-04-19T00:27:52Z",
-      "updatedAt": "2026-12-28T02:54:28Z",
-      "firstSeenAt": "2026-12-28T18:30:49.097Z",
+      "updatedAt": "2026-12-28T21:12:39Z",
+      "firstSeenAt": "2026-12-29T16:12:25.210Z",
       "isNew": true,
       "existing": false
     },
@@ -362,7 +362,7 @@
       "url": "https://github.com/ludwig-ai/ludwig",
       "homepage": "http://ludwig.ai",
       "stars": 11798,
-      "forks": 1234,
+      "forks": 1236,
       "watchers": 11798,
       "language": "Python",
       "topics": [
@@ -394,7 +394,7 @@
       },
       "createdAt": "2018-12-27T23:58:12Z",
       "updatedAt": "2026-12-28T05:27:50Z",
-      "firstSeenAt": "2026-12-28T18:30:49.097Z",
+      "firstSeenAt": "2026-12-29T16:12:25.210Z",
       "isNew": true,
       "existing": false
     },
@@ -406,9 +406,9 @@
       "description": "Fine-tune LLMs from one YAML. Layer streaming trains an 8B model on a 4 GB laptop GPU.",
       "url": "https://github.com/MakazhanAlpamys/Soup",
       "homepage": "https://trysoup.dev",
-      "stars": 11415,
+      "stars": 11430,
       "forks": 1885,
-      "watchers": 11415,
+      "watchers": 11430,
       "language": "Python",
       "topics": [
         "cli",
@@ -438,8 +438,8 @@
         "url": "https://github.com/MakazhanAlpamys"
       },
       "createdAt": "2026-02-20T11:05:01Z",
-      "updatedAt": "2026-12-28T16:22:52Z",
-      "firstSeenAt": "2026-12-28T18:30:49.097Z",
+      "updatedAt": "2026-12-29T15:42:40Z",
+      "firstSeenAt": "2026-12-29T16:12:25.210Z",
       "isNew": true,
       "existing": true
     },
@@ -452,7 +452,7 @@
       "url": "https://github.com/oumi-ai/oumi",
       "homepage": "https://oumi.ai",
       "stars": 9457,
-      "forks": 818,
+      "forks": 822,
       "watchers": 9457,
       "language": "Python",
       "topics": [
@@ -483,8 +483,8 @@
         "url": "https://github.com/oumi-ai"
       },
       "createdAt": "2024-05-07T17:45:15Z",
-      "updatedAt": "2026-12-28T02:41:49Z",
-      "firstSeenAt": "2026-12-28T18:30:49.097Z",
+      "updatedAt": "2026-12-29T02:00:33Z",
+      "firstSeenAt": "2026-12-29T16:12:25.210Z",
       "isNew": true,
       "existing": true
     },
@@ -514,7 +514,7 @@
       },
       "createdAt": "2022-12-08T00:09:05Z",
       "updatedAt": "2026-12-28T03:35:11Z",
-      "firstSeenAt": "2026-12-28T18:30:49.097Z",
+      "firstSeenAt": "2026-12-29T16:12:25.210Z",
       "isNew": true,
       "existing": false
     },
@@ -526,9 +526,9 @@
       "description": "Local RAG that overfits to your files, emails & chats via on-device small-model fine-tuning (LTR + Query-LoRA). Search PDFs, Office/HWP, audio, Slack, Discord & coding sessions — no Docker.",
       "url": "https://github.com/Marker-Inc-Korea/AutoRAG",
       "homepage": "https://dazziapp.com",
-      "stars": 6200,
-      "forks": 581,
-      "watchers": 6200,
+      "stars": 6317,
+      "forks": 585,
+      "watchers": 6317,
       "language": "TypeScript",
       "topics": [
         "agentic-rag",
@@ -558,8 +558,8 @@
         "url": "https://github.com/Marker-Inc-Korea"
       },
       "createdAt": "2024-01-10T12:25:00Z",
-      "updatedAt": "2026-12-28T18:25:10Z",
-      "firstSeenAt": "2026-12-28T18:30:49.097Z",
+      "updatedAt": "2026-12-29T16:06:40Z",
+      "firstSeenAt": "2026-12-29T16:12:25.210Z",
       "isNew": true,
       "existing": false
     },
@@ -571,9 +571,9 @@
       "description": "Build, Evaluate, and Optimize AI Systems. Includes evals, RAG, agents, fine-tuning, synthetic data generation, dataset management, MCP, and more.",
       "url": "https://github.com/Kiln-AI/Kiln",
       "homepage": "https://kiln.app",
-      "stars": 5368,
+      "stars": 5370,
       "forks": 415,
-      "watchers": 5368,
+      "watchers": 5370,
       "language": "Python",
       "topics": [
         "ai",
@@ -603,8 +603,8 @@
         "url": "https://github.com/Kiln-AI"
       },
       "createdAt": "2024-07-23T23:10:13Z",
-      "updatedAt": "2026-12-28T08:14:57Z",
-      "firstSeenAt": "2026-12-28T18:30:49.097Z",
+      "updatedAt": "2026-12-28T21:51:11Z",
+      "firstSeenAt": "2026-12-29T16:12:25.210Z",
       "isNew": true,
       "existing": false
     },
@@ -616,9 +616,9 @@
       "description": "H2O LLM Studio - a framework and no-code GUI for fine-tuning LLMs. Documentation: https://docs.h2o.ai/h2o-llmstudio/",
       "url": "https://github.com/h2oai/h2o-llmstudio",
       "homepage": "https://h2o.ai",
-      "stars": 5200,
-      "forks": 563,
-      "watchers": 5200,
+      "stars": 5201,
+      "forks": 564,
+      "watchers": 5201,
       "language": "Python",
       "topics": [
         "ai",
@@ -641,8 +641,8 @@
         "url": "https://github.com/h2oai"
       },
       "createdAt": "2023-04-17T17:56:33Z",
-      "updatedAt": "2026-12-27T16:46:29Z",
-      "firstSeenAt": "2026-12-28T18:30:49.097Z",
+      "updatedAt": "2026-12-29T14:17:56Z",
+      "firstSeenAt": "2026-12-29T16:12:25.210Z",
       "isNew": true,
       "existing": false
     },
@@ -677,7 +677,7 @@
       },
       "createdAt": "2024-04-15T02:50:32Z",
       "updatedAt": "2026-12-28T16:05:30Z",
-      "firstSeenAt": "2026-12-28T18:30:49.097Z",
+      "firstSeenAt": "2026-12-29T16:12:25.210Z",
       "isNew": true,
       "existing": false
     },
@@ -689,9 +689,9 @@
       "description": "RAG (Retrieval Augmented Generation) Framework for building modular, open source applications for production by TrueFoundry ",
       "url": "https://github.com/truefoundry/cognita",
       "homepage": "https://cognita.truefoundry.com",
-      "stars": 4417,
+      "stars": 4416,
       "forks": 395,
-      "watchers": 4417,
+      "watchers": 4416,
       "language": "Python",
       "topics": [
         "agent",
@@ -719,8 +719,8 @@
         "url": "https://github.com/truefoundry"
       },
       "createdAt": "2023-07-26T13:08:54Z",
-      "updatedAt": "2026-12-25T01:20:32Z",
-      "firstSeenAt": "2026-12-28T18:30:49.097Z",
+      "updatedAt": "2026-12-29T13:50:17Z",
+      "firstSeenAt": "2026-12-29T16:12:25.210Z",
       "isNew": true,
       "existing": false
     },
@@ -764,7 +764,7 @@
       },
       "createdAt": "2023-08-24T21:41:12Z",
       "updatedAt": "2026-12-28T14:34:05Z",
-      "firstSeenAt": "2026-12-28T18:30:49.097Z",
+      "firstSeenAt": "2026-12-29T16:12:25.210Z",
       "isNew": true,
       "existing": false
     },
@@ -776,9 +776,9 @@
       "description": "Your Cheat Sheet for AI Engineering Interview – Questions and Answers.",
       "url": "https://github.com/amitshekhariitbhu/ai-engineering-interview-questions",
       "homepage": "https://outcomeschool.com/program/ai-and-machine-learning",
-      "stars": 4003,
-      "forks": 710,
-      "watchers": 4003,
+      "stars": 4004,
+      "forks": 714,
+      "watchers": 4004,
       "language": "Markdown",
       "topics": [
         "agents",
@@ -802,8 +802,8 @@
         "url": "https://github.com/amitshekhariitbhu"
       },
       "createdAt": "2026-03-21T07:28:38Z",
-      "updatedAt": "2026-12-28T11:11:09Z",
-      "firstSeenAt": "2026-12-28T18:30:49.097Z",
+      "updatedAt": "2026-12-29T11:03:05Z",
+      "firstSeenAt": "2026-12-29T16:12:25.210Z",
       "isNew": true,
       "existing": false
     },
@@ -815,9 +815,9 @@
       "description": "OpenDeepWiki is the open-source version of the DeepWiki project, aiming to provide a powerful knowledge management and collaboration platform. The project is mainly developed using C# and TypeScript, supporting modular design, and is easy to expand and customize.",
       "url": "https://github.com/AIDotNet/OpenDeepWiki",
       "homepage": "https://opendeep.wiki/",
-      "stars": 3715,
+      "stars": 3717,
       "forks": 475,
-      "watchers": 3715,
+      "watchers": 3717,
       "language": "C#",
       "topics": [
         "chatgpt",
@@ -831,8 +831,8 @@
         "url": "https://github.com/AIDotNet"
       },
       "createdAt": "2025-04-27T11:40:00Z",
-      "updatedAt": "2026-12-28T09:09:49Z",
-      "firstSeenAt": "2026-12-28T18:30:49.097Z",
+      "updatedAt": "2026-12-29T10:08:46Z",
+      "firstSeenAt": "2026-12-29T16:12:25.210Z",
       "isNew": true,
       "existing": true
     },
@@ -870,7 +870,7 @@
       },
       "createdAt": "2023-04-08T15:54:15Z",
       "updatedAt": "2026-12-26T14:31:28Z",
-      "firstSeenAt": "2026-12-28T18:30:49.097Z",
+      "firstSeenAt": "2026-12-29T16:12:25.210Z",
       "isNew": true,
       "existing": false
     },
@@ -883,7 +883,7 @@
       "url": "https://github.com/ZhaoJ9014/face.evoLVe",
       "homepage": null,
       "stars": 3597,
-      "forks": 754,
+      "forks": 753,
       "watchers": 3597,
       "language": "Python",
       "topics": [
@@ -915,7 +915,7 @@
       },
       "createdAt": "2019-01-04T02:22:17Z",
       "updatedAt": "2026-12-22T11:17:10Z",
-      "firstSeenAt": "2026-12-28T18:30:49.097Z",
+      "firstSeenAt": "2026-12-29T16:12:25.210Z",
       "isNew": true,
       "existing": false
     },
@@ -950,7 +950,7 @@
       },
       "createdAt": "2023-04-19T06:43:51Z",
       "updatedAt": "2026-12-23T10:46:34Z",
-      "firstSeenAt": "2026-12-28T18:30:49.097Z",
+      "firstSeenAt": "2026-12-29T16:12:25.210Z",
       "isNew": true,
       "existing": true
     },
@@ -981,7 +981,7 @@
       },
       "createdAt": "2024-11-14T05:37:14Z",
       "updatedAt": "2026-12-28T17:46:04Z",
-      "firstSeenAt": "2026-12-28T18:30:49.097Z",
+      "firstSeenAt": "2026-12-29T16:12:25.210Z",
       "isNew": true,
       "existing": false
     },
@@ -993,9 +993,9 @@
       "description": "🦞 Just talk to your agent — it learns and EVOLVES 🧬.",
       "url": "https://github.com/aiming-lab/MetaClaw",
       "homepage": "https://arxiv.org/abs/2603.17187",
-      "stars": 3473,
+      "stars": 3475,
       "forks": 452,
-      "watchers": 3473,
+      "watchers": 3475,
       "language": "Python",
       "topics": [
         "agent",
@@ -1018,8 +1018,8 @@
         "url": "https://github.com/aiming-lab"
       },
       "createdAt": "2026-03-09T13:47:13Z",
-      "updatedAt": "2026-12-28T13:39:11Z",
-      "firstSeenAt": "2026-12-28T18:30:49.097Z",
+      "updatedAt": "2026-12-29T08:59:29Z",
+      "firstSeenAt": "2026-12-29T16:12:25.210Z",
       "isNew": true,
       "existing": false
     },
@@ -1031,9 +1031,9 @@
       "description": "🦖 𝗟𝗲𝗮𝗿𝗻 about 𝗟𝗟𝗠𝘀, 𝗟𝗟𝗠𝗢𝗽𝘀, and 𝘃𝗲𝗰𝘁𝗼𝗿 𝗗𝗕𝘀 for free by designing, training, and deploying a real-time financial advisor LLM system ~ 𝘴𝘰𝘶𝘳𝘤𝘦 𝘤𝘰𝘥𝘦 + 𝘷𝘪𝘥𝘦𝘰 & 𝘳𝘦𝘢𝘥𝘪𝘯𝘨 𝘮𝘢𝘵𝘦𝘳𝘪𝘢𝘭𝘴",
       "url": "https://github.com/iusztinpaul/hands-on-llms",
       "homepage": null,
-      "stars": 3422,
+      "stars": 3421,
       "forks": 547,
-      "watchers": 3422,
+      "watchers": 3421,
       "language": "Jupyter Notebook",
       "topics": [
         "3-pipeline-design",
@@ -1061,8 +1061,8 @@
         "url": "https://github.com/iusztinpaul"
       },
       "createdAt": "2023-06-28T06:23:06Z",
-      "updatedAt": "2026-12-28T14:09:06Z",
-      "firstSeenAt": "2026-12-28T18:30:49.097Z",
+      "updatedAt": "2026-12-29T06:21:18Z",
+      "firstSeenAt": "2026-12-29T16:12:25.210Z",
       "isNew": true,
       "existing": false
     },
@@ -1074,9 +1074,9 @@
       "description": "OneTrainer is a one-stop solution for all your Diffusion training needs.",
       "url": "https://github.com/Nerogar/OneTrainer",
       "homepage": null,
-      "stars": 3306,
-      "forks": 346,
-      "watchers": 3306,
+      "stars": 3308,
+      "forks": 345,
+      "watchers": 3308,
       "language": "Python",
       "topics": [
         "fine-tuning",
@@ -1090,8 +1090,8 @@
         "url": "https://github.com/Nerogar"
       },
       "createdAt": "2023-04-12T07:01:57Z",
-      "updatedAt": "2026-12-28T14:51:37Z",
-      "firstSeenAt": "2026-12-28T18:30:49.097Z",
+      "updatedAt": "2026-12-29T11:10:54Z",
+      "firstSeenAt": "2026-12-29T16:12:25.210Z",
       "isNew": true,
       "existing": false
     },
@@ -1104,7 +1104,7 @@
       "url": "https://github.com/itsdecodingai/second-brain-ai-assistant-course",
       "homepage": "https://decodingml.substack.com/p/build-your-second-brain-ai-assistant",
       "stars": 3166,
-      "forks": 530,
+      "forks": 529,
       "watchers": 3166,
       "language": "Jupyter Notebook",
       "topics": [
@@ -1127,7 +1127,7 @@
       },
       "createdAt": "2024-12-30T14:57:41Z",
       "updatedAt": "2026-12-28T06:50:42Z",
-      "firstSeenAt": "2026-12-28T18:30:49.097Z",
+      "firstSeenAt": "2026-12-29T16:12:25.210Z",
       "isNew": true,
       "existing": false
     },
@@ -1172,7 +1172,7 @@
       },
       "createdAt": "2019-04-10T12:00:20Z",
       "updatedAt": "2026-12-20T13:33:43Z",
-      "firstSeenAt": "2026-12-28T18:30:49.097Z",
+      "firstSeenAt": "2026-12-29T16:12:25.210Z",
       "isNew": true,
       "existing": false
     },
@@ -1207,8 +1207,8 @@
         "url": "https://github.com/ashishpatel26"
       },
       "createdAt": "2023-06-08T05:11:00Z",
-      "updatedAt": "2026-12-27T05:54:55Z",
-      "firstSeenAt": "2026-12-28T18:30:49.097Z",
+      "updatedAt": "2026-12-29T07:47:36Z",
+      "firstSeenAt": "2026-12-29T16:12:25.210Z",
       "isNew": true,
       "existing": false
     },
@@ -1221,7 +1221,7 @@
       "url": "https://github.com/bghira/SimpleTuner",
       "homepage": null,
       "stars": 2979,
-      "forks": 305,
+      "forks": 306,
       "watchers": 2979,
       "language": "Python",
       "topics": [
@@ -1238,8 +1238,8 @@
         "url": "https://github.com/bghira"
       },
       "createdAt": "2023-05-28T18:01:02Z",
-      "updatedAt": "2026-12-28T06:14:57Z",
-      "firstSeenAt": "2026-12-28T18:30:49.097Z",
+      "updatedAt": "2026-12-28T21:54:55Z",
+      "firstSeenAt": "2026-12-29T16:12:25.210Z",
       "isNew": true,
       "existing": false
     },
@@ -1251,9 +1251,9 @@
       "description": "Developer Asset Hub for NVIDIA Nemotron — A one-stop resource for training recipes, usage cookbooks, datasets, and full end-to-end reference examples to build with Nemotron models",
       "url": "https://github.com/NVIDIA-NeMo/Nemotron",
       "homepage": "https://docs.nvidia.com/nemotron/latest/index.html",
-      "stars": 2855,
-      "forks": 599,
-      "watchers": 2855,
+      "stars": 2870,
+      "forks": 602,
+      "watchers": 2870,
       "language": "Jupyter Notebook",
       "topics": [
         "ai",
@@ -1269,8 +1269,8 @@
         "url": "https://github.com/NVIDIA-NeMo"
       },
       "createdAt": "2025-10-03T15:58:06Z",
-      "updatedAt": "2026-12-28T18:26:39Z",
-      "firstSeenAt": "2026-12-28T18:30:49.097Z",
+      "updatedAt": "2026-12-29T16:12:14Z",
+      "firstSeenAt": "2026-12-29T16:12:25.210Z",
       "isNew": true,
       "existing": false
     },
@@ -1282,9 +1282,9 @@
       "description": "Halo is an open-source framework built by White Circle for training large language and multimodal models",
       "url": "https://github.com/whitecircle/halo",
       "homepage": "https://whitecircle.com/halo",
-      "stars": 2769,
+      "stars": 2765,
       "forks": 1412,
-      "watchers": 2769,
+      "watchers": 2765,
       "language": "Python",
       "topics": [
         "agent",
@@ -1314,8 +1314,8 @@
         "url": "https://github.com/whitecircle"
       },
       "createdAt": "2026-08-26T13:49:24Z",
-      "updatedAt": "2026-12-28T09:33:57Z",
-      "firstSeenAt": "2026-12-28T18:30:49.097Z",
+      "updatedAt": "2026-12-29T14:27:56Z",
+      "firstSeenAt": "2026-12-29T16:12:25.210Z",
       "isNew": true,
       "existing": false
     },
@@ -1351,7 +1351,7 @@
       },
       "createdAt": "2023-11-24T13:28:57Z",
       "updatedAt": "2026-12-26T12:32:25Z",
-      "firstSeenAt": "2026-12-28T18:30:49.097Z",
+      "firstSeenAt": "2026-12-29T16:12:25.210Z",
       "isNew": true,
       "existing": false
     },
@@ -1363,9 +1363,9 @@
       "description": "Build, personalize and control your own LLMs. From data pre-processing to fine-tuning, xTuring provides an easy way to personalize open-source LLMs. Join our discord community: https://discord.gg/TgHXuSJEk6",
       "url": "https://github.com/stochasticai/xTuring",
       "homepage": "https://xturing.stochastic.ai",
-      "stars": 2682,
-      "forks": 208,
-      "watchers": 2682,
+      "stars": 2681,
+      "forks": 209,
+      "watchers": 2681,
       "language": "Python",
       "topics": [
         "adapter",
@@ -1391,8 +1391,8 @@
         "url": "https://github.com/stochasticai"
       },
       "createdAt": "2023-03-19T15:59:38Z",
-      "updatedAt": "2026-12-28T10:55:14Z",
-      "firstSeenAt": "2026-12-28T18:30:49.097Z",
+      "updatedAt": "2026-12-29T02:01:51Z",
+      "firstSeenAt": "2026-12-29T16:12:25.210Z",
       "isNew": true,
       "existing": false
     },
@@ -1404,9 +1404,9 @@
       "description": "A simple, performant, and scalable Jax LLM!",
       "url": "https://github.com/AI-Hypercomputer/maxtext",
       "homepage": "https://maxtext.readthedocs.io",
-      "stars": 2515,
+      "stars": 2517,
       "forks": 672,
-      "watchers": 2515,
+      "watchers": 2517,
       "language": "Python",
       "topics": [
         "deepseek",
@@ -1430,8 +1430,8 @@
         "url": "https://github.com/AI-Hypercomputer"
       },
       "createdAt": "2023-02-28T19:47:29Z",
-      "updatedAt": "2026-12-27T16:39:30Z",
-      "firstSeenAt": "2026-12-28T18:30:49.097Z",
+      "updatedAt": "2026-12-29T10:52:38Z",
+      "firstSeenAt": "2026-12-29T16:12:25.210Z",
       "isNew": true,
       "existing": false
     },
@@ -1444,7 +1444,7 @@
       "url": "https://github.com/adithya-s-k/AI-Engineering.academy",
       "homepage": "https://aiengineering.academy",
       "stars": 2410,
-      "forks": 290,
+      "forks": 291,
       "watchers": 2410,
       "language": "Jupyter Notebook",
       "topics": [
@@ -1464,7 +1464,7 @@
       },
       "createdAt": "2023-10-05T07:04:25Z",
       "updatedAt": "2026-12-25T14:19:08Z",
-      "firstSeenAt": "2026-12-28T18:30:49.097Z",
+      "firstSeenAt": "2026-12-29T16:12:25.210Z",
       "isNew": true,
       "existing": false
     },
@@ -1476,9 +1476,9 @@
       "description": "A unified orchestration layer for AI workloads on heterogeneous accelerators. It standardizes how data-center operators and cloud tenants manage compute, run training, and deploy serverless inference on GPU clouds, Kubernetes, VMs or bare-metal clusters.",
       "url": "https://github.com/dstackai/dstack",
       "homepage": "https://dstack.ai/docs",
-      "stars": 2355,
+      "stars": 2358,
       "forks": 302,
-      "watchers": 2355,
+      "watchers": 2358,
       "language": "Python",
       "topics": [
         "agent-skills",
@@ -1506,8 +1506,8 @@
         "url": "https://github.com/dstackai"
       },
       "createdAt": "2022-01-04T10:29:46Z",
-      "updatedAt": "2026-12-28T17:44:38Z",
-      "firstSeenAt": "2026-12-28T18:30:49.097Z",
+      "updatedAt": "2026-12-29T07:21:38Z",
+      "firstSeenAt": "2026-12-29T16:12:25.210Z",
       "isNew": true,
       "existing": false
     },
@@ -1520,7 +1520,7 @@
       "url": "https://github.com/kubeflow/trainer",
       "homepage": "https://trainer.kubeflow.org/en/latest/",
       "stars": 2320,
-      "forks": 1204,
+      "forks": 1206,
       "watchers": 2320,
       "language": "Go",
       "topics": [
@@ -1547,7 +1547,7 @@
       },
       "createdAt": "2017-06-28T18:38:14Z",
       "updatedAt": "2026-12-28T05:49:14Z",
-      "firstSeenAt": "2026-12-28T18:30:49.097Z",
+      "firstSeenAt": "2026-12-29T16:12:25.210Z",
       "isNew": true,
       "existing": false
     },
@@ -1591,7 +1591,7 @@
       },
       "createdAt": "2023-07-15T02:04:35Z",
       "updatedAt": "2026-12-16T23:29:07Z",
-      "firstSeenAt": "2026-12-28T18:30:49.097Z",
+      "firstSeenAt": "2026-12-29T16:12:25.210Z",
       "isNew": true,
       "existing": false
     },
@@ -1603,9 +1603,9 @@
       "description": "A repository that contains models, datasets, and fine-tuning techniques for DB-GPT, with the purpose of enhancing model performance  in Text-to-SQL",
       "url": "https://github.com/eosphoros-ai/DB-GPT-Hub",
       "homepage": null,
-      "stars": 2017,
+      "stars": 2018,
       "forks": 250,
-      "watchers": 2017,
+      "watchers": 2018,
       "language": "Python",
       "topics": [
         "database",
@@ -1625,8 +1625,8 @@
         "url": "https://github.com/eosphoros-ai"
       },
       "createdAt": "2023-06-02T03:58:07Z",
-      "updatedAt": "2026-12-16T02:08:58Z",
-      "firstSeenAt": "2026-12-28T18:30:49.097Z",
+      "updatedAt": "2026-12-29T04:28:09Z",
+      "firstSeenAt": "2026-12-29T16:12:25.210Z",
       "isNew": true,
       "existing": false
     },
@@ -1658,7 +1658,7 @@
       },
       "createdAt": "2022-12-08T19:18:41Z",
       "updatedAt": "2026-12-28T18:18:19Z",
-      "firstSeenAt": "2026-12-28T18:30:49.097Z",
+      "firstSeenAt": "2026-12-29T16:12:25.210Z",
       "isNew": true,
       "existing": false
     },
@@ -1670,9 +1670,9 @@
       "description": "Scalable data pre processing and curation toolkit for LLMs",
       "url": "https://github.com/NVIDIA-NeMo/Curator",
       "homepage": null,
-      "stars": 1975,
-      "forks": 403,
-      "watchers": 1975,
+      "stars": 1978,
+      "forks": 404,
+      "watchers": 1978,
       "language": "Python",
       "topics": [
         "data",
@@ -1701,8 +1701,8 @@
         "url": "https://github.com/NVIDIA-NeMo"
       },
       "createdAt": "2024-03-14T20:41:51Z",
-      "updatedAt": "2026-12-28T11:58:54Z",
-      "firstSeenAt": "2026-12-28T18:30:49.097Z",
+      "updatedAt": "2026-12-29T11:23:33Z",
+      "firstSeenAt": "2026-12-29T16:12:25.210Z",
       "isNew": true,
       "existing": false
     },
@@ -1714,9 +1714,9 @@
       "description": "A JAX research toolkit for building, editing, and visualizing neural networks.",
       "url": "https://github.com/google-deepmind/penzai",
       "homepage": "https://penzai.readthedocs.io/",
-      "stars": 1897,
+      "stars": 1896,
       "forks": 71,
-      "watchers": 1897,
+      "watchers": 1896,
       "language": "Python",
       "topics": [
         "fine-tuning",
@@ -1731,8 +1731,8 @@
         "url": "https://github.com/google-deepmind"
       },
       "createdAt": "2024-04-04T01:13:03Z",
-      "updatedAt": "2026-12-27T05:16:35Z",
-      "firstSeenAt": "2026-12-28T18:30:49.097Z",
+      "updatedAt": "2026-12-28T21:44:17Z",
+      "firstSeenAt": "2026-12-29T16:12:25.210Z",
       "isNew": true,
       "existing": false
     },
@@ -1745,7 +1745,7 @@
       "url": "https://github.com/THUDM/LongWriter",
       "homepage": null,
       "stars": 1881,
-      "forks": 184,
+      "forks": 183,
       "watchers": 1881,
       "language": "Python",
       "topics": [
@@ -1761,7 +1761,7 @@
       },
       "createdAt": "2024-08-12T16:00:19Z",
       "updatedAt": "2026-12-28T14:35:12Z",
-      "firstSeenAt": "2026-12-28T18:30:49.097Z",
+      "firstSeenAt": "2026-12-29T16:12:25.210Z",
       "isNew": true,
       "existing": false
     },
@@ -1794,7 +1794,7 @@
       },
       "createdAt": "2023-08-16T04:41:26Z",
       "updatedAt": "2026-12-20T06:58:24Z",
-      "firstSeenAt": "2026-12-28T18:30:49.097Z",
+      "firstSeenAt": "2026-12-29T16:12:25.210Z",
       "isNew": true,
       "existing": false
     },
@@ -1838,8 +1838,8 @@
         "url": "https://github.com/farbodtavakkoli"
       },
       "createdAt": "2026-02-16T11:09:37Z",
-      "updatedAt": "2026-12-28T14:13:13Z",
-      "firstSeenAt": "2026-12-28T18:30:49.097Z",
+      "updatedAt": "2026-12-29T12:50:43Z",
+      "firstSeenAt": "2026-12-29T16:12:25.210Z",
       "isNew": true,
       "existing": false
     },
@@ -1876,7 +1876,7 @@
       },
       "createdAt": "2026-04-05T08:04:43Z",
       "updatedAt": "2026-12-28T01:53:16Z",
-      "firstSeenAt": "2026-12-28T18:30:49.097Z",
+      "firstSeenAt": "2026-12-29T16:12:25.210Z",
       "isNew": true,
       "existing": false
     },
@@ -1889,7 +1889,7 @@
       "url": "https://github.com/bespokelabsai/curator",
       "homepage": "https://docs.bespokelabs.ai/bespoke-curator",
       "stars": 1777,
-      "forks": 158,
+      "forks": 159,
       "watchers": 1777,
       "language": "Python",
       "topics": [
@@ -1912,7 +1912,7 @@
       },
       "createdAt": "2024-10-28T01:11:41Z",
       "updatedAt": "2026-12-28T12:58:41Z",
-      "firstSeenAt": "2026-12-28T18:30:49.097Z",
+      "firstSeenAt": "2026-12-29T16:12:25.210Z",
       "isNew": true,
       "existing": false
     }
