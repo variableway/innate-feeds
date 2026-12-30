@@ -1,6 +1,6 @@
 {
   "topic": "interactive-tutorial",
-  "fetchedAt": "2026-12-29T16:14:08.164Z",
+  "fetchedAt": "2026-12-30T15:47:23.793Z",
   "count": 50,
   "newCount": 49,
   "existingCount": 1,
@@ -32,7 +32,7 @@
       },
       "createdAt": "2017-09-21T23:11:36Z",
       "updatedAt": "2026-12-28T13:33:31Z",
-      "firstSeenAt": "2026-12-29T16:14:08.164Z",
+      "firstSeenAt": "2026-12-30T15:47:23.793Z",
       "isNew": true,
       "existing": false
     },
@@ -62,7 +62,7 @@
       },
       "createdAt": "2023-11-21T15:07:05Z",
       "updatedAt": "2026-12-21T17:47:20Z",
-      "firstSeenAt": "2026-12-29T16:14:08.164Z",
+      "firstSeenAt": "2026-12-30T15:47:23.793Z",
       "isNew": true,
       "existing": false
     },
@@ -91,7 +91,7 @@
       },
       "createdAt": "2015-04-16T14:20:57Z",
       "updatedAt": "2026-11-26T10:53:21Z",
-      "firstSeenAt": "2026-12-29T16:14:08.164Z",
+      "firstSeenAt": "2026-12-30T15:47:23.793Z",
       "isNew": true,
       "existing": false
     },
@@ -103,9 +103,9 @@
       "description": "Learn Git, SQL, Python, Rust, AI agents and more by playing. 11 interactive apps in your browser, free to start, no account needed.",
       "url": "https://github.com/MikaStiebitz/Dev-Mastery",
       "homepage": "https://devmastery.org/",
-      "stars": 601,
-      "forks": 53,
-      "watchers": 601,
+      "stars": 602,
+      "forks": 54,
+      "watchers": 602,
       "language": "TypeScript",
       "topics": [
         "ai-agents",
@@ -135,8 +135,8 @@
         "url": "https://github.com/MikaStiebitz"
       },
       "createdAt": "2024-09-21T17:20:42Z",
-      "updatedAt": "2026-12-28T16:10:12Z",
-      "firstSeenAt": "2026-12-29T16:14:08.164Z",
+      "updatedAt": "2026-12-29T23:51:23Z",
+      "firstSeenAt": "2026-12-30T15:47:23.793Z",
       "isNew": true,
       "existing": false
     },
@@ -178,7 +178,7 @@
       },
       "createdAt": "2019-07-22T19:20:27Z",
       "updatedAt": "2026-12-08T10:59:59Z",
-      "firstSeenAt": "2026-12-29T16:14:08.164Z",
+      "firstSeenAt": "2026-12-30T15:47:23.793Z",
       "isNew": true,
       "existing": false
     },
@@ -219,7 +219,7 @@
       },
       "createdAt": "2020-01-15T05:55:58Z",
       "updatedAt": "2026-11-25T02:04:41Z",
-      "firstSeenAt": "2026-12-29T16:14:08.164Z",
+      "firstSeenAt": "2026-12-30T15:47:23.793Z",
       "isNew": true,
       "existing": false
     },
@@ -264,7 +264,7 @@
       },
       "createdAt": "2019-08-01T07:44:44Z",
       "updatedAt": "2026-10-31T17:22:21Z",
-      "firstSeenAt": "2026-12-29T16:14:08.164Z",
+      "firstSeenAt": "2026-12-30T15:47:23.793Z",
       "isNew": true,
       "existing": false
     },
@@ -305,7 +305,7 @@
       },
       "createdAt": "2019-08-21T05:50:43Z",
       "updatedAt": "2026-11-24T04:09:11Z",
-      "firstSeenAt": "2026-12-29T16:14:08.164Z",
+      "firstSeenAt": "2026-12-30T15:47:23.793Z",
       "isNew": true,
       "existing": false
     },
@@ -320,7 +320,7 @@
       "stars": 57,
       "forks": 53,
       "watchers": 57,
-      "language": "HTML",
+      "language": "JavaScript",
       "topics": [
         "anthropic",
         "coding-challenges",
@@ -340,8 +340,8 @@
         "url": "https://github.com/HiradEmami"
       },
       "createdAt": "2026-12-21T02:31:18Z",
-      "updatedAt": "2026-12-28T19:13:16Z",
-      "firstSeenAt": "2026-12-29T16:14:08.164Z",
+      "updatedAt": "2026-12-30T03:37:20Z",
+      "firstSeenAt": "2026-12-30T15:47:23.793Z",
       "isNew": true,
       "existing": false
     },
@@ -384,9 +384,41 @@
       },
       "createdAt": "2026-04-07T03:37:02Z",
       "updatedAt": "2026-12-29T01:19:24Z",
-      "firstSeenAt": "2026-12-29T16:14:08.164Z",
+      "firstSeenAt": "2026-12-30T15:47:23.793Z",
       "isNew": true,
       "existing": true
+    },
+    {
+      "id": "gh-topic-1511895876",
+      "repoId": 1511895876,
+      "fullName": "brunnojob/Star-badges",
+      "name": "Star-badges",
+      "description": "⭐ From a single star to a full contribution calendar. Explore Starstruck and Freebadges in two interactive demos with clickable chapters.",
+      "url": "https://github.com/brunnojob/Star-badges",
+      "homepage": "https://brunnojob.github.io/Star-badges/",
+      "stars": 50,
+      "forks": 0,
+      "watchers": 50,
+      "language": "JavaScript",
+      "topics": [
+        "contribution-graph",
+        "freebadges",
+        "github-achievements",
+        "github-pages",
+        "github-stars",
+        "interactive-tutorial",
+        "starstruck"
+      ],
+      "owner": {
+        "login": "brunnojob",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/169157603?v=4",
+        "url": "https://github.com/brunnojob"
+      },
+      "createdAt": "2026-12-25T23:04:25Z",
+      "updatedAt": "2026-12-30T13:42:42Z",
+      "firstSeenAt": "2026-12-30T15:47:23.793Z",
+      "isNew": true,
+      "existing": false
     },
     {
       "id": "gh-topic-1320279890",
@@ -419,39 +451,7 @@
       },
       "createdAt": "2026-08-02T14:49:28Z",
       "updatedAt": "2026-12-26T18:16:45Z",
-      "firstSeenAt": "2026-12-29T16:14:08.164Z",
-      "isNew": true,
-      "existing": false
-    },
-    {
-      "id": "gh-topic-1511895876",
-      "repoId": 1511895876,
-      "fullName": "brunnojob/Star-badges",
-      "name": "Star-badges",
-      "description": "⭐ From a single star to a full contribution calendar. Explore Starstruck and Freebadges in two interactive demos with clickable chapters.",
-      "url": "https://github.com/brunnojob/Star-badges",
-      "homepage": "https://brunnojob.github.io/Star-badges/",
-      "stars": 45,
-      "forks": 0,
-      "watchers": 45,
-      "language": "JavaScript",
-      "topics": [
-        "contribution-graph",
-        "freebadges",
-        "github-achievements",
-        "github-pages",
-        "github-stars",
-        "interactive-tutorial",
-        "starstruck"
-      ],
-      "owner": {
-        "login": "brunnojob",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/169157603?v=4",
-        "url": "https://github.com/brunnojob"
-      },
-      "createdAt": "2026-12-25T23:04:25Z",
-      "updatedAt": "2026-12-29T14:24:10Z",
-      "firstSeenAt": "2026-12-29T16:14:08.164Z",
+      "firstSeenAt": "2026-12-30T15:47:23.793Z",
       "isNew": true,
       "existing": false
     },
@@ -485,7 +485,7 @@
       },
       "createdAt": "2026-10-24T06:51:23Z",
       "updatedAt": "2026-12-22T02:17:51Z",
-      "firstSeenAt": "2026-12-29T16:14:08.164Z",
+      "firstSeenAt": "2026-12-30T15:47:23.793Z",
       "isNew": true,
       "existing": false
     },
@@ -530,7 +530,7 @@
       },
       "createdAt": "2020-04-28T04:31:14Z",
       "updatedAt": "2026-10-22T10:48:53Z",
-      "firstSeenAt": "2026-12-29T16:14:08.164Z",
+      "firstSeenAt": "2026-12-30T15:47:23.793Z",
       "isNew": true,
       "existing": false
     },
@@ -566,7 +566,7 @@
       },
       "createdAt": "2019-08-20T08:22:29Z",
       "updatedAt": "2025-12-07T15:06:53Z",
-      "firstSeenAt": "2026-12-29T16:14:08.164Z",
+      "firstSeenAt": "2026-12-30T15:47:23.793Z",
       "isNew": true,
       "existing": false
     },
@@ -611,7 +611,7 @@
       },
       "createdAt": "2026-09-24T02:57:57Z",
       "updatedAt": "2026-12-21T00:35:51Z",
-      "firstSeenAt": "2026-12-29T16:14:08.164Z",
+      "firstSeenAt": "2026-12-30T15:47:23.793Z",
       "isNew": true,
       "existing": false
     },
@@ -642,7 +642,7 @@
       },
       "createdAt": "2016-10-15T21:40:10Z",
       "updatedAt": "2026-11-17T15:31:46Z",
-      "firstSeenAt": "2026-12-29T16:14:08.164Z",
+      "firstSeenAt": "2026-12-30T15:47:23.793Z",
       "isNew": true,
       "existing": false
     },
@@ -680,7 +680,7 @@
       },
       "createdAt": "2025-12-03T13:47:50Z",
       "updatedAt": "2026-12-11T04:46:31Z",
-      "firstSeenAt": "2026-12-29T16:14:08.164Z",
+      "firstSeenAt": "2026-12-30T15:47:23.793Z",
       "isNew": true,
       "existing": false
     },
@@ -711,7 +711,7 @@
       },
       "createdAt": "2020-10-11T02:14:51Z",
       "updatedAt": "2026-12-24T00:45:35Z",
-      "firstSeenAt": "2026-12-29T16:14:08.164Z",
+      "firstSeenAt": "2026-12-30T15:47:23.793Z",
       "isNew": true,
       "existing": false
     },
@@ -747,7 +747,7 @@
       },
       "createdAt": "2018-10-30T05:01:35Z",
       "updatedAt": "2026-12-12T15:54:35Z",
-      "firstSeenAt": "2026-12-29T16:14:08.164Z",
+      "firstSeenAt": "2026-12-30T15:47:23.793Z",
       "isNew": true,
       "existing": false
     },
@@ -779,7 +779,7 @@
       },
       "createdAt": "2024-08-13T06:54:31Z",
       "updatedAt": "2026-10-02T08:04:53Z",
-      "firstSeenAt": "2026-12-29T16:14:08.164Z",
+      "firstSeenAt": "2026-12-30T15:47:23.793Z",
       "isNew": true,
       "existing": false
     },
@@ -812,7 +812,7 @@
       },
       "createdAt": "2017-04-10T17:58:14Z",
       "updatedAt": "2026-12-28T12:41:06Z",
-      "firstSeenAt": "2026-12-29T16:14:08.164Z",
+      "firstSeenAt": "2026-12-30T15:47:23.793Z",
       "isNew": true,
       "existing": false
     },
@@ -842,7 +842,7 @@
       },
       "createdAt": "2026-10-09T10:26:00Z",
       "updatedAt": "2026-12-06T19:50:54Z",
-      "firstSeenAt": "2026-12-29T16:14:08.164Z",
+      "firstSeenAt": "2026-12-30T15:47:23.793Z",
       "isNew": true,
       "existing": false
     },
@@ -883,7 +883,7 @@
       },
       "createdAt": "2026-10-05T14:35:40Z",
       "updatedAt": "2026-11-16T10:19:10Z",
-      "firstSeenAt": "2026-12-29T16:14:08.164Z",
+      "firstSeenAt": "2026-12-30T15:47:23.793Z",
       "isNew": true,
       "existing": false
     },
@@ -915,7 +915,7 @@
       },
       "createdAt": "2017-09-26T17:33:23Z",
       "updatedAt": "2026-11-29T06:39:07Z",
-      "firstSeenAt": "2026-12-29T16:14:08.164Z",
+      "firstSeenAt": "2026-12-30T15:47:23.793Z",
       "isNew": true,
       "existing": false
     },
@@ -950,7 +950,7 @@
       },
       "createdAt": "2026-12-05T16:56:06Z",
       "updatedAt": "2026-12-24T08:37:20Z",
-      "firstSeenAt": "2026-12-29T16:14:08.164Z",
+      "firstSeenAt": "2026-12-30T15:47:23.793Z",
       "isNew": true,
       "existing": false
     },
@@ -994,7 +994,7 @@
       },
       "createdAt": "2026-04-01T17:23:21Z",
       "updatedAt": "2026-12-19T00:52:31Z",
-      "firstSeenAt": "2026-12-29T16:14:08.164Z",
+      "firstSeenAt": "2026-12-30T15:47:23.793Z",
       "isNew": true,
       "existing": false
     },
@@ -1036,7 +1036,35 @@
       },
       "createdAt": "2026-12-09T16:22:38Z",
       "updatedAt": "2026-12-28T04:16:07Z",
-      "firstSeenAt": "2026-12-29T16:14:08.164Z",
+      "firstSeenAt": "2026-12-30T15:47:23.793Z",
+      "isNew": true,
+      "existing": false
+    },
+    {
+      "id": "gh-topic-86940884",
+      "repoId": 86940884,
+      "fullName": "trulyronak/spacecoders",
+      "name": "spacecoders",
+      "description": "An interactive tutorial to teach AI Game Programming",
+      "url": "https://github.com/trulyronak/spacecoders",
+      "homepage": "https://ronakshah.net/spacecoders",
+      "stars": 7,
+      "forks": 2,
+      "watchers": 7,
+      "language": "Swift",
+      "topics": [
+        "ai",
+        "interactive-tutorial",
+        "swift-playgrounds"
+      ],
+      "owner": {
+        "login": "trulyronak",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/9388431?v=4",
+        "url": "https://github.com/trulyronak"
+      },
+      "createdAt": "2017-04-01T20:28:49Z",
+      "updatedAt": "2025-10-05T15:02:28Z",
+      "firstSeenAt": "2026-12-30T15:47:23.793Z",
       "isNew": true,
       "existing": false
     },
@@ -1069,35 +1097,7 @@
       },
       "createdAt": "2016-02-05T20:29:41Z",
       "updatedAt": "2026-06-22T15:42:39Z",
-      "firstSeenAt": "2026-12-29T16:14:08.164Z",
-      "isNew": true,
-      "existing": false
-    },
-    {
-      "id": "gh-topic-86940884",
-      "repoId": 86940884,
-      "fullName": "trulyronak/spacecoders",
-      "name": "spacecoders",
-      "description": "An interactive tutorial to teach AI Game Programming",
-      "url": "https://github.com/trulyronak/spacecoders",
-      "homepage": "https://ronakshah.net/spacecoders",
-      "stars": 7,
-      "forks": 2,
-      "watchers": 7,
-      "language": "Swift",
-      "topics": [
-        "ai",
-        "interactive-tutorial",
-        "swift-playgrounds"
-      ],
-      "owner": {
-        "login": "trulyronak",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/9388431?v=4",
-        "url": "https://github.com/trulyronak"
-      },
-      "createdAt": "2017-04-01T20:28:49Z",
-      "updatedAt": "2025-10-05T15:02:28Z",
-      "firstSeenAt": "2026-12-29T16:14:08.164Z",
+      "firstSeenAt": "2026-12-30T15:47:23.793Z",
       "isNew": true,
       "existing": false
     },
@@ -1142,7 +1142,7 @@
       },
       "createdAt": "2026-11-02T18:05:18Z",
       "updatedAt": "2026-12-29T13:09:01Z",
-      "firstSeenAt": "2026-12-29T16:14:08.164Z",
+      "firstSeenAt": "2026-12-30T15:47:23.793Z",
       "isNew": true,
       "existing": false
     },
@@ -1177,7 +1177,7 @@
       },
       "createdAt": "2026-10-13T09:21:04Z",
       "updatedAt": "2026-11-28T09:19:37Z",
-      "firstSeenAt": "2026-12-29T16:14:08.164Z",
+      "firstSeenAt": "2026-12-30T15:47:23.793Z",
       "isNew": true,
       "existing": false
     },
@@ -1212,7 +1212,7 @@
       },
       "createdAt": "2026-08-22T17:48:02Z",
       "updatedAt": "2026-12-23T20:51:37Z",
-      "firstSeenAt": "2026-12-29T16:14:08.164Z",
+      "firstSeenAt": "2026-12-30T15:47:23.793Z",
       "isNew": true,
       "existing": false
     },
@@ -1255,7 +1255,7 @@
       },
       "createdAt": "2026-10-19T06:08:29Z",
       "updatedAt": "2026-11-23T21:08:10Z",
-      "firstSeenAt": "2026-12-29T16:14:08.164Z",
+      "firstSeenAt": "2026-12-30T15:47:23.793Z",
       "isNew": true,
       "existing": false
     },
@@ -1292,7 +1292,7 @@
       },
       "createdAt": "2026-12-19T03:36:28Z",
       "updatedAt": "2026-12-22T14:30:05Z",
-      "firstSeenAt": "2026-12-29T16:14:08.164Z",
+      "firstSeenAt": "2026-12-30T15:47:23.793Z",
       "isNew": true,
       "existing": false
     },
@@ -1328,7 +1328,7 @@
       },
       "createdAt": "2026-10-06T08:58:19Z",
       "updatedAt": "2026-12-24T07:20:03Z",
-      "firstSeenAt": "2026-12-29T16:14:08.164Z",
+      "firstSeenAt": "2026-12-30T15:47:23.793Z",
       "isNew": true,
       "existing": false
     },
@@ -1356,7 +1356,7 @@
       },
       "createdAt": "2026-12-01T15:50:03Z",
       "updatedAt": "2026-12-05T09:32:09Z",
-      "firstSeenAt": "2026-12-29T16:14:08.164Z",
+      "firstSeenAt": "2026-12-30T15:47:23.793Z",
       "isNew": true,
       "existing": false
     },
@@ -1386,7 +1386,7 @@
       },
       "createdAt": "2025-12-15T07:33:17Z",
       "updatedAt": "2026-11-11T05:18:32Z",
-      "firstSeenAt": "2026-12-29T16:14:08.164Z",
+      "firstSeenAt": "2026-12-30T15:47:23.793Z",
       "isNew": true,
       "existing": false
     },
@@ -1431,7 +1431,7 @@
       },
       "createdAt": "2026-06-19T07:27:14Z",
       "updatedAt": "2026-10-29T09:55:07Z",
-      "firstSeenAt": "2026-12-29T16:14:08.164Z",
+      "firstSeenAt": "2026-12-30T15:47:23.793Z",
       "isNew": true,
       "existing": false
     },
@@ -1470,7 +1470,7 @@
       },
       "createdAt": "2026-10-10T03:44:39Z",
       "updatedAt": "2026-12-05T23:24:17Z",
-      "firstSeenAt": "2026-12-29T16:14:08.164Z",
+      "firstSeenAt": "2026-12-30T15:47:23.793Z",
       "isNew": true,
       "existing": false
     },
@@ -1506,7 +1506,36 @@
       },
       "createdAt": "2026-09-28T06:51:14Z",
       "updatedAt": "2026-11-21T20:36:59Z",
-      "firstSeenAt": "2026-12-29T16:14:08.164Z",
+      "firstSeenAt": "2026-12-30T15:47:23.793Z",
+      "isNew": true,
+      "existing": false
+    },
+    {
+      "id": "gh-topic-303323539",
+      "repoId": 303323539,
+      "fullName": "Ischi94/cpnr",
+      "name": "cpnr",
+      "description": "Using R as an API to access tutorials for members of the conservation paleobiology network (cpn). ",
+      "url": "https://github.com/Ischi94/cpnr",
+      "homepage": "https://ischi94.github.io/cpnr/",
+      "stars": 3,
+      "forks": 0,
+      "watchers": 3,
+      "language": "HTML",
+      "topics": [
+        "conservation-paleobiology",
+        "cpn",
+        "interactive-tutorial",
+        "rstudio"
+      ],
+      "owner": {
+        "login": "Ischi94",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/37868536?v=4",
+        "url": "https://github.com/Ischi94"
+      },
+      "createdAt": "2020-10-12T08:16:05Z",
+      "updatedAt": "2025-07-25T07:50:52Z",
+      "firstSeenAt": "2026-12-30T15:47:23.793Z",
       "isNew": true,
       "existing": false
     },
@@ -1537,36 +1566,7 @@
       },
       "createdAt": "2016-03-15T20:59:35Z",
       "updatedAt": "2021-09-14T16:41:40Z",
-      "firstSeenAt": "2026-12-29T16:14:08.164Z",
-      "isNew": true,
-      "existing": false
-    },
-    {
-      "id": "gh-topic-303323539",
-      "repoId": 303323539,
-      "fullName": "Ischi94/cpnr",
-      "name": "cpnr",
-      "description": "Using R as an API to access tutorials for members of the conservation paleobiology network (cpn). ",
-      "url": "https://github.com/Ischi94/cpnr",
-      "homepage": "https://ischi94.github.io/cpnr/",
-      "stars": 3,
-      "forks": 0,
-      "watchers": 3,
-      "language": "HTML",
-      "topics": [
-        "conservation-paleobiology",
-        "cpn",
-        "interactive-tutorial",
-        "rstudio"
-      ],
-      "owner": {
-        "login": "Ischi94",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/37868536?v=4",
-        "url": "https://github.com/Ischi94"
-      },
-      "createdAt": "2020-10-12T08:16:05Z",
-      "updatedAt": "2025-07-25T07:50:52Z",
-      "firstSeenAt": "2026-12-29T16:14:08.164Z",
+      "firstSeenAt": "2026-12-30T15:47:23.793Z",
       "isNew": true,
       "existing": false
     },
@@ -1604,7 +1604,38 @@
       },
       "createdAt": "2018-01-15T02:47:53Z",
       "updatedAt": "2026-07-16T02:41:28Z",
-      "firstSeenAt": "2026-12-29T16:14:08.164Z",
+      "firstSeenAt": "2026-12-30T15:47:23.793Z",
+      "isNew": true,
+      "existing": false
+    },
+    {
+      "id": "gh-topic-1516631708",
+      "repoId": 1516631708,
+      "fullName": "odinxu/3d-with-ai",
+      "name": "3d-with-ai",
+      "description": "《看懂 3D，带 AI 做游戏》零基础也能学的 3D 游戏开发图解手册。通过 25 册、125 个交互实验，学会看懂模型与动画、向 AI 说清需求、定位问题并验收游戏。以 Cocos Creator 为例，支持在线练习和离线阅读。",
+      "url": "https://github.com/odinxu/3d-with-ai",
+      "homepage": "https://odinxu.github.io/3d-with-ai/",
+      "stars": 3,
+      "forks": 0,
+      "watchers": 3,
+      "language": "Python",
+      "topics": [
+        "3d-graphics",
+        "ai-assisted-development",
+        "cocos-creator",
+        "game-development",
+        "gamedev",
+        "interactive-tutorial"
+      ],
+      "owner": {
+        "login": "odinxu",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/18024557?v=4",
+        "url": "https://github.com/odinxu"
+      },
+      "createdAt": "2026-12-29T13:08:41Z",
+      "updatedAt": "2026-12-30T04:00:22Z",
+      "firstSeenAt": "2026-12-30T15:47:23.793Z",
       "isNew": true,
       "existing": false
     },
@@ -1644,7 +1675,7 @@
       },
       "createdAt": "2026-03-22T16:13:28Z",
       "updatedAt": "2026-10-31T05:19:46Z",
-      "firstSeenAt": "2026-12-29T16:14:08.164Z",
+      "firstSeenAt": "2026-12-30T15:47:23.793Z",
       "isNew": true,
       "existing": false
     },
@@ -1679,7 +1710,7 @@
       },
       "createdAt": "2026-10-08T15:04:03Z",
       "updatedAt": "2026-10-29T10:35:57Z",
-      "firstSeenAt": "2026-12-29T16:14:08.164Z",
+      "firstSeenAt": "2026-12-30T15:47:23.793Z",
       "isNew": true,
       "existing": false
     },
@@ -1714,7 +1745,7 @@
       },
       "createdAt": "2026-05-15T03:18:38Z",
       "updatedAt": "2026-05-15T03:40:42Z",
-      "firstSeenAt": "2026-12-29T16:14:08.164Z",
+      "firstSeenAt": "2026-12-30T15:47:23.793Z",
       "isNew": true,
       "existing": false
     },
@@ -1747,7 +1778,7 @@
       },
       "createdAt": "2026-08-15T17:36:59Z",
       "updatedAt": "2026-11-06T10:03:38Z",
-      "firstSeenAt": "2026-12-29T16:14:08.164Z",
+      "firstSeenAt": "2026-12-30T15:47:23.793Z",
       "isNew": true,
       "existing": false
     },
@@ -1779,37 +1810,7 @@
       },
       "createdAt": "2025-05-09T16:15:59Z",
       "updatedAt": "2026-07-08T14:54:44Z",
-      "firstSeenAt": "2026-12-29T16:14:08.164Z",
-      "isNew": true,
-      "existing": false
-    },
-    {
-      "id": "gh-topic-1483773114",
-      "repoId": 1483773114,
-      "fullName": "leenlbma/llm-infer",
-      "name": "llm-infer",
-      "description": "中文大模型推理加速手册，含 10 篇正文、硬件番外、交互模拟器和 400 条本机实测记录。用实际算例理解延迟、显存、吞吐与成本。",
-      "url": "https://github.com/leenlbma/llm-infer",
-      "homepage": "https://leenlbma.github.io/llm-infer/",
-      "stars": 2,
-      "forks": 0,
-      "watchers": 2,
-      "language": "HTML",
-      "topics": [
-        "interactive-tutorial",
-        "kv-cache",
-        "llm-inference",
-        "llm-serving",
-        "quantization"
-      ],
-      "owner": {
-        "login": "leenlbma",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/256578330?v=4",
-        "url": "https://github.com/leenlbma"
-      },
-      "createdAt": "2026-12-04T16:54:48Z",
-      "updatedAt": "2026-12-16T07:35:51Z",
-      "firstSeenAt": "2026-12-29T16:14:08.164Z",
+      "firstSeenAt": "2026-12-30T15:47:23.793Z",
       "isNew": true,
       "existing": false
     }
