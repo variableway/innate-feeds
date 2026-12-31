@@ -1,6 +1,6 @@
 {
   "topic": "agent-handoff",
-  "fetchedAt": "2026-12-30T15:50:52.454Z",
+  "fetchedAt": "2026-12-31T16:03:19.406Z",
   "count": 50,
   "newCount": 50,
   "existingCount": 0,
@@ -14,7 +14,7 @@
       "url": "https://github.com/chipfighter/context-attachment-manager",
       "homepage": null,
       "stars": 1045,
-      "forks": 97,
+      "forks": 98,
       "watchers": 1045,
       "language": "TypeScript",
       "topics": [
@@ -46,7 +46,7 @@
       },
       "createdAt": "2026-09-24T05:00:09Z",
       "updatedAt": "2026-12-29T11:35:03Z",
-      "firstSeenAt": "2026-12-30T15:50:52.454Z",
+      "firstSeenAt": "2026-12-31T16:03:19.406Z",
       "isNew": true,
       "existing": false
     },
@@ -58,9 +58,9 @@
       "description": "Offline Codex Desktop migration for Windows and macOS.",
       "url": "https://github.com/CalebYcj/codex-rehome",
       "homepage": null,
-      "stars": 479,
+      "stars": 482,
       "forks": 31,
-      "watchers": 479,
+      "watchers": 482,
       "language": "Rust",
       "topics": [
         "agent-handoff",
@@ -90,8 +90,8 @@
         "url": "https://github.com/CalebYcj"
       },
       "createdAt": "2026-05-31T08:26:11Z",
-      "updatedAt": "2026-12-27T13:38:49Z",
-      "firstSeenAt": "2026-12-30T15:50:52.454Z",
+      "updatedAt": "2026-12-31T13:33:03Z",
+      "firstSeenAt": "2026-12-31T16:03:19.406Z",
       "isNew": true,
       "existing": false
     },
@@ -134,7 +134,7 @@
       },
       "createdAt": "2026-08-11T10:14:00Z",
       "updatedAt": "2026-12-24T05:58:48Z",
-      "firstSeenAt": "2026-12-30T15:50:52.454Z",
+      "firstSeenAt": "2026-12-31T16:03:19.406Z",
       "isNew": true,
       "existing": false
     },
@@ -171,7 +171,7 @@
       },
       "createdAt": "2026-07-01T17:13:44Z",
       "updatedAt": "2026-12-19T02:13:09Z",
-      "firstSeenAt": "2026-12-30T15:50:52.454Z",
+      "firstSeenAt": "2026-12-31T16:03:19.406Z",
       "isNew": true,
       "existing": false
     },
@@ -204,7 +204,7 @@
       },
       "createdAt": "2025-05-02T16:28:22Z",
       "updatedAt": "2026-12-23T17:40:42Z",
-      "firstSeenAt": "2026-12-30T15:50:52.454Z",
+      "firstSeenAt": "2026-12-31T16:03:19.406Z",
       "isNew": true,
       "existing": false
     },
@@ -240,7 +240,7 @@
       },
       "createdAt": "2026-04-05T09:33:25Z",
       "updatedAt": "2026-10-21T23:34:07Z",
-      "firstSeenAt": "2026-12-30T15:50:52.454Z",
+      "firstSeenAt": "2026-12-31T16:03:19.406Z",
       "isNew": true,
       "existing": false
     },
@@ -274,7 +274,7 @@
       },
       "createdAt": "2026-05-05T17:45:17Z",
       "updatedAt": "2026-12-23T05:49:00Z",
-      "firstSeenAt": "2026-12-30T15:50:52.454Z",
+      "firstSeenAt": "2026-12-31T16:03:19.406Z",
       "isNew": true,
       "existing": false
     },
@@ -319,7 +319,7 @@
       },
       "createdAt": "2026-06-04T19:56:53Z",
       "updatedAt": "2026-12-26T06:43:50Z",
-      "firstSeenAt": "2026-12-30T15:50:52.454Z",
+      "firstSeenAt": "2026-12-31T16:03:19.406Z",
       "isNew": true,
       "existing": false
     },
@@ -361,7 +361,7 @@
       },
       "createdAt": "2026-11-16T20:34:10Z",
       "updatedAt": "2026-12-26T11:19:17Z",
-      "firstSeenAt": "2026-12-30T15:50:52.454Z",
+      "firstSeenAt": "2026-12-31T16:03:19.406Z",
       "isNew": true,
       "existing": false
     },
@@ -394,7 +394,7 @@
       },
       "createdAt": "2026-07-26T15:28:45Z",
       "updatedAt": "2026-10-21T06:24:09Z",
-      "firstSeenAt": "2026-12-30T15:50:52.454Z",
+      "firstSeenAt": "2026-12-31T16:03:19.406Z",
       "isNew": true,
       "existing": false
     },
@@ -439,52 +439,7 @@
       },
       "createdAt": "2026-05-19T19:51:26Z",
       "updatedAt": "2026-12-27T02:19:29Z",
-      "firstSeenAt": "2026-12-30T15:50:52.454Z",
-      "isNew": true,
-      "existing": false
-    },
-    {
-      "id": "gh-topic-1295734264",
-      "repoId": 1295734264,
-      "fullName": "herry2059/project-os-for-codex",
-      "name": "project-os-for-codex",
-      "description": "Open-source control plane for Codex projects: Git-backed context, visible agent progress, scoped MCP access, resumable work, and safe handoffs.",
-      "url": "https://github.com/herry2059/project-os-for-codex",
-      "homepage": null,
-      "stars": 17,
-      "forks": 3,
-      "watchers": 17,
-      "language": "TypeScript",
-      "topics": [
-        "agent-handoff",
-        "ai-agents",
-        "ai-coding",
-        "ai-project-management",
-        "codex",
-        "codex-cli",
-        "context-engineering",
-        "developer-tools",
-        "git",
-        "knowledge-base",
-        "mcp",
-        "mcp-server",
-        "model-context-protocol",
-        "open-source",
-        "project-management",
-        "project-tracker",
-        "react",
-        "self-hosted",
-        "typescript",
-        "workflow-automation"
-      ],
-      "owner": {
-        "login": "herry2059",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/225713098?v=4",
-        "url": "https://github.com/herry2059"
-      },
-      "createdAt": "2026-07-09T20:02:35Z",
-      "updatedAt": "2026-12-29T14:41:14Z",
-      "firstSeenAt": "2026-12-30T15:50:52.454Z",
+      "firstSeenAt": "2026-12-31T16:03:19.406Z",
       "isNew": true,
       "existing": false
     },
@@ -529,7 +484,52 @@
       },
       "createdAt": "2026-03-01T12:02:26Z",
       "updatedAt": "2026-11-20T03:41:58Z",
-      "firstSeenAt": "2026-12-30T15:50:52.454Z",
+      "firstSeenAt": "2026-12-31T16:03:19.406Z",
+      "isNew": true,
+      "existing": false
+    },
+    {
+      "id": "gh-topic-1295734264",
+      "repoId": 1295734264,
+      "fullName": "herry2059/project-os-for-codex",
+      "name": "project-os-for-codex",
+      "description": "Open-source control plane for Codex projects: Git-backed context, visible agent progress, scoped MCP access, resumable work, and safe handoffs.",
+      "url": "https://github.com/herry2059/project-os-for-codex",
+      "homepage": null,
+      "stars": 17,
+      "forks": 3,
+      "watchers": 17,
+      "language": "TypeScript",
+      "topics": [
+        "agent-handoff",
+        "ai-agents",
+        "ai-coding",
+        "ai-project-management",
+        "codex",
+        "codex-cli",
+        "context-engineering",
+        "developer-tools",
+        "git",
+        "knowledge-base",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "open-source",
+        "project-management",
+        "project-tracker",
+        "react",
+        "self-hosted",
+        "typescript",
+        "workflow-automation"
+      ],
+      "owner": {
+        "login": "herry2059",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/225713098?v=4",
+        "url": "https://github.com/herry2059"
+      },
+      "createdAt": "2026-07-09T20:02:35Z",
+      "updatedAt": "2026-12-29T14:41:14Z",
+      "firstSeenAt": "2026-12-31T16:03:19.406Z",
       "isNew": true,
       "existing": false
     },
@@ -574,7 +574,7 @@
       },
       "createdAt": "2026-02-08T08:10:39Z",
       "updatedAt": "2026-10-17T18:49:35Z",
-      "firstSeenAt": "2026-12-30T15:50:52.454Z",
+      "firstSeenAt": "2026-12-31T16:03:19.406Z",
       "isNew": true,
       "existing": false
     },
@@ -611,7 +611,7 @@
       },
       "createdAt": "2026-01-30T09:16:10Z",
       "updatedAt": "2026-12-30T06:53:45Z",
-      "firstSeenAt": "2026-12-30T15:50:52.454Z",
+      "firstSeenAt": "2026-12-31T16:03:19.406Z",
       "isNew": true,
       "existing": false
     },
@@ -641,7 +641,7 @@
       },
       "createdAt": "2026-07-10T12:29:48Z",
       "updatedAt": "2026-11-29T05:22:24Z",
-      "firstSeenAt": "2026-12-30T15:50:52.454Z",
+      "firstSeenAt": "2026-12-31T16:03:19.406Z",
       "isNew": true,
       "existing": false
     },
@@ -676,7 +676,7 @@
       },
       "createdAt": "2026-05-29T00:43:11Z",
       "updatedAt": "2026-09-17T18:46:51Z",
-      "firstSeenAt": "2026-12-30T15:50:52.454Z",
+      "firstSeenAt": "2026-12-31T16:03:19.406Z",
       "isNew": true,
       "existing": false
     },
@@ -710,7 +710,7 @@
       },
       "createdAt": "2026-08-23T03:00:55Z",
       "updatedAt": "2026-09-20T07:48:20Z",
-      "firstSeenAt": "2026-12-30T15:50:52.454Z",
+      "firstSeenAt": "2026-12-31T16:03:19.406Z",
       "isNew": true,
       "existing": false
     },
@@ -743,7 +743,7 @@
       },
       "createdAt": "2026-02-26T16:59:25Z",
       "updatedAt": "2026-11-16T12:11:52Z",
-      "firstSeenAt": "2026-12-30T15:50:52.454Z",
+      "firstSeenAt": "2026-12-31T16:03:19.406Z",
       "isNew": true,
       "existing": false
     },
@@ -783,7 +783,7 @@
       },
       "createdAt": "2026-09-13T20:11:00Z",
       "updatedAt": "2026-12-08T08:14:24Z",
-      "firstSeenAt": "2026-12-30T15:50:52.454Z",
+      "firstSeenAt": "2026-12-31T16:03:19.406Z",
       "isNew": true,
       "existing": false
     },
@@ -818,7 +818,7 @@
       },
       "createdAt": "2026-05-06T22:54:18Z",
       "updatedAt": "2026-11-16T09:02:43Z",
-      "firstSeenAt": "2026-12-30T15:50:52.454Z",
+      "firstSeenAt": "2026-12-31T16:03:19.406Z",
       "isNew": true,
       "existing": false
     },
@@ -863,7 +863,7 @@
       },
       "createdAt": "2026-09-19T10:37:56Z",
       "updatedAt": "2026-11-27T08:51:59Z",
-      "firstSeenAt": "2026-12-30T15:50:52.454Z",
+      "firstSeenAt": "2026-12-31T16:03:19.406Z",
       "isNew": true,
       "existing": false
     },
@@ -904,7 +904,7 @@
       },
       "createdAt": "2026-05-16T21:43:12Z",
       "updatedAt": "2026-10-15T10:51:01Z",
-      "firstSeenAt": "2026-12-30T15:50:52.454Z",
+      "firstSeenAt": "2026-12-31T16:03:19.406Z",
       "isNew": true,
       "existing": false
     },
@@ -937,7 +937,7 @@
       },
       "createdAt": "2023-03-28T08:38:16Z",
       "updatedAt": "2026-10-20T11:56:19Z",
-      "firstSeenAt": "2026-12-30T15:50:52.454Z",
+      "firstSeenAt": "2026-12-31T16:03:19.406Z",
       "isNew": true,
       "existing": false
     },
@@ -978,7 +978,7 @@
       },
       "createdAt": "2026-08-23T06:36:23Z",
       "updatedAt": "2026-12-24T03:31:59Z",
-      "firstSeenAt": "2026-12-30T15:50:52.454Z",
+      "firstSeenAt": "2026-12-31T16:03:19.406Z",
       "isNew": true,
       "existing": false
     },
@@ -1013,7 +1013,7 @@
       },
       "createdAt": "2026-12-06T19:46:14Z",
       "updatedAt": "2026-12-13T04:30:13Z",
-      "firstSeenAt": "2026-12-30T15:50:52.454Z",
+      "firstSeenAt": "2026-12-31T16:03:19.406Z",
       "isNew": true,
       "existing": false
     },
@@ -1048,7 +1048,7 @@
       },
       "createdAt": "2026-09-15T23:19:47Z",
       "updatedAt": "2026-12-23T00:39:50Z",
-      "firstSeenAt": "2026-12-30T15:50:52.454Z",
+      "firstSeenAt": "2026-12-31T16:03:19.406Z",
       "isNew": true,
       "existing": false
     },
@@ -1093,7 +1093,7 @@
       },
       "createdAt": "2026-06-05T06:24:32Z",
       "updatedAt": "2026-12-08T17:41:46Z",
-      "firstSeenAt": "2026-12-30T15:50:52.454Z",
+      "firstSeenAt": "2026-12-31T16:03:19.406Z",
       "isNew": true,
       "existing": false
     },
@@ -1129,7 +1129,7 @@
       },
       "createdAt": "2026-12-19T16:16:18Z",
       "updatedAt": "2026-12-29T09:01:58Z",
-      "firstSeenAt": "2026-12-30T15:50:52.454Z",
+      "firstSeenAt": "2026-12-31T16:03:19.406Z",
       "isNew": true,
       "existing": false
     },
@@ -1163,7 +1163,7 @@
       },
       "createdAt": "2026-04-27T01:46:49Z",
       "updatedAt": "2026-07-31T10:07:27Z",
-      "firstSeenAt": "2026-12-30T15:50:52.454Z",
+      "firstSeenAt": "2026-12-31T16:03:19.406Z",
       "isNew": true,
       "existing": false
     },
@@ -1200,7 +1200,41 @@
       },
       "createdAt": "2026-10-31T18:34:58Z",
       "updatedAt": "2026-11-30T18:27:38Z",
-      "firstSeenAt": "2026-12-30T15:50:52.454Z",
+      "firstSeenAt": "2026-12-31T16:03:19.406Z",
+      "isNew": true,
+      "existing": false
+    },
+    {
+      "id": "gh-topic-1429012445",
+      "repoId": 1429012445,
+      "fullName": "gao-xh/multi-agent-protocol",
+      "name": "multi-agent-protocol",
+      "description": "Run Claude Code, Codex and other coding agents on one project as a team: plain git, any tool, any machine and any model. A coordination and decision layer above your agent harnesses.",
+      "url": "https://github.com/gao-xh/multi-agent-protocol",
+      "homepage": "https://github.com/gao-xh/map-demo",
+      "stars": 4,
+      "forks": 0,
+      "watchers": 4,
+      "language": "Shell",
+      "topics": [
+        "agent-coordination",
+        "agent-handoff",
+        "agents-md",
+        "ai-agents",
+        "claude-code",
+        "claude-code-plugin",
+        "codex",
+        "handoff",
+        "multi-agent"
+      ],
+      "owner": {
+        "login": "gao-xh",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/226907045?v=4",
+        "url": "https://github.com/gao-xh"
+      },
+      "createdAt": "2026-10-21T22:55:40Z",
+      "updatedAt": "2026-10-30T01:09:19Z",
+      "firstSeenAt": "2026-12-31T16:03:19.406Z",
       "isNew": true,
       "existing": false
     },
@@ -1245,41 +1279,7 @@
       },
       "createdAt": "2026-08-03T15:17:18Z",
       "updatedAt": "2026-11-11T18:36:21Z",
-      "firstSeenAt": "2026-12-30T15:50:52.454Z",
-      "isNew": true,
-      "existing": false
-    },
-    {
-      "id": "gh-topic-1429012445",
-      "repoId": 1429012445,
-      "fullName": "gao-xh/multi-agent-protocol",
-      "name": "multi-agent-protocol",
-      "description": "Run Claude Code, Codex and other coding agents on one project as a team: plain git, any tool, any machine and any model. A coordination and decision layer above your agent harnesses.",
-      "url": "https://github.com/gao-xh/multi-agent-protocol",
-      "homepage": "https://github.com/gao-xh/map-demo",
-      "stars": 4,
-      "forks": 0,
-      "watchers": 4,
-      "language": "Shell",
-      "topics": [
-        "agent-coordination",
-        "agent-handoff",
-        "agents-md",
-        "ai-agents",
-        "claude-code",
-        "claude-code-plugin",
-        "codex",
-        "handoff",
-        "multi-agent"
-      ],
-      "owner": {
-        "login": "gao-xh",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/226907045?v=4",
-        "url": "https://github.com/gao-xh"
-      },
-      "createdAt": "2026-10-21T22:55:40Z",
-      "updatedAt": "2026-10-30T01:09:19Z",
-      "firstSeenAt": "2026-12-30T15:50:52.454Z",
+      "firstSeenAt": "2026-12-31T16:03:19.406Z",
       "isNew": true,
       "existing": false
     },
@@ -1314,7 +1314,7 @@
       },
       "createdAt": "2026-08-11T19:33:04Z",
       "updatedAt": "2026-08-13T08:43:32Z",
-      "firstSeenAt": "2026-12-30T15:50:52.454Z",
+      "firstSeenAt": "2026-12-31T16:03:19.406Z",
       "isNew": true,
       "existing": false
     },
@@ -1353,7 +1353,7 @@
       },
       "createdAt": "2026-10-04T08:14:23Z",
       "updatedAt": "2026-12-12T08:01:49Z",
-      "firstSeenAt": "2026-12-30T15:50:52.454Z",
+      "firstSeenAt": "2026-12-31T16:03:19.406Z",
       "isNew": true,
       "existing": false
     },
@@ -1394,7 +1394,7 @@
       },
       "createdAt": "2026-10-07T12:56:47Z",
       "updatedAt": "2026-11-16T10:41:03Z",
-      "firstSeenAt": "2026-12-30T15:50:52.454Z",
+      "firstSeenAt": "2026-12-31T16:03:19.406Z",
       "isNew": true,
       "existing": false
     },
@@ -1438,7 +1438,7 @@
       },
       "createdAt": "2026-10-01T05:25:36Z",
       "updatedAt": "2026-10-25T18:25:03Z",
-      "firstSeenAt": "2026-12-30T15:50:52.454Z",
+      "firstSeenAt": "2026-12-31T16:03:19.406Z",
       "isNew": true,
       "existing": false
     },
@@ -1477,7 +1477,7 @@
       },
       "createdAt": "2026-08-05T07:55:29Z",
       "updatedAt": "2026-08-13T13:09:57Z",
-      "firstSeenAt": "2026-12-30T15:50:52.454Z",
+      "firstSeenAt": "2026-12-31T16:03:19.406Z",
       "isNew": true,
       "existing": false
     },
@@ -1520,7 +1520,7 @@
       },
       "createdAt": "2026-04-19T17:55:22Z",
       "updatedAt": "2026-11-02T18:41:08Z",
-      "firstSeenAt": "2026-12-30T15:50:52.454Z",
+      "firstSeenAt": "2026-12-31T16:03:19.406Z",
       "isNew": true,
       "existing": false
     },
@@ -1551,7 +1551,7 @@
       },
       "createdAt": "2026-10-12T01:42:00Z",
       "updatedAt": "2026-11-10T02:09:04Z",
-      "firstSeenAt": "2026-12-30T15:50:52.454Z",
+      "firstSeenAt": "2026-12-31T16:03:19.406Z",
       "isNew": true,
       "existing": false
     },
@@ -1581,7 +1581,7 @@
       },
       "createdAt": "2026-07-09T01:03:32Z",
       "updatedAt": "2026-08-19T17:03:22Z",
-      "firstSeenAt": "2026-12-30T15:50:52.454Z",
+      "firstSeenAt": "2026-12-31T16:03:19.406Z",
       "isNew": true,
       "existing": false
     },
@@ -1625,7 +1625,7 @@
       },
       "createdAt": "2026-09-05T18:49:24Z",
       "updatedAt": "2026-10-17T21:49:25Z",
-      "firstSeenAt": "2026-12-30T15:50:52.454Z",
+      "firstSeenAt": "2026-12-31T16:03:19.406Z",
       "isNew": true,
       "existing": false
     },
@@ -1670,7 +1670,7 @@
       },
       "createdAt": "2026-03-13T05:04:57Z",
       "updatedAt": "2026-05-12T14:39:58Z",
-      "firstSeenAt": "2026-12-30T15:50:52.454Z",
+      "firstSeenAt": "2026-12-31T16:03:19.406Z",
       "isNew": true,
       "existing": false
     },
@@ -1703,7 +1703,7 @@
       },
       "createdAt": "2026-06-04T07:45:17Z",
       "updatedAt": "2026-06-04T15:32:51Z",
-      "firstSeenAt": "2026-12-30T15:50:52.454Z",
+      "firstSeenAt": "2026-12-31T16:03:19.406Z",
       "isNew": true,
       "existing": false
     },
@@ -1746,7 +1746,7 @@
       },
       "createdAt": "2026-09-22T02:38:03Z",
       "updatedAt": "2026-09-29T23:02:13Z",
-      "firstSeenAt": "2026-12-30T15:50:52.454Z",
+      "firstSeenAt": "2026-12-31T16:03:19.406Z",
       "isNew": true,
       "existing": false
     },
@@ -1791,7 +1791,7 @@
       },
       "createdAt": "2026-03-26T00:38:24Z",
       "updatedAt": "2026-10-12T04:48:32Z",
-      "firstSeenAt": "2026-12-30T15:50:52.454Z",
+      "firstSeenAt": "2026-12-31T16:03:19.406Z",
       "isNew": true,
       "existing": false
     },
@@ -1828,7 +1828,7 @@
       },
       "createdAt": "2026-08-03T03:52:55Z",
       "updatedAt": "2026-10-24T03:36:54Z",
-      "firstSeenAt": "2026-12-30T15:50:52.454Z",
+      "firstSeenAt": "2026-12-31T16:03:19.406Z",
       "isNew": true,
       "existing": false
     },
@@ -1873,7 +1873,7 @@
       },
       "createdAt": "2026-11-04T14:30:31Z",
       "updatedAt": "2026-12-28T01:06:26Z",
-      "firstSeenAt": "2026-12-30T15:50:52.454Z",
+      "firstSeenAt": "2026-12-31T16:03:19.406Z",
       "isNew": true,
       "existing": false
     },
@@ -1918,7 +1918,7 @@
       },
       "createdAt": "2026-05-19T22:05:29Z",
       "updatedAt": "2026-11-23T13:16:53Z",
-      "firstSeenAt": "2026-12-30T15:50:52.454Z",
+      "firstSeenAt": "2026-12-31T16:03:19.406Z",
       "isNew": true,
       "existing": false
     },
@@ -1951,7 +1951,7 @@
       },
       "createdAt": "2026-09-30T22:25:28Z",
       "updatedAt": "2026-10-24T15:22:30Z",
-      "firstSeenAt": "2026-12-30T15:50:52.454Z",
+      "firstSeenAt": "2026-12-31T16:03:19.406Z",
       "isNew": true,
       "existing": false
     }
